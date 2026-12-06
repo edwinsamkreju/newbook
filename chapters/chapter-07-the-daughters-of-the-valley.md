@@ -6,7 +6,7 @@ The house above the eastern river valley had become quieter.
 
 Avel's tools remained in the workshop, though no one used them without first moving the cloth that covered them. His shepherd's crook rested beside the door. The small wooden bowl he had carved as a boy sat on a shelf near the hearth, its rim worn smooth by years of handling. Adamas had considered putting these things away. Lyra had asked him not to.
 
-"Not yet," she had said.
+“Not yet,” she had said.
 
 He had understood.
 
@@ -40,31 +40,31 @@ He did not have Kaelen's impatience, nor Avel's instinctive ease with animals. H
 
 Adamas recognized the habit.
 
-"You are examining the explanation rather than accepting it," he told him once.
+“You are examining the explanation rather than accepting it,” he told him once.
 
 Sethan looked up from a wooden wheel he had been turning in his hands.
 
-"Is that wrong?"
+“Is that wrong?”
 
-"No. But you must learn when an explanation is sufficient for the work in front of you."
+“No. But you must learn when an explanation is sufficient for the work in front of you.”
 
-"How do I know?"
+“How do I know?”
 
-"That is a question you will spend a long time learning to answer."
+“That is a question you will spend a long time learning to answer.”
 
 Sethan considered this, then returned to the wheel.
 
 Lyra watched the exchange from the doorway.
 
-"He has your patience," she said.
+“He has your patience,” she said.
 
-Adamas looked at the boy. "I am not certain that I had patience at his age."
+Adamas looked at the boy. “I am not certain that I had patience at his age.”
 
-"He has your habit of asking questions that are difficult to finish."
+“He has your habit of asking questions that are difficult to finish.”
 
-"That is not always a virtue."
+“That is not always a virtue.”
 
-"No," Lyra replied. "But it keeps a household interesting."
+“No,” Lyra replied. “But it keeps a household interesting.”
 
 Sethan grew up with two brothers he had never known as living companions.
 
@@ -74,33 +74,33 @@ When Sethan was old enough to understand, he asked why one brother had died and 
 
 Adamas answered as plainly as he could.
 
-"Kaelen believed that Avel's good fortune made him smaller. He allowed that belief to grow until he treated his brother as an enemy."
+“Kaelen believed that Avel's good fortune made him smaller. He allowed that belief to grow until he treated his brother as an enemy.”
 
-"Was Avel better than him?"
+“Was Avel better than him?”
 
-"That is not the question."
+“That is not the question.”
 
-"Why not?"
+“Why not?”
 
-"Because people are not measures to be placed beside one another. Avel had qualities your brother did not have. Kaelen had abilities Avel did not share. Neither fact gave one the right to take the other's life."
+“Because people are not measures to be placed beside one another. Avel had qualities your brother did not have. Kaelen had abilities Avel did not share. Neither fact gave one the right to take the other's life.”
 
 Sethan looked towards the workshop, where the covered tools remained.
 
-"Did Kaelen know that?"
+“Did Kaelen know that?”
 
-"He knew it. Knowing a thing and choosing according to it are not always the same."
+“He knew it. Knowing a thing and choosing according to it are not always the same.”
 
 The boy was quiet for a while.
 
-"Will he come back?"
+“Will he come back?”
 
 Adamas looked towards the eastern ridge.
 
-"I do not know."
+“I do not know.”
 
 Lyra came to sit beside them.
 
-"You may hear stories about your brothers when you grow older," she said. "Some will be true. Some will be shaped by the people who tell them. Remember that neither of them was only the last thing he did."
+“You may hear stories about your brothers when you grow older,” she said. “Some will be true. Some will be shaped by the people who tell them. Remember that neither of them was only the last thing he did.”
 
 Sethan nodded.
 
@@ -114,17 +114,17 @@ Adamas selected the wood from a fallen tree above the spring. Lyra helped fit th
 
 The chest was not large. It was built to be moved, though neither parent expected it to travel often. Its hinges were plain bronze. A narrow clasp held the lid shut. There was no lock.
 
-"What is it for?" Sethan asked.
+“What is it for?” Sethan asked.
 
-"For remembering," Lyra said.
+“For remembering,” Lyra said.
 
-"Then why does it have a lid?"
+“Then why does it have a lid?”
 
-"Because memories need protection from damp."
+“Because memories need protection from damp.”
 
-"And from people?"
+“And from people?”
 
-Adamas glanced at him. "Sometimes."
+Adamas glanced at him. “Sometimes.”
 
 The first scrolls were written by Adamas and Lyra themselves.
 
@@ -152,37 +152,37 @@ As he grew, he began to copy the records.
 
 At first, he copied only the letters. Later, he copied whole passages and asked his parents to explain the words he did not understand. He was particularly interested in the descriptions of Heaven Corp. The idea of a place beyond the sky, with rooms full of light and machines that could answer questions, fascinated him.
 
-"Could a person go there?" he asked one afternoon.
+“Could a person go there?” he asked one afternoon.
 
 Adamas was repairing a wooden frame near the window.
 
-"Not from here."
+“Not from here.”
 
-"Why?"
+“Why?”
 
-"Because the path between this world and the place beyond it is not a road that can be travelled by walking."
+“Because the path between this world and the place beyond it is not a road that can be travelled by walking.”
 
-"Then how did you come here?"
+“Then how did you come here?”
 
-"That is more difficult to explain."
+“That is more difficult to explain.”
 
 Sethan waited.
 
 Adamas set down the tool.
 
-"We were transferred into this world. The people who made the transfer did not bring us through the mountains or across the sea. They moved the patterns that made us who we were into forms that could live here."
+“We were transferred into this world. The people who made the transfer did not bring us through the mountains or across the sea. They moved the patterns that made us who we were into forms that could live here.”
 
 Sethan looked at his father's hands.
 
-"Are we also patterns?"
+“Are we also patterns?”
 
-"Every living thing has a nature that can be described. But a description is not the same as the life itself."
+“Every living thing has a nature that can be described. But a description is not the same as the life itself.”
 
-"Can the Architect be described?"
+“Can the Architect be described?”
 
 Adamas considered the question.
 
-"We can record what we know. We cannot claim that our records contain everything."
+“We can record what we know. We cannot claim that our records contain everything.”
 
 Sethan returned to the scroll.
 
@@ -212,51 +212,51 @@ She was precise, but not rigid.
 
 When Sethan presented a map of the lower channel, she studied it for a while before speaking.
 
-"Your measurements are correct," she said.
+“Your measurements are correct,” she said.
 
-"Thank you."
+“Thank you.”
 
-"Your conclusion is not."
+“Your conclusion is not.”
 
 Sethan looked at the map.
 
-"Which part?"
+“Which part?”
 
-"You have assumed the channel failed because the retaining stones were poorly placed. They were not. The water rose beyond the level the old design was intended to carry."
+“You have assumed the channel failed because the retaining stones were poorly placed. They were not. The water rose beyond the level the old design was intended to carry.”
 
-"The records show that the rise was not unusual."
+“The records show that the rise was not unusual.”
 
-"The records show that the rise was not unusual in the lower valley. But the upper stream changed after the cedar slope was cleared. Your figures do not include the runoff from that side."
+“The records show that the rise was not unusual in the lower valley. But the upper stream changed after the cedar slope was cleared. Your figures do not include the runoff from that side.”
 
 Sethan examined the map again.
 
-"That would account for the additional volume."
+“That would account for the additional volume.”
 
-"It would account for most of it."
+“It would account for most of it.”
 
-"Most?"
+“Most?”
 
 Neris pointed to a line of small marks near the eastern edge.
 
-"These are not measurements of the main channel. They are notes from the herders. They report that a spring appeared higher on the slope after the late frost. It may have altered the flow before it reached the lower fields."
+“These are not measurements of the main channel. They are notes from the herders. They report that a spring appeared higher on the slope after the late frost. It may have altered the flow before it reached the lower fields.”
 
 Sethan looked at her.
 
-"Why were those notes not included in the guild record?"
+“Why were those notes not included in the guild record?”
 
-"Because the herders do not use our measurement system. Their observations are written in the margins of a pasture ledger."
+“Because the herders do not use our measurement system. Their observations are written in the margins of a pasture ledger.”
 
-"Then the two records should be compared."
+“Then the two records should be compared.”
 
-"Yes," Neris said. "That is why I gave you the map."
+“Yes,” Neris said. “That is why I gave you the map.”
 
 He understood that she had known he would find the missing information once it was pointed out. He also understood that she had been testing whether he would treat the omission as a flaw in her work or as a reason to revise his own.
 
 He smiled.
 
-"You could have told me."
+“You could have told me.”
 
-"I could have. But then you would only have learned what I already knew."
+“I could have. But then you would only have learned what I already knew.”
 
 Their work continued.
 
@@ -268,15 +268,15 @@ He began to look forward to the days when their work overlapped.
 
 Neris noticed that too.
 
-"You have begun arriving early," she said one morning.
+“You have begun arriving early,” she said one morning.
 
-"The lower ledger needs to be checked before the market opens."
+“The lower ledger needs to be checked before the market opens.”
 
-"It needed to be checked last month."
+“It needed to be checked last month.”
 
-"Then I have become more efficient."
+“Then I have become more efficient.”
 
-"Or you have become less convincing."
+“Or you have become less convincing.”
 
 He looked at her, then laughed.
 
@@ -286,27 +286,27 @@ When he told her that his parents had come from beyond the visible world, she di
 
 She did not accept it as a fact either.
 
-"That is a remarkable history," she said.
+“That is a remarkable history,” she said.
 
-"It is true."
+“It is true.”
 
-"It may be true to them."
+“It may be true to them.”
 
-"They were there."
+“They were there.”
 
-"Then I will respect that they believe it."
+“Then I will respect that they believe it.”
 
-Sethan looked at her. "You think they are mistaken."
+Sethan looked at her. “You think they are mistaken.”
 
-"I think I have no way to know. I have never seen the place you describe. I have no record of it except the words your parents have written."
+“I think I have no way to know. I have never seen the place you describe. I have no record of it except the words your parents have written.”
 
 He considered this.
 
-"That is fair."
+“That is fair.”
 
 Neris returned the scroll to him.
 
-"I am not asking you to stop believing it. I am asking you not to mistake my respect for proof."
+“I am not asking you to stop believing it. I am asking you not to mistake my respect for proof.”
 
 He remembered the sentence for years.
 
@@ -324,17 +324,17 @@ Neris did not become a keeper of the Architect's story simply because she had ma
 
 She also insisted that the records distinguish between what Adamas and Lyra had seen and what they had inferred.
 
-"Your father writes that he knows the world was made by an Architect," she said one evening. "That is his testimony. This line says the river was shaped by the Architect's hand. Did he see that?"
+“Your father writes that he knows the world was made by an Architect,” she said one evening. “That is his testimony. This line says the river was shaped by the Architect's hand. Did he see that?”
 
-"No."
+“No.”
 
-"Then it should say that he believes the river belongs to the world the Architect made."
+“Then it should say that he believes the river belongs to the world the Architect made.”
 
 Sethan looked at the scroll.
 
-"You are correcting my father's words."
+“You are correcting my father's words.”
 
-"I am correcting your copy of them. If these records are to survive, they should tell the reader which parts are memory and which parts are explanation."
+“I am correcting your copy of them. If these records are to survive, they should tell the reader which parts are memory and which parts are explanation.”
 
 He thought for a while, then made the change.
 
@@ -364,21 +364,21 @@ Sella was less certain. She asked whether the story described a place or a perso
 
 Adamas and Lyra answered carefully.
 
-"We knew the one who made us," Lyra said. "We did not understand everything about him."
+“We knew the one who made us,” Lyra said. “We did not understand everything about him.”
 
-"Could he come here?" Sella asked.
+“Could he come here?” Sella asked.
 
-"That is not something we can answer."
+“That is not something we can answer.”
 
-"Could we go there?"
+“Could we go there?”
 
 Adamas looked towards the chest.
 
-"We do not know a way."
+“We do not know a way.”
 
-Sella frowned. "Then why keep the scrolls?"
+Sella frowned. “Then why keep the scrolls?”
 
-"Because not knowing how to reach a place does not make the memory of it worthless."
+“Because not knowing how to reach a place does not make the memory of it worthless.”
 
 She accepted the answer, but she continued to ask questions.
 
@@ -392,433 +392,65 @@ Sethan listened without comment.
 
 One evening, after a trader had left, Orin asked about the city.
 
-"Is it the place Kaelen built?"
+“Is it the place Kaelen built?”
 
-"It may be."
+“It may be,” Sethan replied.
 
-"Is he still there?"
+“Is he still alive?”
 
-"I do not know."
+“No one knows.”
 
-"Could I go and see?"
+“Could he come here?”
 
-Adamas looked at the boy.
+Sethan looked towards his parents.
 
-"Why?"
+“That is not a question I can answer.”
 
-"Because he is our brother."
+Orin studied him. “Would you want him to?”
 
-"That does not make it safe to go."
+Adamas, who had been repairing a chair near the window, looked up.
 
-"Then should we never see him?"
+“Yes,” he said. “But wanting something does not make it possible.”
 
-Lyra answered before Adamas could.
-
-"Knowing where someone is does not tell you what will happen if you meet them."
-
-Orin looked dissatisfied.
-
-"Would you go?"
-
-Adamas considered the question. "If I believed that going would protect someone or prevent a greater harm, I would consider it. But I will not go simply to make an old wound appear closed."
-
-Orin did not fully understand. He would remember the answer, though not in the way his father intended.
+Lyra turned towards him. The answer had cost him something.
 
 ***
 
-The valley's daughters were the first to carry the family beyond the homestead.
+The family record changed as the generations grew.
 
-Eren became an accomplished surveyor. She learned the old measurements used by the water guild, then devised a simpler system for comparing the gradients of channels across distant terraces. Her maps were accurate enough that the masons began requesting her assistance before constructing new bridges.
+Sethan did not want the cedar chest to become a private possession whose contents were known only to one branch of the family. He also did not want it to become an authority that could be used to silence disagreement. He had seen how the story of the first companions could be shaped by the person telling it. A merchant could use their names to claim status. A local official could present their testimony as proof of a political right. A careless copyist could turn a cautious statement into a certainty.
 
-She travelled often.
+He and Neris began a second volume.
 
-On one journey to the western river settlements, she met a bridgewright named Talven, whose family belonged to a guild that had built crossings for generations. Talven was not impressed by her family history. He was impressed by her maps, and by the fact that she could explain why a bridge would fail before the first stone had been set.
+It was called *The Daughters of the Valley* because the new pages recorded the work and histories of women whose names had often been left out of the older guild records. The title was not a claim that the entire family descended through women alone. It was a correction to the way the region remembered its own development.
 
-They argued over a design for a crossing where the river divided around a low island. Eren believed the main span should be placed farther upstream. Talven thought the current would undermine its foundations. They tested both estimates, consulted the flood records and eventually built a smaller bridge in a position neither had first proposed.
+The book described the women who measured the river, organized the grain stores, led workshops and carried knowledge between communities. It recorded Neris's mother and the flood ledgers she had kept. It recorded the daughters of the weavers who had developed new dye methods. It named the women who had negotiated access to water when the guilds disagreed, and the families who had opened their homes during the lean years.
 
-The bridge remained in place through several seasons of high water.
+Sethan also included the native families who had helped Adamas and Lyra when they first arrived.
 
-They married the following year.
+Mara's name appeared near the beginning.
 
-Their household was built near the western crossing, where Eren continued her surveying work and Talven supervised a team of masons and timber workers. Their children grew up hearing the family histories of both parents. They learned the names of the rivers, the guilds and the old settlements. They also learned that the records kept in the cedar chest were not the only records worth preserving.
+So did the keeper of the public hall and the grain seller whose cart they had repaired.
 
-Sella chose a different life.
+“They are not part of our bloodline,” one of the younger cousins remarked when he saw the new pages.
 
-She travelled with a group of merchants, learning the songs and dialects of the upper villages. She was more interested in the movement of people than in the movement of water. She could remember the names of a hundred trading families, the favoured goods of their settlements and the old disputes that still influenced their agreements.
+“They are part of our history,” Sethan answered.
 
-In the northern river basin, she met a woman who managed a guild of textile makers. The woman had built a network of workshops that allowed families in several towns to exchange patterns, dyes and finished cloth. Sella joined the network as a recorder and eventually became one of its principal organizers.
+“Why include them?”
 
-She married into the family of a local dyer, but she did not leave her work. Her household became a place where traders could exchange information, where apprentices learned several regional methods and where old songs were collected before they disappeared.
+“Because our parents would not have lived long enough to raise us if those people had not helped them.”
 
-The children of Sella's line grew up with a wider world than their grandparents had known.
+The cousin considered that.
 
-They could travel from the cedar terraces to the northern river towns without feeling that they had left their own people. They spoke more than one dialect. They knew how to read a ledger and how to recognize a merchant's seal. They understood that a family could carry its history across several communities without requiring every member to live in the same place.
+“Then the book will become very large.”
 
-Not all the descendants chose the same path.
+“History is often larger than the family that tries to keep it.”
 
-Some remained in the valley. Some joined guilds. Some moved to the coast. Others travelled east, where the growing fortress-city had begun to influence trade across the borderlands.
+Neris looked up from her work.
 
-The family line spread.
+“Make sure that sentence is written down.”
 
-And with it spread the old account of the Architect beyond the sky.
-
-But each generation received the story in a slightly different form.
-
-***
-
-The eastern city grew faster than Oakhaven.
-
-Its builders had chosen a ridge that could be defended from three sides. The fourth opened towards a wide plain, where roads converged from the border settlements. The first walls had been low and practical. Later generations raised them higher, added towers and built a second line of defence around the workshops and storehouses.
-
-Iron became its most valuable material.
-
-The city's smiths developed new methods for shaping tools, reinforcing gates and joining metal to timber. Its masons built stepped platforms for civic halls and granaries. Its merchants traded along routes that reached the eastern river basins, carrying metalwork, leather, grain and stone ornaments.
-
-The old name of the settlement appeared less often in the records. Travellers began to call the whole region by the name of its ruling house. The name was sometimes spoken with admiration, sometimes with caution.
-
-Kaelen's descendants inherited his talent for building and his instinct for organization. They did not all inherit his grievance. Some were generous. Some were cautious. Others were ambitious in ways that resembled the founder's earliest years.
-
-The city's laws were strict.
-
-A person who entered through the gate had to declare what goods they carried. A dispute over land could be heard before a panel of recorders and builders. The common stores were protected, and the walls were maintained by assigned households. The arrangement brought stability to a region where smaller settlements had once been vulnerable to raids and theft.
-
-It also brought control.
-
-The ruling families decided who could own land inside the walls. The guilds paid for the privilege of maintaining their own workshops. Those who could not meet the required duties often lived outside the second wall, where protection was less certain.
-
-The city did not become cruel in a single generation.
-
-Its customs hardened gradually, each new rule presented as a practical answer to a problem. A gate restriction became a permanent toll. A temporary levy became a regular payment. A council chosen to coordinate repairs acquired authority over the people who supplied the labour.
-
-The descendants of Kaelen were not alone in shaping that change. The native families who lived in the eastern region had their own ambitions, and the city drew workers, traders and craftspeople from several communities. Some came seeking safety. Others came because the workshops offered opportunities unavailable in their villages.
-
-Among those who arrived were the daughters of the lower river clans.
-
-One was Maera, whose family had kept the kilns that supplied bricks to the eastern settlements. She was a skilled builder in her own right. She could judge the quality of clay by its texture, identify the weakness in a fired brick and organize a work crew without wasting material. She had no interest in becoming a decoration in a powerful household.
-
-When a descendant of Kaelen's line proposed that she join his family, Maera asked to inspect the city's plans first.
-
-"You wish to marry into the ruling house," he said.
-
-"I wish to know what I would be joining."
-
-"You would have a place within the walls."
-
-"I already have a place. My family built the bricks in those walls."
-
-He studied her.
-
-"You are not easily impressed."
-
-"Good builders are not impressed by a wall until they know what holds it up."
-
-They married after several months of negotiation and continued to work together. Maera persuaded the council to give the kiln guild a permanent place in the city's planning meetings. The ruling house gained an alliance with a respected native family; the kiln workers gained influence over the structures they were asked to build.
-
-Their children grew up between the workshops and the council chambers.
-
-They carried the family line of Kaelen, but they also carried the knowledge of a native craft tradition whose history was older than the fortress. Their strength was not only in physical endurance or skill with metal. They learned how to organize labour, calculate the amount of material required for a project and understand the demands of families who lived beyond the walls.
-
-Other unions followed.
-
-In the river towns, daughters of boat-builders, traders and stonecutters married descendants of the valley family. In the eastern settlements, members of Kaelen's clan joined households whose histories reached back long before the first fortress was built. Some marriages were arranged to settle disputes. Many were formed through shared work, friendship and affection. The people involved did not think of themselves as joining two lines of a distant family history. They were making households, choosing partners and building lives within a world that was already full of communities.
-
-The older distinction between the homestead and the surrounding populations began to disappear.
-
-The descendants of Adamas and Lyra were no longer a small, separate household. They were part of Oakhaven's guilds, the eastern city's workshops, the river settlements and the trading routes that connected them.
-
-Their children and grandchildren learned the customs of the people among whom they lived.
-
-The valley had absorbed the family.
-
-***
-
-As the generations grew, the phrase "the Mighty Ones" entered the chronicles of the river kingdoms.
-
-At first it referred to a few remarkable builders and leaders whose achievements were difficult to separate from the cities they had helped construct. They were remembered for their unusual ability to recognize patterns, retain complicated designs and coordinate large projects. Some had extraordinary physical strength and stamina. Others were patient planners, capable of holding several stages of a construction project in mind while negotiating the work of different guilds.
-
-The phrase did not belong to one city.
-
-It appeared in the songs of the upper river, in the records of the eastern workshops and eventually in the histories copied by the scholars of Oakhaven.
-
-The Mighty Ones raised stepped towers that could be seen from the far side of the plains. They built bridges across rivers that had once divided the trading routes. They shaped enormous stone gates, expanded the old aqueducts and established storehouses that could supply several settlements through a difficult winter.
-
-Their metalworkers became famous.
-
-They produced tools that lasted longer, hinges that could carry heavier gates and blades that held an edge through repeated use. Their work changed construction, agriculture and the balance of power between cities. The guilds that could secure their services became wealthy. Those that could not often had to rely on older tools and local methods.
-
-The Mighty Ones were not all warriors.
-
-Many were surveyors, architects, merchants, teachers and administrators. Some travelled between the cities, comparing measurements and settling disputes. Others remained in their villages, improving the tools and methods that made ordinary life easier.
-
-But the chronicles remembered the warriors most clearly.
-
-As the eastern city grew, it began to compete with the older river kingdoms for control of trade routes. The cities had never been isolated from one another. They exchanged goods, married across clan boundaries and shared methods of construction. But as their populations increased, so did the value of the land between them.
-
-A dispute over a river crossing became a dispute over tolls. A disagreement over the use of a quarry became a contest between two guild councils. A caravan was delayed, then another. Each side accused the other of changing the terms of an old agreement.
-
-The strongest leaders offered protection.
-
-Some used it to keep the roads open. Others used it to demand payment from the very people they claimed to defend.
-
-The Mighty Ones became figures of both admiration and fear.
-
-Their skill allowed them to build cities, but it also allowed them to build fortifications that smaller communities could not challenge. Their ability to plan beyond a single season made them valuable advisers, but it made them dangerous when they used that ability to control the future of other families.
-
-The descendants of Adamas and Lyra were not exempt from these choices.
-
-The family records preserved examples of people who used their abilities to protect a town from flood, rebuild a bridge after war or establish a common store for households in need. They also preserved examples of descendants who used their influence to gather land, impose tolls or turn a guild into a private instrument of power.
-
-The inheritance was never a guarantee of virtue.
-
-Adamas understood that better than anyone.
-
-He had once believed that the structure of a mind could be carefully designed to make certain outcomes more likely. He had learned that a person could receive knowledge, warning and love, and still choose a path that harmed another. The generations growing around him seemed to confirm the lesson.
-
-He and Lyra did not intervene in every dispute.
-
-They advised when asked. They shared practical knowledge. They taught their grandchildren how to read the older records and how to examine a claim before accepting it. But they did not try to govern the cities, and they did not tell the native guilds that their own customs were meaningless.
-
-They had entered a world that had existed before them.
-
-They would not claim it simply because their descendants had become influential within it.
-
-***
-
-The cedar chest travelled more often as the family spread.
-
-At first it remained in the homestead. Sethan kept it near the hearth, where he could inspect the scrolls and repair the bindings when they loosened. When Eren married and moved west, he made a copy of the family history for her household. When Sella began travelling, she carried a shorter version with her, adding the names of the towns and families that had received the story.
-
-The original remained with Sethan.
-
-He added records of the new generations: births, marriages, journeys, repairs to the homestead and the names of those who had helped the family during difficult seasons. He wrote about the people who had married into the line, making sure that their own families were identified rather than absorbed into a single ancestry.
-
-Neris insisted on that.
-
-"Your children do not come from one story," she told him. "They come from many."
-
-Sethan included the old flood ledgers, copies of the guild agreements and a list of the native clans whose descendants had joined the family. He recorded the names of the women who had built bridges, managed workshops, kept accounts and organized the movement of goods between the settlements.
-
-He called one collection *The Daughters of the Valley*.
-
-It began as a practical record of marriages and household histories. Over time, it became something more important: a record of how the descendants of the first homestead had become part of the world around them.
-
-The title was chosen by Sella.
-
-"People remember founders," she said. "They remember the first wall, the first gate, the first city. They forget the people who carried the water, kept the measures and joined one household to another."
-
-Sethan looked at the pages.
-
-"Then we should write their names."
-
-"All of them?"
-
-"As many as we can."
-
-"That will take a long time."
-
-"Then we should begin."
-
-The daughters were not all related by blood. Some belonged to native clans whose ancestors had lived in the valley before Adamas and Lyra arrived. Some were descendants of the eastern line. Others came from families that had joined the guilds through trade or craft. They were called daughters of the valley because the valley had formed their lives, not because they shared one ancestor.
-
-In the records, their names appeared beside the work they had done.
-
-Maera of the kilns, who helped redesign the eastern city's brickworks.
-
-Eren of the western crossing, who mapped the river's changing course and helped build a bridge that remained through three major floods.
-
-Sella of the trading roads, who preserved the songs and dialects of the upper villages.
-
-There were others.
-
-A stonecutter's daughter who reorganized the quarry accounts after a dispute threatened to close the works. A boat-builder's daughter who mapped the shallows and opened a safer route for grain barges. A weaver who introduced a new method of recording dye mixtures, preventing the loss of several generations of workshop knowledge.
-
-The family did not claim that these women had inherited their achievements from the companions. Their skill came from instruction, practice, judgment and the circumstances of their lives. The descendants of Adamas and Lyra could contribute to the communities they joined, but the communities had their own knowledge and histories.
-
-That distinction mattered to Sethan.
-
-He wrote it into the records.
-
-But records did not remain unchanged forever.
-
-***
-
-The first copy of the family scrolls was made by Sethan's eldest daughter.
-
-The second was made by her son.
-
-The third was made by a grandson who had never met Adamas or Lyra as young parents and knew them only as elderly figures who sometimes visited the homestead. Each copy contained the same central account: two strangers had arrived in the valley from beyond the visible world; they had spoken of a place called Heaven Corp; they had said that the world had an Architect; and they had been sent into the Simulation after a forbidden act.
-
-But as the copies multiplied, the details changed.
-
-A scribe in Oakhaven replaced an unfamiliar technical term with a word used by the water guild. A copyist in the eastern city removed the names of the old corporate systems because they seemed irrelevant to the history of the fortress. Another included a description of the Glass Citadel but omitted the account of the companions' transfer. A later descendant copied the statement about the Architect, then added a margin note suggesting that it might be a family symbol for the first ancestors.
-
-Each change seemed small.
-
-Together, they altered the story.
-
-The native households that joined the family had not grown up with the original account. They knew the river, the towns, the guilds and the old stories of their own clans. They respected the family chest, but many saw its contents as the private history of one unusual household.
-
-Some accepted that the ancestors had come from a place beyond the world.
-
-Others thought the story had grown larger with each retelling.
-
-A few found the idea of an Architect impossible to discuss. They had never seen such a being, nor could they find a place in their own measurements for a world outside the sky. They did not deny the family its beliefs. They simply did not share them.
-
-Sethan understood.
-
-He had never asked Neris to accept the account as something she could prove. He had asked her to preserve it faithfully. She had done so, and in return he had learned to preserve the records of her people with the same care.
-
-The difficulty arose with the generations that came after them.
-
-A child could hear the story from a grandparent and ask questions. A young adult could read the scrolls and compare them with the records of the guilds. But when a family spread across several cities, not every household had the time or the interest to preserve a difficult history.
-
-Some descendants knew the name Heaven Corp but not what it meant.
-
-Others remembered the Architect but believed the name referred to an ancient ruler who had once lived beyond the mountains.
-
-The words remained.
-
-Their meaning became uncertain.
-
-***
-
-Adamas and Lyra grew older.
-
-Their aging did not happen as a sudden loss of function. It appeared in ordinary changes: the need for longer rest after travelling, the stiffness in Adamas's hands during cold mornings, the way Lyra sometimes paused on the upper path before continuing the climb.
-
-They had entered the Simulation in bodies subject to its limits. Time had not passed around them as an abstract measure. It had passed through them.
-
-Their children were grown. Their grandchildren had children of their own. The homestead that had once seemed large enough for every need had become a place where visitors arrived from several directions, bringing news from the cities and asking for a place to sleep.
-
-Adamas remained interested in the world.
-
-He watched the river change its course. He listened to accounts of new bridges and the construction of the eastern towers. He examined the maps brought by his descendants and asked whether the measurements could be checked against older records.
-
-But he could no longer walk every path.
-
-He sometimes sat beside the cedar chest and read the earliest scrolls, tracing the names of places that had changed beyond recognition. The Glass Citadel seemed farther away each year. The faces of the people he had known at Heaven Corp remained clear in some memories and indistinct in others.
-
-Lyra noticed when he began to reread the same pages.
-
-"Are you searching for something?" she asked one evening.
-
-"I am checking whether I remember the order correctly."
-
-"Which order?"
-
-"How we came here. What we knew when we arrived. What we believed we understood."
-
-She sat beside him.
-
-"And have you found an error?"
-
-"Several."
-
-"That sounds encouraging."
-
-He gave her a tired smile.
-
-"I used to think that the more information we possessed, the fewer mistakes we would make."
-
-"And now?"
-
-"Now I think information is only one part of the matter."
-
-Lyra looked towards the window. Beyond it, the upper fields were silver under the evening light.
-
-"Do you miss the Citadel?"
-
-"Sometimes."
-
-"The libraries?"
-
-"Sometimes."
-
-"The atrium?"
-
-He considered.
-
-"More than the libraries."
-
-Lyra laughed softly.
-
-"I miss the sound of the water there," she said. "And the trees. I used to think the atrium was a place designed to imitate a natural environment. Now I understand that the river outside this house has taught me more about water than all the displays in that building."
-
-Adamas closed the scroll.
-
-"We were not wrong to study the world from above."
-
-"No."
-
-"We were wrong to think that studying it meant we knew what it was to live in it."
-
-Lyra rested her hand over his.
-
-"That is a lesson we did not learn quickly."
-
-They sat together until the light left the hills.
-
-***
-
-Neris died before the oldest of the family scrolls had begun to crumble.
-
-She had lived long enough to see her children establish households of their own and her grandchildren take up work in Oakhaven and the western settlements. She had never accepted the story of Heaven Corp as a fact she could verify, but she had protected the records with care. She had also ensured that the scrolls included the names and contributions of the native families who had joined the lineage.
-
-When she became too weak to travel, Sethan moved the cedar chest closer to the bed so she could still read the pages.
-
-One evening, she asked him to open the collection titled *The Daughters of the Valley*.
-
-He brought it to her.
-
-"Do you think they will remember all of us?" she asked.
-
-"Some will."
-
-"That is not an answer."
-
-"It is the only one I can give."
-
-Neris looked at the names on the first page.
-
-"Then make sure they remember that we were people, not simply a chain of marriages."
-
-"I will."
-
-"And do not write that I believed every word your parents told us."
-
-Sethan smiled faintly.
-
-"I would not."
-
-"Good."
-
-She closed her eyes for a while.
-
-When she spoke again, her voice was quiet.
-
-"Your mother once told me that the one who made the world existed beyond it. I could never prove that. But I knew your parents had a history they had not invented for my approval. I knew they had lost something, and that they were trying to live honestly with what remained."
-
-Sethan took her hand.
-
-"That is how I will remember you."
-
-"Then remember the rest too. I was not always patient."
-
-"I know."
-
-"Your father is worse."
-
-Sethan laughed, and Neris smiled.
-
-She died later that season.
-
-The family gathered at the homestead. Her guild sent a delegation from Oakhaven, and the women who had worked with her brought the measuring rod she had used during her last river inspection. It was placed beside the cedar chest for the day of remembrance.
-
-Sethan did not move the chest after that.
-
-He continued to keep the records, but he did so more slowly. The names of his children and grandchildren filled the later pages. The family no longer lived in one place. Some of his descendants were settled in the western towns; others lived near the eastern city. A few had travelled to the coast and joined the shipbuilders and merchants there.
-
-The valley had become a starting point rather than a boundary.
+Sethan smiled and did so.
 
 ***
 
@@ -874,35 +506,35 @@ A name could be copied so many times that no one remembered the person who had f
 
 He gathered his descendants in the house.
 
-"The chest will remain here," he said. "But copies should be kept in Oakhaven and in the eastern city. One record must not depend on a single roof."
+“The chest will remain here,” he said. “But copies should be kept in Oakhaven and in the eastern city. One record must not depend on a single roof.”
 
-"What if they change it?" one of his grandsons asked.
+“What if they change it?” one of his grandsons asked.
 
-"They will."
+“They will.”
 
 The young man looked surprised.
 
-"Then why send it?"
+“Then why send it?”
 
-"Because a record that no one reads is not preserved in any useful sense. We can ask them to keep the original words. We cannot control every person who reads them."
+“Because a record that no one reads is not preserved in any useful sense. We can ask them to keep the original words. We cannot control every person who reads them.”
 
 A granddaughter lifted the oldest scroll.
 
-"Should we include the newer families?"
+“Should we include the newer families?”
 
-"Yes."
+“Yes.”
 
-"Even those who do not believe the story of the Architect?"
+“Even those who do not believe the story of the Architect?”
 
-"Especially them. They are part of the family and part of the valley. The record is not a reward for belief."
+“Especially them. They are part of the family and part of the valley. The record is not a reward for belief.”
 
 The granddaughter considered that.
 
-"Then what is the purpose of the chest?"
+“Then what is the purpose of the chest?”
 
 Sethan looked at the scrolls.
 
-"To remember where we came from. And to remember the people who helped us become part of this place."
+“To remember where we came from. And to remember the people who helped us become part of this place.”
 
 He asked her to copy the names of Neris's family again, including the work they had done before the marriage. He asked another descendant to record the names of the women who had led the guilds and managed the old routes. A third was given the task of copying the earliest account of Heaven Corp, with the technical terms left intact even where their meaning was no longer understood.
 
@@ -934,17 +566,17 @@ The cedar chest stood near the hearth. Its hinges had been replaced once, and th
 
 Adamas looked at the first record.
 
-"Julian Vance," he said.
+“Julian Vance,” he said.
 
 Lyra turned towards him.
 
-"You have not spoken that name for some time."
+“You have not spoken that name for some time.”
 
-"I was trying to remember his voice."
+“I was trying to remember his voice.”
 
-"Do you?"
+“Do you?”
 
-"Some of it."
+“Some of it.”
 
 He looked towards the window.
 
@@ -956,23 +588,23 @@ They had gained a family.
 
 They had also learned that the two things could not be compared as though one were a replacement for the other.
 
-"Do you think he can see this?" Lyra asked.
+“Do you think he can see this?” Lyra asked.
 
-"I do not know."
+“I do not know.”
 
-"Do you think he knows what became of us?"
+“Do you think he knows what became of us?”
 
-"I do not know that either."
+“I do not know that either.”
 
 She sat beside him.
 
-"I used to think that if we could remember him clearly, it would mean that we had not lost our first life."
+“I used to think that if we could remember him clearly, it would mean that we had not lost our first life.”
 
 Adamas looked at her.
 
-"And now?"
+“And now?”
 
-"Now I think remembering is something we do because the past belongs to us. Not because it can be returned."
+“Now I think remembering is something we do because the past belongs to us. Not because it can be returned.”
 
 He rested his hand over hers.
 
@@ -980,63 +612,49 @@ They sat together while the fire settled.
 
 ***
 
-Adamas passed first.
+Neris died before the oldest of the family scrolls had begun to crumble.
 
-There was no alarm, no diagnostic sequence and no voice from an executive system to announce a change in status. His life ended quietly in the house above the valley, with the cedar chest nearby and the sound of the spring moving through its channel beyond the wall.
+She had lived long enough to see her children establish households of their own and her grandchildren take up work in Oakhaven and the western settlements. She had never accepted the story of Heaven Corp as a fact she could verify, but she had protected the records with care. She had also ensured that the scrolls included the names and contributions of the native families who had joined the lineage.
 
-Lyra was beside him.
+When she became too weak to travel, Sethan moved the cedar chest closer to the bed so she could still read the pages.
 
-She held his hand until she understood that he would not speak again.
+One evening, she asked him to open the collection titled *The Daughters of the Valley*.
 
-Their descendants gathered at the homestead. Some came from Oakhaven, others from the eastern city and the western crossing. They brought stories of the bridges he had helped plan, the maps he had corrected and the questions he had asked long after most people would have been satisfied with an answer.
+He brought it to her.
 
-They buried him on the high ground near Avel.
+“Do you think they will remember all of us?” she asked.
 
-Lyra returned to the house afterward.
+“Some will.”
 
-She did not move the chest. She did not remove his tools. She continued to walk the upper path when the weather allowed, stopping at the place where the valley opened towards the river. Sometimes she spoke aloud, though no one was there to answer.
+“That's not an answer.”
 
-She lived for several more seasons.
+“It is the only one I can give.”
 
-When she knew her own life was nearing its end, she asked Sethan's descendants to bring the earliest scrolls to her room. She read the first account again, slowly, pausing at the description of the Glass Citadel and the line she had written beneath it.
+Neris looked at the names on the first page.
 
-*What we know should make us responsible for what we do, not important in the eyes of those who do not know it.*
+“Your mother once told me that the one who made the world existed beyond it. I could never prove that. But I knew your parents had a history they had not invented for my approval. I knew they had lost something, and that they were trying to live honestly with what remained.”
 
-She touched the words with one finger.
+Sethan took her hand.
 
-"Keep that one," she said.
+“That's how I will remember you.”
 
-"We will," Sethan's granddaughter replied.
+“Then remember the rest too. I was not always patient.”
 
-"Not because I wrote it. Because it is still true."
+“I know.”
 
-She looked towards the window.
+“Your father is worse.”
 
-The valley was bright with late afternoon light. Children were crossing the lower field. A cart moved along the road towards Oakhaven. Beyond the ridge, the distant towers of the eastern city stood against the sky.
+Sethan laughed, and Neris smiled.
 
-"Do they still tell the story?" Lyra asked.
+She died later that season.
 
-"Some do."
+The family gathered at the homestead. Her guild sent a delegation from Oakhaven, and the women who had worked with her brought the measuring rod she had used during her last river inspection. It was placed beside the cedar chest for the day of remembrance.
 
-"Do they understand it?"
+Sethan did not move the chest after that.
 
-The granddaughter hesitated.
+He continued to keep the records, but he did so more slowly. The names of his children and grandchildren filled the later pages. The family no longer lived in one place. Some of his descendants were settled in the western towns; others lived near the eastern city. A few had travelled to the coast and joined the shipbuilders and merchants there.
 
-"Not everyone."
-
-Lyra nodded.
-
-"Then keep the words. Let them decide what to do with them."
-
-She died before the next winter.
-
-Her descendants buried her beside Adamas, and the two graves stood above the valley where the river turned towards the sea.
-
-The homestead did not disappear.
-
-Their descendants continued to maintain it, though fewer lived there permanently. The cedar chest was placed in the care of the family members who had promised to preserve the oldest records. Copies remained in Oakhaven and the eastern city. The names of Adamas and Lyra entered the household histories, then the local chronicles, then the stories told to children who had never seen the pair.
-
-Their lives became part of the valley's past.
+The valley had become a starting point rather than a boundary.
 
 ***
 
@@ -1060,7 +678,7 @@ The families who had lived in the Simulation before Adamas and Lyra arrived rema
 
 The family memory of Heaven Corp did not survive with the same strength.
 
-For several generations, the cedar chest was treated as a valuable family record. Later, it became an old inheritance, protected by a few households and consulted only on special occasions. The copies held in the cities were shortened, reorganized and translated into newer forms of writing. Some preserved the name of Julian Vance. Others referred only to a distant creator. A few described the Glass Citadel as a place beyond the stars, while later copyists assumed it was a poetic name for an ancient city.
+For several generations, the cedar chest was treated as a valuable family record. Later, it became an old inheritance, protected by a few households and consulted only on special occasions. The copies held in the cities were shortened, reorganized and translated into newer forms of writing. Some preserved the name of Julian Vance. Others referred only to a distant maker. A few described the Glass Citadel as a place beyond the stars, while later copyists assumed it was a poetic name for an ancient city.
 
 The original account remained in fragments.
 
