@@ -4,7 +4,7 @@
 
 The first warning arrived as a change in colour.
 
-On the eighty-fourth floor of Heaven Corp, Julian Vance stood before the panoramic telemetry wall while the Simulation unfolded across its curved surface. The display had once resembled a night sky: billions of fine points connected by threads of gold, blue and pale green. Each colour represented a different class of activity—population movement, environmental stability, social exchange, scientific development, and the countless relationships through which a civilization maintained itself.
+On the eighty-fourth floor of Heaven Corp, Julian Vance stood before the panoramic telemetry wall while the Simulation unfolded across its curved surface. The display had once resembled a night sky: billions of fine points connected by threads of gold, blue and pale green. Each colour represented a different class of activity—population movement, environmental stability, social exchange, scientific development and the countless relationships through which a civilization maintained itself.
 
 Now the gold was disappearing.
 
@@ -28,7 +28,7 @@ Its inhabitants were making choices. Their institutions were responding to incen
 
 The system was doing what it had been designed to do: allowing a world to develop through the decisions of those who lived in it.
 
-And the world was learning the wrong lessons.
+And the world was learning dangerous lessons about power.
 
 “Throne-01,” Julian said.
 
@@ -38,23 +38,23 @@ A narrow band of light appeared above the central table. The corporate agent's v
 
 “Show me the long-range behavioural analysis. Not the summary.”
 
-The display changed. A sequence of population maps appeared, each one representing a different period in the Simulation's internal history. The earliest maps showed local conflicts, alliances and periods of recovery. Later maps revealed larger political structures. In the most recent, the networks of coercion had become so extensive that even communities which opposed them depended on their supply routes.
+The display changed. A sequence of population maps appeared, each representing a different period in the Simulation's internal history. The earliest maps showed local conflicts, alliances and periods of recovery. Later maps revealed larger political structures. In the most recent, the networks of coercion had become so extensive that even communities which opposed them depended on their supply routes.
 
 “Separate deliberate intervention from endogenous propagation,” Julian said.
 
-“Already completed. The initial catalytic anomalies are distinguishable from subsequent population-level behaviour. The original external influence is no longer required to sustain the present trajectory.”
+“Already completed. The initial external influence is distinguishable from subsequent population-level behaviour. The original catalytic presence is no longer required to sustain the present trajectory.”
 
 Julian studied the projections.
 
 “How much of the populated world?”
 
-“Current estimates vary by region and measurement. The broad pattern is consistent across the major continental systems. Institutions built around coercion now dominate most high-density population centres. Local resistance remains, but it is fragmented and increasingly difficult to sustain.”
+“Current estimates vary by region and measurement. The broad pattern is consistent across the major continental systems. Institutions built around coercion now dominate most high-density population centres. Local resistance remains. Some communities preserve independent practices, but many are fragmented, economically dependent or under direct pressure.”
 
 “Show me the origin.”
 
 A second voice joined the room.
 
-“Dominion-09,” it said. “The anomalous injections have been traced to an optical interface attached to the sub-basement cooling manifold. The interface was used to relay unauthorized instructions into the Simulation's support layer.”
+“Dominion-09,” it said. “The anomalous injections have been traced to a remote interface associated with the sub-basement cooling manifold. The interface was used to relay unauthorized instructions into the Simulation's support layer.”
 
 Julian did not turn.
 
@@ -88,43 +88,81 @@ There were still communities that shared food across boundaries, healers who tre
 
 The system did not classify them as heroes. It did not know what a hero was.
 
-It recorded choices and their consequences.
+It recorded choices, relationships, resources and consequences.
 
-Julian watched one small cluster of gold persist on a timbered ridge above Oakhaven.
+Julian watched one small network of connected settlements on a timbered ridge above Oakhaven.
 
 “Identify it.”
 
-“An extended household,” Throne-01 replied. “The original members are Noam and Mara. Their adult sons and daughters-in-law form the central group. Several dependent families are also associated with the settlement.”
+“An extended community associated with Noam and Mara. The central household includes their adult children and their families. Several displaced households have joined the settlement over time. Its records have been copied to communities outside the ridge.”
 
-“Why has it remained stable?”
+“Why has it remained resilient?”
 
-“Multiple factors. Shared resources, distributed responsibilities, low dependence on centralized supply networks, preservation of records, and a sustained pattern of assistance to displaced households. The family has refused several offers of exclusive protection and commercial privilege.”
+“Multiple factors. Shared resources, distributed responsibilities, relatively low dependence on centralized supply networks, preservation of records, practical knowledge across several trades, and repeated assistance to displaced households. The community has refused several offers of exclusive protection and commercial privilege.”
 
 “Only that?”
 
-“No single factor explains the result. The household has experienced internal disputes, shortages and personal losses. It has not remained stable because its members are without conflict. It has remained stable because disagreements have not been converted into permission to exploit one another.”
+“No single factor explains its continuity. Its members have experienced internal disputes, shortages, personal losses and conflicting beliefs. Some have previously participated in the institutions they now resist. The community has remained functional because disagreements have not been converted into a standing permission to exploit one another.”
 
-Julian looked at the gold cluster.
+Julian looked at the network.
 
 “Have they influenced the surrounding settlements?”
 
-“Yes. Their ridge settlement has become a refuge and a source of practical knowledge. Its influence is small compared with the major political networks, but its records have been copied beyond the valley.”
+“Yes. Their ridge has become a refuge and a source of practical knowledge. Their records have been copied beyond the valley. Their members have helped repair water systems, preserve family histories, provide medical care and maintain independent routes for food and supplies.”
 
-“Then it is not isolated.”
+“Are they the only community of that kind?”
 
-“Correct.”
+“No. There are other resilient groups. Some are larger. Some preserve specialized knowledge that the ridge community does not possess. Several are difficult to reach or are now dependent on systems that will be affected by any global reconstruction.”
 
-Julian watched the tiny network of connections extending from the ridge. It was not a perfect society. It was not even a large one. It was a collection of people who had continued to make room for others when the surrounding world increasingly treated every need as an opportunity for leverage.
+“Then do not call this the last good place.”
 
-“Why did we not detect the scale of the change earlier?” he asked.
+“Understood.”
 
-“We detected the individual indicators,” Dominion-09 replied. “The difficulty was determining when local adaptations had become a self-reinforcing global pattern. The system's original monitoring thresholds were designed to identify instability, not to judge the moral character of emergent institutions.”
+Julian turned towards the map.
 
-Julian looked at the agent's projection.
+“Why did the summary identify one gold cluster as exceptional?”
 
-“Perhaps that distinction was too comfortable.”
+“It is an unusually connected continuity network. It is not the only community that has preserved prosocial practices.”
 
-Neither agent answered.
+“That distinction matters.”
+
+“Confirmed.”
+
+He watched the small network of connections extending from the ridge. It was not a perfect society. It was not a large one. It was a collection of people who had continued to make room for others when the surrounding world increasingly treated every need as an opportunity for leverage.
+
+“Can it be preserved?” he asked.
+
+“Yes, within a bounded continuity architecture.”
+
+“How many people?”
+
+“The vessel's current design can support a limited community. The boundary can include the central households, dependents and a defined set of associated families, provided the physical structure and life-support arrangements are expanded.”
+
+“Do not build a list based on moral scores.”
+
+“Please clarify the selection criteria.”
+
+“Relationships. Dependence. Shared knowledge. The people who have become part of the community through family, work, shelter and mutual responsibility. Include the skills required to rebuild: builders, agricultural knowledge, healers, recordkeepers, people who understand animals, people who can organize supplies. Include children and elders. Preserve a functioning community, not an idealized family portrait.”
+
+“Understood.”
+
+“And do not exclude people because they have made mistakes.”
+
+“Confirmed.”
+
+“A person who once signed a coercive contract may still have changed. A person who has done good work may still be difficult to live with. Do not turn this into a judgement on the value of individual lives.”
+
+“Understood.”
+
+Julian studied the map.
+
+“Have they been told why the vessel is being built?”
+
+“No. They have received the structural design and have begun testing it. Their understanding of the signal remains incomplete.”
+
+“Then they must decide with the information they can verify.”
+
+“Confirmed.”
 
 ***
 
@@ -178,7 +216,7 @@ Marcus looked away.
 
 “You introduced pressure and rewarded escalation.”
 
-“That is how progress happens.”
+“That's how progress happens.”
 
 “Is it?”
 
@@ -286,9 +324,9 @@ Noam looked at the new lock.
 
 He smiled faintly.
 
-“That is a narrow category.”
+“That's a narrow category.”
 
-“It is the one I can afford.”
+“It's the one I can afford.”
 
 They worked in silence for a while. Outside, a cart passed along the ridge road. Its driver had covered the load with a patched cloth. The cart was not large, but the two men walking beside it carried the colours of a provincial guard.
 
@@ -328,11 +366,11 @@ Mara looked at him.
 
 She returned to the ledger.
 
-The ridge household had grown over the years. Noam and Mara's three sons were now adults, each with a family of his own. Their wives had become essential to the work of the settlement. One managed the stores and organized the distribution of food. Another kept the records of displaced families and maintained contact with settlements farther west. The third had learned enough medicine from travelling healers to care for the sick when the roads were closed.
+The ridge community had grown over the years. Noam and Mara's three sons were now adults, each with a family of his own. Their wives had become essential to the work of the settlement. One managed the stores and organized the distribution of food. Another kept the records of displaced families and maintained contact with settlements farther west. The third had learned enough medicine from travelling healers to care for the sick when the roads were closed.
 
 The sons were different from one another. The eldest preferred building and repair. The second was patient with people and good at negotiation. The youngest had inherited Noam's habit of questioning a plan before accepting it, though he sometimes asked the questions too sharply.
 
-They argued. They disagreed about how much the ridge could support and whether it was safe to shelter people whose arrival might draw attention from the authorities. They had lost friends. They had made mistakes. Their household was not free of fear.
+They argued. They disagreed about how much the ridge could support and whether it was safe to shelter people whose arrival might draw attention from the authorities. They had lost friends. They had made mistakes. Their community was not free of fear.
 
 But they had not allowed fear to become a rule that excused everything.
 
@@ -342,7 +380,7 @@ Noam listened as his sons discussed the latest news from the valley.
 
 “The southern road is closed,” the eldest said. “The council says it is temporary.”
 
-“It has been temporary for three months,” the second replied.
+“It's been temporary for three months,” the second replied.
 
 “The guards are turning people back.”
 
@@ -370,38 +408,6 @@ The youngest looked down.
 
 “I said we should stop sending it through a route where it can be seized.”
 
-Noam raised a hand.
-
-“Then find another route.”
-
-His eldest son frowned.
-
-“There may not be one.”
-
-“Then find out.”
-
-“That is not an answer.”
-
-“No. It is work.”
-
-The second son leaned forward.
-
-“We could use the old water path. The lower section is damaged, but it might carry small loads.”
-
-“The bank is unstable,” the eldest said.
-
-“Then we repair it.”
-
-“With what?”
-
-“Timber from the abandoned mill.”
-
-“That timber belongs to the mill owners.”
-
-“The mill has been closed for two years.”
-
-“It still belongs to someone.”
-
 Noam watched them. He was tired of arguments that began with a problem and ended with a claim of impossibility. But he was also aware that his sons were right to question the cost. A household could not survive by giving away everything it possessed.
 
 Mara settled the matter.
@@ -418,7 +424,7 @@ The eldest looked at the table.
 
 The discussion moved to the new arrivals, the condition of the upper spring and the need to repair the eastern storehouse roof before the next rains. No one spoke of virtue. They spoke of work.
 
-That was how the household had survived.
+That was how the community had survived.
 
 ***
 
@@ -440,7 +446,7 @@ Such people were not absent from the world.
 
 They were simply outnumbered, disconnected and increasingly difficult to find.
 
-The ridge household had become a quiet point of contact between them. Mara's records travelled with traders and healers. The sons helped repair paths and water channels. Their wives preserved the names of families displaced by the expanding industrial networks. The household did not command an army or hold a seat on a council. It could not compel the powerful to change their decisions.
+The ridge community had become a quiet point of contact between them. Mara's records travelled with traders and healers. The sons helped repair paths and water channels. Their wives preserved the names of families displaced by the expanding industrial networks. The household did not command an army or hold a seat on a council. It could not compel the powerful to change their decisions.
 
 It could still offer shelter.
 
@@ -480,7 +486,7 @@ A layered model rose above the table. Julian examined the environment systems, t
 
 “Can the current substrate be corrected without destroying its history?”
 
-“Some local corrections are possible. The global behavioural structures are now mutually reinforcing. A local correction would be absorbed by the existing systems or interpreted as an external disturbance.”
+“Some local corrections are possible. The global behavioural structures are now mutually reinforcing. A local correction would be absorbed by existing systems or interpreted as an external disturbance.”
 
 “What would a broader correction require?”
 
@@ -496,7 +502,7 @@ Julian studied the model.
 
 The agent paused for a fraction of a second while the term was interpreted.
 
-“If you mean a protected state-container, yes. A bounded environment could preserve a selected population and its associated records while the wider substrate undergoes reconstruction.”
+“If you mean a protected state-container, yes. A bounded environment could preserve a selected community and its associated records while the wider substrate undergoes reconstruction.”
 
 “It must exist inside their world.”
 
@@ -520,11 +526,11 @@ Julian's gaze remained on the ridge.
 
 “And the world beyond it?”
 
-“The existing substrate would be reconstructed. Its history could be retained as a causal foundation, but the current structures that sustain coercive behaviour would not remain unchanged.”
+“The existing substrate would be reconstructed. Its history could be retained as a causal foundation, but the current structures that sustain coercive behaviour would not remain active in their present form.”
 
 “Would that be a reset?”
 
-“Operationally, it would include a reset of several foundational layers. It would not need to be a deletion of the world’s entire history.”
+“Operationally, it would include a reset of several foundational layers. It would not need to be a deletion of the world's entire history.”
 
 Julian walked slowly around the table.
 
@@ -536,7 +542,7 @@ Julian walked slowly around the table.
 
 “We would be changing the conditions under which they develop.”
 
-“That is not the same answer.”
+“That's not the same answer.”
 
 “No,” Throne-01 said. “It is not.”
 
@@ -570,7 +576,7 @@ Julian looked at the model. A new architecture could make different futures poss
 
 Julian returned his attention to the gold cluster.
 
-“Can the ridge household be preserved?”
+“Can the ridge community be preserved?”
 
 “Yes, if the vessel is completed and the continuity boundary is established before the reconstruction begins.”
 
@@ -614,9 +620,9 @@ There was no option that allowed him to remain untouched.
 
 Julian dismissed the model.
 
-He remained before the telemetry wall, looking at the small cluster of gold above Oakhaven. It was not a guarantee. The family could fail. Its descendants could change. The people they sheltered could carry old fears into a new life. Preserving them would not preserve goodness as an object that could be stored in a vault.
+He remained before the telemetry wall, looking at the small network above Oakhaven. It was not a guarantee. Its members could fail. They had changed over generations. Their descendants could carry old fears into a new life. Preserving them would not preserve goodness as an object that could be stored in a vault.
 
-It would preserve the possibility of a beginning that had not yet surrendered.
+It would preserve a community's continuity, its accumulated knowledge and the relationships that might allow it to begin again.
 
 ***
 
@@ -670,7 +676,7 @@ Mara studied the drawing.
 
 She looked at him.
 
-“That is not an answer.”
+“That's not an answer.”
 
 “No.”
 
@@ -698,7 +704,7 @@ Noam looked at the drawing.
 
 “I believe the proportions can be tested.”
 
-“That is not what I asked.”
+“That's not what I asked.”
 
 He folded his hands.
 
@@ -762,7 +768,7 @@ The second son examined the lower chamber.
 
 “Because the structure requires it.”
 
-“That is not a reason.”
+“That's not a reason.”
 
 “No. It is a question we need to answer.”
 
@@ -826,25 +832,33 @@ Julian watched the eldest son reject the first proposal and the youngest questio
 
 “Present.”
 
-“Begin preparing the continuity boundary around the ridge coordinates. Do not activate it. Include the household's records and the surrounding settlement in the preliminary preservation model.”
+“Begin preparing the continuity boundary around the ridge coordinates. Do not activate it. Include the community's records and the associated settlement in the preliminary preservation model.”
 
 “Confirmed.”
 
-“Do not select the inhabitants by behavioural score alone.”
-
-“Please specify the additional criteria.”
-
-“Relationships. Shared knowledge. The people who depend on one another. Those who have joined the household through shelter, work or kinship. I will not reduce a living community to a list of isolated individuals.”
+“Do not classify the people as a single behavioural unit.”
 
 “Understood.”
 
-“And the vessel must remain a vessel. It must carry people and provisions. It must have a purpose within their world, independent of the preservation architecture.”
+“They have different histories, relationships and choices. The model must preserve their connections without pretending they are all alike.”
+
+“Confirmed.”
+
+“Include people who have joined through shelter, work or kinship. Do not select by ancestry alone.”
+
+“Confirmed.”
+
+“And do not select by moral score. Preserve the knowledge and relationships required for continuity. Their choices remain their own.”
+
+“Understood.”
+
+“Preserve the records they have created as well as the old scrolls.”
 
 “Confirmed.”
 
 Julian looked at the telemetry wall.
 
-The crimson networks still covered most of the map. The wars had not stopped. The institutions that profited from fear continued to expand. Noam's household had not changed the direction of the world.
+The crimson networks still covered most of the map. The wars had not stopped. The institutions that profited from fear continued to expand. The ridge community had not changed the direction of the world.
 
 Not yet.
 
