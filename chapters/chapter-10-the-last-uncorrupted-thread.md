@@ -624,6 +624,48 @@ He remained before the telemetry wall, looking at the small network above Oakhav
 
 It would preserve a community's continuity, its accumulated knowledge and the relationships that might allow it to begin again.
 
+It would preserve a community's continuity, its accumulated knowledge and the relationships that might allow it to begin again.
+
+The model showed several other candidate networks.
+
+One was a group of physicians and apprentices in the southern provinces. They treated patients from rival territories, but their buildings stood inside a district now controlled by an expanding military administration. Another was a collection of engineers who had maintained an independent water system for generations. Their knowledge was extensive, but the local council had divided the group after a dispute over water rights. A third was a school whose teachers had continued to educate children after the official funding had been withdrawn. It had no reliable food supply and depended on a route that was already closed.
+
+Julian examined each one.
+
+“Can any of them be preserved?”
+
+“Not within the current vessel boundary,” Throne-01 replied. “The communities are geographically separated. Their active continuity cannot be connected to a single bounded structure without a larger operation.”
+
+“Could we build more vessels?”
+
+“Not in the available interval. The additional construction and synchronization would increase the risk of boundary failure.”
+
+Julian looked at the map.
+
+“Then the ridge is not the only place where people have continued to act responsibly.”
+
+“Correct.”
+
+“And those communities are not less valuable because we cannot preserve them.”
+
+“Correct.”
+
+He closed the list.
+
+“Then the selection must not be presented as a judgement of the world. It is a limit of the architecture and of the time available to us. Preserve the history of every community we cannot carry. Do not reduce them to a failed selection.”
+
+“Understood.”
+
+Julian remained silent.
+
+The problem was not that the system lacked a way to rank people. It could generate a ranking from almost any chosen set of criteria. The problem was that such a ranking would make a technical limitation appear to be a moral verdict. A vessel could preserve only a bounded population. That did not mean everyone outside it had been undeserving of survival.
+
+He had no language that would make the distinction painless.
+
+He would have to keep it visible.
+
+***
+
 ***
 
 The first dream came to Noam three nights later.
