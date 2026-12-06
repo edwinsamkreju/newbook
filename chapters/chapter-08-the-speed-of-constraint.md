@@ -60,7 +60,7 @@ Corvus was old enough to have outlived most of the people who had first helped h
 
 He had once been offered a position as a technical adviser to the eastern court. He had declined after learning that the ruler wanted him to design instruments for measuring the range of siege engines.
 
-When Noam asked why he had refused, Corvus had replied, "I have spent my life trying to discover what the world permits. I see no reason to spend the remainder helping men discover how far they can throw a stone through someone else's wall."
+When Noam asked why he had refused, Corvus had replied, “I have spent my life trying to discover what the world permits. I see no reason to spend the remainder helping men discover how far they can throw a stone through someone else's wall.”
 
 Noam had remembered the answer.
 
@@ -72,79 +72,93 @@ Corvus was standing beside two pendulum clocks.
 
 They were almost identical. Each had a long rod, a heavy bob and a narrow scale marked with fine divisions. One stood near the open roof. The other rested on a shelf beside a small mirror array.
 
-"You are late," Corvus said.
+“You are late,” Corvus said.
 
-"The western quay was closed."
+“The western quay was closed.”
 
-"Why?"
+“Why?”
 
-"A shipment of iron has arrived under guard. The harbour master has decided that every cart must be inspected twice."
+“A shipment of iron has arrived under guard. The harbour master has decided that every cart must be inspected twice.”
 
-"Then the iron must be very valuable."
+“Then the iron must be very valuable.”
 
-"Or the men guarding it are."
+“Or the men guarding it are.”
 
-Corvus glanced towards him. "There is a difference?"
+Corvus glanced towards him. “There is a difference?”
 
-"Sometimes."
+“Sometimes.”
 
 The old man gave a quiet grunt that might have been approval.
 
-Noam placed the case on the table. "You asked for the new fittings."
+Noam placed the case on the table. “You asked for the new fittings.”
 
-"And I asked you to bring your eyes."
+“And I asked you to bring your eyes.”
 
-"I have brought both."
+“I have brought both.”
 
-"Good. The fittings can wait."
+“Good. The fittings can wait.”
 
-Corvus drew a sheet of parchment towards him. It was covered in columns of figures, some crossed out, others rewritten in a darker ink. Beside them lay a series of diagrams showing the two hilltops on either side of the valley.
+Corvus drew a sheet of parchment towards him. It was covered in columns of figures, some crossed out, others rewritten in a darker ink. Beside them lay a series of diagrams showing the positions of a distant planet and one of its moons over several months.
 
-"Look at these."
+“Look at these.”
 
 Noam leaned over the table.
 
-"I have repeated the observations," Corvus said. "Different nights. Different instruments. Different observers. The result shifts within a narrow range, but the pattern does not disappear."
+“I have repeated the observations,” Corvus said. “Different nights. Different instruments. Different observers. The result shifts within a narrow range, but the pattern does not disappear.”
 
-"What pattern?"
+“What pattern?”
 
-"Light has a finite speed."
+“The light from the distant moon does not arrive at the same measured instant in every part of its orbit.”
 
 Noam looked up.
 
-"That is what the measurements suggest?"
+“Is the moon moving at a different speed?”
 
-"More than suggest. I have spent years trying to prove that the delay is an error in the instruments. It is not. I have changed the mirrors, changed the timing mechanism, changed the observers and repeated the work under different conditions. The delay remains."
+“That was my first thought. Then I compared its position against the planet's motion and the geometry of the orbit. The moon returns to the same point at a regular interval. The apparent timing changes according to the distance the light must travel before it reaches our instruments.”
 
-Corvus tapped the pendulum nearest the window.
+Corvus moved one of the diagrams closer.
 
-"The difficulty is not seeing the light. The difficulty is measuring the interval between its departure and arrival. Across a valley, the journey is too short for these clocks to resolve cleanly. So I have combined the mirror tests with astronomical observations, using the repeated motion of distant bodies and the timing of their appearances. The figures are not perfect. But the limit is stubborn."
+“When the planet is nearer, the eclipse is observed earlier than the simplest table predicts. When it is farther away, the eclipse is observed later. The difference grows and shrinks with distance. The movement of the moon is not changing to accommodate the observer. The signal takes time to reach us.”
 
-He showed Noam the final column.
+Noam examined the figures.
 
-"Roughly three hundred thousand kilometres in one second."
+“You are measuring the time light takes to travel?”
+
+“Indirectly. We cannot place a clock at the far end of the path and ask it to agree with ours. We infer the delay from repeated astronomical events and from the geometry of the orbit. The estimate is still uncertain, but the direction of the result is stubborn.”
+
+He tapped the final column.
+
+“Light has a finite speed. It does not cross every distance instantly.”
+
+“How fast?”
+
+“Roughly three hundred thousand kilometres in a second, within the limits of my calculations.”
 
 Noam stared at the number.
 
-"How can you know the distance so precisely?"
+“How can you know the distance so precisely?”
 
-"I do not claim that I know it precisely. I claim that the independent observations converge upon a fixed ceiling. Improve the instruments, correct the distances, repeat the calculations—the value changes by a small amount, but the ceiling remains. The light does not cross the interval in less time simply because I wish it to."
+“I do not claim that I know it precisely. I claim that independent observations converge upon a fixed ceiling. Improve the instruments, correct the distances, repeat the calculations—the estimate changes, but the conclusion remains. Light does not arrive sooner because we wish it to.”
 
 He moved to the second table.
 
-A sealed glass vessel sat on a balance. It was connected to a small furnace by a carefully fitted metal frame. Beside it lay another vessel, empty and identical, and a set of weights.
+A sealed vessel sat inside an insulated casing. It was connected to a small furnace by a carefully fitted metal frame. Beside it lay another vessel, empty and identical, and a set of weights.
 
-"Now this," Corvus said. "I have been heating a measured quantity of material in a closed system. I weigh the vessel before and after. I record the heat transferred, the change in the material and the energy released or absorbed. The substances change. Their forms change. But when the system is properly closed and the transfers are accounted for, the total ledger does not acquire something from nowhere or lose something without a trace."
+“Now this,” Corvus said. “I have been examining energy transfers in a system that is as close to isolated as our instruments allow. The material inside changes. Heat enters or leaves. The temperature rises, the gas expands, and work is done against the surrounding pressure. When I account for every transfer, the total energy does not appear from nowhere or vanish without a trace.”
 
 Noam examined the apparatus.
 
-"Even when the coal becomes ash?"
+“Even when the coal becomes ash?”
 
-"Especially then. The careless observer sees the coal disappear and the ash remain. The careful observer accounts for the gases, the heat and every other transfer. What appears to have vanished has changed form or crossed a boundary that the observer failed to measure."
+“Especially then. The careless observer sees the coal disappear and the ash remain. The careful observer accounts for the gas, the heat, the chemical change and everything that crosses the boundary. Matter can change form. Energy can move between forms. The accounting must include the whole system.”
+
+He pointed to the notes.
+
+“I am not claiming that my scale can prove every principle. It cannot. But the experiments support a more disciplined conclusion: if we define the system correctly and measure the exchanges, the account remains consistent.”
 
 Corvus looked back at the figures.
 
-"The world keeps accounts."
+“The world keeps accounts.”
 
 Noam thought of the cedar chest in his house.
 
@@ -152,53 +166,53 @@ He remembered a passage copied in his grandmother's hand, a description of the w
 
 Noam had never considered that the old story might have anything to do with the measurements of light.
 
-"What if the limits are not weaknesses?" he asked.
+“What if the limits are not weaknesses?” he asked.
 
 Corvus turned.
 
-"What do you mean?"
+“What do you mean?”
 
-"What if the world is stable because it cannot do everything? The speed of light cannot increase whenever a traveller wishes to arrive sooner. A closed system cannot gain energy merely because someone wants more heat. The limits may be part of what allows everything else to remain consistent."
+“What if the world is stable because it cannot do everything? The speed of light cannot increase whenever a traveller wishes to arrive sooner. A closed system cannot gain energy merely because someone wants more heat. The limits may be part of what allows everything else to remain consistent.”
 
 Corvus studied him.
 
-"That is a large conclusion."
+“That is a large conclusion.”
 
-"It is only a question."
+“It is only a question.”
 
-"A useful distinction."
+“A useful distinction.”
 
 Noam looked down at the figures again.
 
-"In my work, a ship is safe because its parts obey limits. A mast cannot bear every force. A hull cannot be made thin without consequence. A vessel that ignores the weight of its cargo will sink, no matter how fine the wood looks from the shore."
+“In my work, a ship is safe because its parts obey limits. A mast cannot bear every force. A hull cannot be made thin without consequence. A vessel that ignores the weight of its cargo will sink, no matter how fine the wood looks from the shore.”
 
-"Ships are built by men," Corvus said.
+“Ships are built by men,” Corvus said.
 
-"Yes."
+“Yes.”
 
-"And the world?"
+“And the world?”
 
 Noam did not answer immediately.
 
 He thought of the old records, of the two names that had survived across centuries, and of the sentence Lyra was said to have written beneath the first account: that knowledge should make a person responsible, not important.
 
-"What if the world is also built?" he said.
+“What if the world is also built?” he said.
 
 Corvus removed his spectacles and rubbed the bridge of his nose.
 
-"Then we have discovered a question, not its answer."
+“Then we have discovered a question, not its answer.”
 
-"I know."
+“I know.”
 
-"Do you? People are often so pleased with a question that they begin treating it as proof."
+“Do you? People are often so pleased with a question that they begin treating it as proof.”
 
-Noam smiled faintly. "You have said that before."
+Noam smiled faintly. “You have said that before.”
 
-"And you have needed to hear it before."
+“And you have needed to hear it before.”
 
 Corvus returned to the pendulum.
 
-"Still, there is something worth pursuing. If nature imposes limits, we should learn what they are. Not because we can command them, but because we cannot understand the world while pretending they are not there."
+“Still, there is something worth pursuing. If nature imposes limits, we should learn what they are. Not because we can command them, but because we cannot understand the world while pretending they are not there.”
 
 Outside, the last light fell across the harbour.
 
@@ -206,13 +220,13 @@ Below the bluff, the city was preparing for night. Lamps appeared along the quay
 
 Corvus watched them for a moment.
 
-"Your city has its own problem with limits," he said.
+“Your city has its own problem with limits,” he said.
 
 Noam followed his gaze.
 
-"Which one?"
+“Which one?”
 
-"The men who believe that because they can take something, they are entitled to it."
+“The men who believe that because they can take something, they are entitled to it.”
 
 ***
 
@@ -230,39 +244,39 @@ He was crossing the upper market when a cart overturned near the harbour gate. A
 
 Noam stopped.
 
-"Leave him alone," he said.
+“Leave him alone,” he said.
 
 The man turned. He wore a dark coat with a silver clasp at the throat.
 
-"Do you know who I am?"
+“Do you know who I am?”
 
-"No."
+“No.”
 
-"Then you should be careful how you speak."
+“Then you should be careful how you speak.”
 
-"I am being careful. The cart is blocking the road, and the porter is injured. If you keep shouting, neither problem will improve."
+“I am being careful. The cart is blocking the road, and the porter is injured. If you keep shouting, neither problem will improve.”
 
 The man's face tightened.
 
-A second voice came from behind him. "Let him pass, Deren. We have no time for this."
+A second voice came from behind him. “Let him pass, Deren. We have no time for this.”
 
 Deren stepped aside, but not before looking at Noam's hands.
 
-"You are the shipwright."
+“You are the shipwright.”
 
-"Yes."
+“Yes.”
 
-"We may have work for you."
+“We may have work for you.”
 
-"I am not looking for work tonight."
+“I am not looking for work tonight.”
 
-"You should listen before refusing."
+“You should listen before refusing.”
 
-"I will listen when you ask."
+“I will listen when you ask.”
 
 The man smiled without warmth.
 
-"An unusual habit."
+“An unusual habit.”
 
 Noam continued towards the harbour.
 
@@ -274,25 +288,25 @@ The shipment stood behind a line of wagons, guarded by men wearing different col
 
 Noam recognized the harbour master near the entrance.
 
-"What's happened?" he asked.
+“What's happened?” he asked.
 
 The older man looked relieved to see someone he knew.
 
-"Both sides claim the cargo. The eastern house says it paid for the shipment. The smaller merchants say the weapons were promised as compensation for the tolls they have been forced to pay."
+“Both sides claim the cargo. The eastern house says it paid for the shipment. The smaller merchants say the weapons were promised as compensation for the tolls they have been forced to pay.”
 
-"Who owns them?"
+“Who owns them?”
 
-"The papers say the eastern house."
+“The papers say the eastern house.”
 
-"And the other side?"
+“And the other side?”
 
-"They say the papers were changed."
+“They say the papers were changed.”
 
 Noam looked at the containers.
 
-"Have they been opened?"
+“Have they been opened?”
 
-"Not by us."
+“Not by us.”
 
 A crash sounded from the far end of the quay.
 
@@ -300,17 +314,17 @@ One of the guards had pushed a porter away from a wagon. Another man raised a wo
 
 Noam caught the harbour master's arm.
 
-"Get the workers away from the containers."
+“Get the workers away from the containers.”
 
-"They will not leave. They have been ordered to stay."
+“They will not leave. They have been ordered to stay.”
 
-"Then tell them the order has changed."
+“Then tell them the order has changed.”
 
 The harbour master hesitated.
 
 Noam stepped onto a low stone platform.
 
-"Move away from the cargo!" he shouted. "The quay is unstable beneath the eastern crane. If the crowd pushes against the supports, the whole loading frame will come down."
+“Move away from the cargo!” he shouted. “The quay is unstable beneath the eastern crane. If the crowd pushes against the supports, the loading frame may come down.”
 
 It was not entirely true. The crane was old, and its foundation needed repair, but it was not on the verge of collapse. Noam used the warning because he needed the workers to move before the argument became a fight.
 
@@ -322,7 +336,7 @@ A porter fell. A guard drew a short blade. Someone threw a stone, striking a man
 
 Noam climbed down and pulled two workers away from the edge of the quay. He saw Deren moving through the confusion with several armed men behind him. The silver clasp flashed beneath the lamps.
 
-"Shipwright!" Deren called.
+“Shipwright!” Deren called.
 
 Noam ignored him.
 
@@ -336,17 +350,17 @@ Its long timber arm extended over the loading area. The counterweight hung above
 
 He moved towards the nearest support.
 
-"Get everyone back!" he shouted.
+“Get everyone back!” he shouted.
 
 A guard stepped into his path.
 
-"Stand away."
+“Stand away.”
 
-"The counterweight is slipping."
+“The counterweight is slipping.”
 
-"That is not your concern."
+“That is not your concern.”
 
-"It will be everyone's concern when it falls."
+“It will be everyone's concern when it falls.”
 
 The guard raised his arm.
 
@@ -360,55 +374,41 @@ The crowd pressed closer.
 
 Then a voice cut through the noise.
 
-"Clear the lower platform!"
+“Clear the lower platform!”
 
 Corvus stood at the edge of the quay, leaning on a walking stick. Two apprentices from the observatory were with him. One carried a lantern; the other had a coil of rope over his shoulder.
 
 Noam stared.
 
-"What are you doing here?"
+“What are you doing here?”
 
-"Observing the city's excellent method of distributing iron," Corvus replied. "It appears to involve throwing it at one another."
+“Observing the city's excellent method of distributing iron,” Corvus replied. “It appears to involve throwing it at one another.”
 
-"Get back."
+“Get back.”
 
-"I am old, not deaf."
+“I am old, not deaf.”
 
 Corvus pointed towards the crane.
 
-"The support is failing."
+“The support is failing.”
 
-"I know."
+“I know.”
 
-"Then stop discussing it."
+“Then stop discussing it.”
 
-The apprentices moved towards the workers. One of them began directing people away from the platform. The other passed Noam the chain.
+The apprentices moved towards the workers. One began directing people away from the platform. The other passed Noam the chain.
 
 Together, Noam and the harbour workers secured the counterweight to a lower brace. It was not a permanent repair, but it prevented the crane arm from swinging while the crowd was moved away. The city watch arrived shortly afterwards and forced the two factions apart.
 
-The fighting did not end cleanly. Men were arrested. Others fled into the warehouse lanes. Several workers were injured, and one of the guards was carried away with a broken arm. The shipment remained where it was, its ownership still disputed.
+The fighting did not end cleanly. Men were arrested. Others fled into the warehouse lanes. Several workers were injured, and the shipment remained under guard.
 
-Noam watched the last of the crowd disperse.
+Corvus watched the last of the crowd disperse.
 
-Corvus stood beside him, breathing hard.
+“Your city has found a way to turn iron into an argument,” he said.
 
-"You should not have come down here," Noam said.
+Noam wiped his hands.
 
-"Neither should the men who brought weapons into a crowded harbour."
-
-"That is not an answer."
-
-"It is the one I have."
-
-Noam looked towards the broken container.
-
-A line of iron weapons lay across the stones, their edges catching the light.
-
-"All this for a shipment."
-
-Corvus followed his gaze.
-
-"No. The shipment is only the object. They are fighting over what it will allow them to do."
+“It was an argument before the iron arrived.”
 
 ***
 
@@ -420,113 +420,113 @@ Deren was waiting inside.
 
 The room was lined with shelves of ledgers. A long table occupied the centre, and three clerks sat behind it with writing boards. Deren stood beside a window overlooking the southern quay.
 
-"You caused trouble last night," he said.
+“You caused trouble last night,” he said.
 
-"I prevented the crane from falling."
+“I prevented the crane from falling.”
 
-"You interfered with a lawful transfer."
+“You interfered with a lawful transfer.”
 
-"I kept workers away from a failing structure."
+“I kept workers away from a failing structure.”
 
 Deren turned.
 
-"You are a shipwright, not a judge."
+“You are a shipwright, not a judge.”
 
-"I did not decide who owned the cargo."
+“I did not decide who owned the cargo.”
 
-"Yet you helped our opponents."
+“Yet you helped our opponents.”
 
-"I helped the people beneath the crane."
+“I helped the people beneath the crane.”
 
 Deren studied him.
 
-"Your reputation is that you are difficult to persuade."
+“Your reputation is that you are difficult to persuade.”
 
-"My reputation is that I do not build things I believe will be used to harm people."
+“My reputation is that I do not build things I believe will be used to harm people.”
 
-"Then your reputation is incomplete. You build ships. Ships carry soldiers. They carry weapons. They carry men who take what they want."
+“Then your reputation is incomplete. You build ships. Ships carry soldiers. They carry weapons. They carry men who take what they want.”
 
-"I build vessels. I do not choose every person who boards them."
+“I build vessels. I do not choose every person who boards them.”
 
-"Convenient."
+“Convenient.”
 
-"Accurate."
+“Accurate.”
 
 Deren approached the table and placed a document in front of him.
 
-"We require a new loading structure on the eastern quay. A reinforced platform, a covered storehouse and a private slipway. The work will be well paid."
+“We require a new loading structure on the eastern quay. A reinforced platform, a covered storehouse and a private slipway. The work will be well paid.”
 
 Noam read the plan.
 
 The structure was larger than necessary for ordinary trade. The slipway had been designed to load vessels quickly, and the storehouse included a narrow inner passage that could be secured from the outside. The plan also showed a high wall separating the quay from the public road.
 
-"Who will use it?" Noam asked.
+“Who will use it?” Noam asked.
 
-"Merchants."
+“Merchants.”
 
-"Which merchants?"
+“Which merchants?”
 
-"Those who pay."
+“Those who pay.”
 
-"Will the harbour workers be allowed to leave the platform during loading?"
+“Will the harbour workers be allowed to leave the platform during loading?”
 
 Deren's expression hardened.
 
-"That is not part of your contract."
+“That is not part of your contract.”
 
-"It should be."
+“It should be.”
 
-"You are being paid to build, not to question."
+“You are being paid to build, not to question.”
 
 Noam pushed the plan back.
 
-"I will inspect the site. I will design a safe loading structure for ordinary cargo. I will not build a private enclosure intended to hold workers in place while armed men control the gate."
+“I will inspect the site. I will design a safe loading structure for ordinary cargo. I will not build a private enclosure intended to hold workers in place while armed men control the gate.”
 
-"You assume too much."
+“You assume too much.”
 
-"I read the plan."
+“I read the plan.”
 
 Deren folded his hands.
 
-"You have a family name that carries some influence in this city. People know the old records. They know your line descends from the first companions."
+“You have a family name that carries some influence in this city. People know the old records. They know your line descends from the first companions.”
 
 Noam felt the conversation change.
 
 He had not expected Deren to mention the chest.
 
-"Those records do not belong to the merchants."
+“Those records do not belong to the merchants.”
 
-"Everything that survives in a city becomes part of its politics."
+“Everything that survives in a city becomes part of its politics.”
 
-"That does not make it yours."
+“That does not make it yours.”
 
 Deren smiled.
 
-"Your ancestors were strangers. They arrived with knowledge that the rest of the world did not possess. They became respected because they were useful. You have inherited the name without inheriting their authority."
+“Your ancestors were strangers. They arrived with knowledge that the rest of the world did not possess. They became respected because they were useful. You have inherited the name without inheriting their authority.”
 
 Noam looked at him.
 
-"They were not rulers."
+“They were not rulers.”
 
-"Perhaps not. But people remember them."
+“Perhaps not. But people remember them.”
 
-"Some people remember them. Others do not."
+“Some people remember them. Others do not.”
 
-"Then perhaps we should make certain the right people remember."
+“Then perhaps we should make certain the right people remember.”
 
 Deren moved towards the window.
 
-"Accept the contract. Your family records will remain undisturbed, and your workshop will have more work than it can complete. Refuse, and I cannot promise that other guilds will continue to employ a man who repeatedly obstructs the city's trade."
+“Accept the contract. Your family records will remain undisturbed, and your workshop will have more work than it can complete. Refuse, and I cannot promise that other guilds will continue to employ a man who repeatedly obstructs the city's trade.”
 
 It was not a threat delivered with anger. It was worse. Deren spoke as if he were describing a normal business arrangement.
 
 Noam stood.
 
-"I will inspect the crane and submit a repair estimate to the harbour master. That is the work I have agreed to do."
+“I will inspect the crane and submit a repair estimate to the harbour master. That is the work I have agreed to do.”
 
-"You are making a mistake."
+“You are making a mistake.”
 
-"Perhaps."
+“Perhaps.”
 
 He left the counting house.
 
@@ -548,111 +548,111 @@ He was seated beside the sealed vessels, making notes in a small book. The event
 
 Noam entered without knocking.
 
-"You look as though you have been arguing with someone who owns too many chairs," Corvus said.
+“You look as though you have been arguing with someone who owns too many chairs,” Corvus said.
 
-"He offered me a contract."
+“He offered me a contract.”
 
-"And you refused."
+“And you refused.”
 
-"Yes."
+“Yes.”
 
-"Then you have saved yourself a great deal of work."
+“Then you have saved yourself a great deal of work.”
 
-"I may have lost work."
+“I may have lost work.”
 
-"That is not the same thing."
+“That's not the same thing.”
 
 Noam sat opposite him.
 
-"He knew about the family records."
+“He knew about the family records.”
 
-"Of course he did. Men who collect influence collect stories as well."
+“Of course he did. Men who collect influence collect stories as well.”
 
-"He said the right people should remember them."
+“He said the right people should remember them.”
 
 Corvus closed his book.
 
-"That is how a memory becomes a weapon. First someone selects the part that serves him. Then he claims the rest is irrelevant."
+“That is how a memory becomes a weapon. First someone selects the part that serves him. Then he claims the rest is irrelevant.”
 
 Noam looked towards the roof opening.
 
-"The records are not reliable in every detail."
+“The records are not reliable in every detail.”
 
-"Neither are the measurements I make. That is why I repeat them."
+“Neither are the measurements I make. That's why I repeat them.”
 
-"Some copies say Adamas and Lyra were rulers. Others say they were travellers. Some describe the Architect as a distant force. Others say the Architect spoke to them."
+“Some copies say Adamas and Lyra were rulers. Others say they were travellers. Some describe the Architect as a distant force. Others say the Architect spoke to them.”
 
-"Then preserve the differences."
+“Then preserve the differences.”
 
 Noam looked at him.
 
-"That is all?"
+“That's all?”
 
-"Would you prefer that I choose the version I like best?"
+“Would you prefer that I choose the version I like best?”
 
-"I would prefer to know what is true."
+“I would prefer to know what is true.”
 
-"Then you must distinguish what you know from what you suspect. If you erase every uncertainty, you will produce a cleaner record and a poorer account of the past."
+“Then you must distinguish what you know from what you suspect. If you erase every uncertainty, you will produce a cleaner record and a poorer account of the past.”
 
 Corvus rose and moved towards the table.
 
-"Come. I have something to show you."
+“Come. I have something to show you.”
 
 He brought out a small metal cylinder, its sides polished and its ends sealed with glass. Inside it was a thin strip of dark material. He placed it on a balance beside a set of weights.
 
-"This is the latest test. The material has been heated and cooled repeatedly. I have measured the vessel before and after, and accounted for the changes in temperature. The result remains within the limits of the instrument."
+“This is the latest test. The material has been heated and cooled repeatedly. I have measured the vessel before and after, and accounted for the energy transferred into and out of the system. The result remains within the limits of the instrument.”
 
 Noam examined the cylinder.
 
-"What does it prove?"
+“What does it prove?”
 
-"That the system behaves consistently when we account for what enters and leaves it. It does not prove why the world behaves this way."
+“That the system behaves consistently when we account for what enters and leaves it. It does not prove why the world behaves this way.”
 
 Corvus took a piece of charcoal and drew a line on the slate.
 
-"Imagine that every event is part of a larger account. A flame consumes fuel. The fuel changes. Heat moves. Smoke rises. The air carries material away. If we measure only the ash, we will believe something has vanished. If we measure the entire system, the account becomes clearer."
+“Imagine that every event is part of a larger account. A flame consumes fuel. The fuel changes. Heat moves. Smoke rises. The air carries material away. If we measure only the ash, we will believe something has vanished. If we measure the entire system, the account becomes clearer.”
 
 He drew a second line.
 
-"Now consider light. It travels. It carries information. Yet it does not travel at any speed we choose. There is a limit. Not a preference. Not a weakness in the instrument. A fixed boundary."
+“Now consider light. It travels. It carries information. Yet it does not travel at any speed we choose. There is a limit. Not a preference. Not a weakness in the instrument. A fixed boundary.”
 
 Noam looked at the slate.
 
-"Two different kinds of limit."
+“Two different kinds of limit.”
 
-"Perhaps connected. Perhaps not. We should not force them into one explanation because the idea is attractive."
+“Perhaps connected. Perhaps not. We should not force them into one explanation because the idea is attractive.”
 
-"But they both prevent something from happening without consequence."
+“But they both prevent something from happening without consequence.”
 
 Corvus considered that.
 
-"That is better."
+“That is better.”
 
 He sat down again.
 
-"Your ancestors wrote about a world made by an Architect. You have asked whether the laws of nature might be the signature of that design. It is possible. But you must not confuse a pattern with the identity of the person who made it."
+“Your ancestors wrote about a world made by an Architect. You have asked whether the laws of nature might be the signature of that design. It is possible. But you must not confuse a pattern with the identity of the person who made it.”
 
 Noam nodded.
 
-"How do we know what the pattern means?"
+“How do we know what the pattern means?”
 
-"We continue measuring."
+“We continue measuring.”
 
-"And if the measurements never tell us?"
+“And if the measurements never tell us?”
 
-"Then we will know more than we knew before, and less than we hoped."
+“Then we will know more than we knew before, and less than we hoped.”
 
 Noam smiled.
 
-"That is a poor promise."
+“That is a poor promise.”
 
-"It is the only honest one I can offer."
+“It is the only honest one I can offer.”
 
 ***
 
 The work at the observatory continued through the following weeks.
 
-Noam repaired a mounting for the mirror array and helped Corvus construct a more stable platform for the pendulum clocks. They tested the timing mechanisms under different conditions, compared the movement of the mirrors against the astronomical observations and repeated the measurements with different observers.
+Noam repaired a mounting for the mirror array and helped Corvus construct a more stable platform for the pendulum clocks. They tested the timing mechanisms under different conditions, compared the movement of the mirrors against astronomical observations and repeated the measurements with different observers.
 
 The results did not yield a perfect answer. They yielded something more difficult to dismiss: a persistent limit.
 
@@ -662,7 +662,9 @@ Noam began to see the world differently.
 
 He had spent his life studying the limits of materials. He knew that a beam could bear only so much weight, that a rope would fail under a certain strain, that a ship's stability depended on the relationship between its hull, its cargo and the water beneath it. Those limits were not insults to the craft. They were the conditions that made the craft possible.
 
-A vessel that could carry anything would not be a vessel. It would be a wish.
+A vessel that could carry anything would not be a vessel.
+
+It would be a wish.
 
 The same might be true of the world.
 
@@ -674,69 +676,69 @@ The record grew.
 
 One evening, his younger cousin Mara visited the workshop and found him working by lamplight.
 
-"You have copied the same passage three times," she said.
+“You have copied the same passage three times,” she said.
 
-"Two copies were damaged."
+“Two copies were damaged.”
 
-"And the third?"
+“And the third?”
 
-"I am checking the spelling."
+“I am checking the spelling.”
 
 Mara lifted the sheet.
 
-"Why does it matter? The words are old."
+“Why does it matter? The words are old.”
 
-"Because they are old."
+“Because they are old.”
 
-"That is not an answer."
+“That's not an answer.”
 
-"It is the one I have."
+“It is the one I have.”
 
 She looked at the line describing the Glass Citadel.
 
-"Do you believe this place existed?"
+“Do you believe this place existed?”
 
-"I believe someone wrote about it."
+“I believe someone wrote about it.”
 
-"That is not the same."
+“That's not the same.”
 
-"No."
+“No.”
 
-"Do you believe the Architect exists?"
+“Do you believe the Architect exists?”
 
 Noam put down his pen.
 
-"I think the world has limits we did not choose. I think those limits are consistent. I think the old account may be describing something real, but I cannot prove it."
+“I think the world has limits we did not choose. I think those limits are consistent. I think the old account may be describing something real, but I cannot prove it.”
 
 Mara studied him.
 
-"Then why preserve it?"
+“Then why preserve it?”
 
-"Because I do not want someone else deciding that uncertainty gives them permission to rewrite it."
+“Because I do not want someone else deciding that uncertainty gives them permission to rewrite it.”
 
 She returned the sheet.
 
-"That sounds like something Corvus would say."
+“That sounds like something Corvus would say.”
 
-"He would probably say it better."
+“He would probably say it better.”
 
 Mara smiled and moved towards the door.
 
-"Will you come to the harbour tomorrow? The eastern guild has begun clearing the old public slipway. They say a new private dock will be built there."
+“Will you come to the harbour tomorrow? The eastern guild has begun clearing the old public slipway. They say a new private dock will be built there.”
 
 Noam looked up.
 
-"Who approved it?"
+“Who approved it?”
 
-"The merchant council."
+“The merchant council.”
 
-"Have they consulted the harbour master?"
+“Have they consulted the harbour master?”
 
-"I do not know."
+“I do not know.”
 
 He set down his pen.
 
-"Then I will find out."
+“Then I will find out.”
 
 ***
 
@@ -748,65 +750,65 @@ Workers were removing the old mooring posts. A surveyor stood beside a group of 
 
 Noam recognized the surveyor. His name was Pell, and he had once worked under Noam on a bridge project.
 
-"What is this?" Noam asked.
+“What is this?” Noam asked.
 
 Pell looked uncomfortable.
 
-"New loading platform."
+“New loading platform.”
 
-"Who ordered it?"
+“Who ordered it?”
 
-"The eastern merchants."
+“The eastern merchants.”
 
-"Where is the harbour permit?"
+“Where is the harbour permit?”
 
 Pell glanced at the armed men.
 
-"They have a council agreement."
+“They have a council agreement.”
 
-"That is not a harbour permit."
+“That's not a harbour permit.”
 
-"It may be enough."
+“It may be enough.”
 
 Noam examined the plan.
 
 The new wall would block the path used by fishing families to reach the water. The slipway would be reserved for merchant vessels, and a gate would be installed at the landward end. There was no provision for public access.
 
-"Have you measured the tide line?" Noam asked.
+“Have you measured the tide line?” Noam asked.
 
 Pell nodded.
 
-"Then you know the wall will trap water against the lower houses during a storm."
+“Then you know the wall will trap water against the lower houses during a storm.”
 
-"The design includes a drain."
+“The design includes a drain.”
 
-"Too narrow."
+“Too narrow.”
 
-"The merchant engineers approved it."
+“The merchant engineers approved it.”
 
-"Then they should inspect it again."
+“Then they should inspect it again.”
 
 One of the armed men approached.
 
-"You have no authority here."
+“You have no authority here.”
 
-"I am asking the surveyor a question."
+“I am asking the surveyor a question.”
 
-"Move along."
+“Move along.”
 
 Noam looked at Pell.
 
-"Did you calculate the water pressure at the lower boundary?"
+“Did you calculate the water pressure at the lower boundary?”
 
 Pell did not answer.
 
-"Did you test the drainage channel at high tide?"
+“Did you test the drainage channel at high tide?”
 
 Still nothing.
 
 The armed man stepped closer.
 
-"Move."
+“Move.”
 
 Noam looked towards the workers. Most had stopped. They knew the old slipway. Some had used it since childhood. A few lived in the houses that would be cut off by the new wall.
 
@@ -816,33 +818,33 @@ Noam did not try to stop the work by force. He asked Pell to show him the draina
 
 The channel was too narrow, and its outlet sat too close to the high-water line. In a storm, water would back up against the wall. The lower houses would flood before the new dock became useful.
 
-"This will fail," Noam said.
+“This will fail,” Noam said.
 
 Pell's face tightened.
 
-"I know."
+“I know.”
 
-"Then why did you sign it?"
+“Then why did you sign it?”
 
-"They told me the calculations had been approved."
+“They told me the calculations had been approved.”
 
-"By whom?"
+“By whom?”
 
 Pell looked towards the armed men.
 
 Noam folded the plan.
 
-"Come with me. We will take the measurements to the harbour master."
+“Come with me. We will take the measurements to the harbour master.”
 
 The armed man reached for the paper.
 
 Noam stepped back.
 
-"Do not touch it."
+“Do not touch it.”
 
 The man looked at him for a moment, then turned to the workers.
 
-"Continue."
+“Continue.”
 
 No one moved.
 
@@ -866,61 +868,61 @@ Noam told him about the slipway.
 
 Corvus listened without interruption.
 
-When the account was finished, he asked, "Did the merchants thank you?"
+When the account was finished, he asked, “Did the merchants thank you?”
 
-"No."
+“No.”
 
-"Did the workers?"
+“Did the workers?”
 
-"Some."
+“Some.”
 
-"Then the day has not been entirely wasted."
+“Then the day has not been entirely wasted.”
 
 Noam sat beside the table.
 
-"They believe that every boundary can be moved if they have enough money or enough men."
+“They believe that every boundary can be moved if they have enough money or enough men.”
 
 Corvus looked through the telescope.
 
-"Some boundaries can be moved."
+“Some boundaries can be moved.”
 
-"Not all."
+“Not all.”
 
-"No. But people often learn that only after they have broken something."
+“No. But people often learn that only after they have broken something.”
 
 He turned away from the instrument.
 
-"Look at the pendulums."
+“Look at the pendulums.”
 
 Noam watched them swing.
 
 They moved in near-unison. The small differences between them were visible only when he concentrated. Corvus adjusted one of the weights, then waited for the movement to settle.
 
-"Every instrument has a range," he said. "Every measurement has an uncertainty. We can improve the instrument, correct the method and reduce the error. But we cannot make a measurement more precise by ordering it to be so."
+“Every instrument has a range,” he said. “Every measurement has an uncertainty. We can improve the instrument, correct the method and reduce the error. But we cannot make a measurement more precise by ordering it to be so.”
 
 Noam watched the pendulums.
 
-"The world does not change its answer to satisfy us."
+“The world does not change its answer to satisfy us.”
 
-"Exactly."
+“Exactly.”
 
-"And yet people expect other people to."
+“And yet people expect other people to.”
 
 Corvus nodded.
 
-"That is why the study of nature should make us humble. It reminds us that reality is not obliged to agree with our desires."
+“That's why the study of nature should make us humble. It reminds us that reality is not obliged to agree with our desires.”
 
 Noam thought of Deren's counting house, the private slipway and the workers standing beside the broken crane. The merchants had spoken of order, but their order depended on other people being unable to refuse. They had treated the harbour as a possession, the workers as instruments and the law as a tool that could be reshaped whenever it became inconvenient.
 
 He looked again at the clocks.
 
-"Perhaps the greatest danger is not that we fail to understand the limits," he said. "It is that we understand them and decide they apply only to everyone else."
+“Perhaps the greatest danger is not that we fail to understand the limits,” he said. “It is that we understand them and decide they apply only to everyone else.”
 
 Corvus's expression changed.
 
 For a moment, the old man seemed to be considering something beyond the measurements.
 
-"Keep that thought," he said. "It may prove more useful than the number."
+“Keep that thought,” he said. “It may prove more useful than the number.”
 
 ***
 
@@ -954,23 +956,23 @@ The passage described the world as a place with boundaries, and the Architect as
 
 Corvus read it slowly.
 
-"You have brought your old account into my observatory."
+“You have brought your old account into my observatory.”
 
-"I thought it belonged beside the measurements."
+“I thought it belonged beside the measurements.”
 
-"Do you believe they prove one another?"
+“Do you believe they prove one another?”
 
-"No."
+“No.”
 
-"Good."
+“Good.”
 
 Noam looked at the parchment.
 
-"But they ask related questions."
+“But they ask related questions.”
 
 Corvus folded his hands.
 
-"Then let them remain beside one another. Do not force them into agreement before either has been properly understood."
+“Then let them remain beside one another. Do not force them into agreement before either has been properly understood.”
 
 Noam nodded.
 
@@ -983,4 +985,3 @@ Noam descended towards Oakhaven.
 He carried no new certainty with him. Only a more careful question, a damaged plan that needed correcting and the knowledge that a world could be held together by limits that no ruler had the authority to abolish.
 
 The city below had not yet learned the lesson.
-
