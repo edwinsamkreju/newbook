@@ -82,6 +82,48 @@ He had built a world that could surprise him.
 
 “Director,” Atlas said, “the Companion Project is ready for its next authorization.”
 
+He had built a world that could surprise him.
+
+A small window opened at the edge of the display. It showed the observatory in the eastern basin: a stone chamber with a narrow roof aperture and instruments that had been repaired so many times that no two fittings were alike. Two scholars were arguing over a series of observations. One believed their seasonal calendar was wrong; the other thought the fault lay in a copied table.
+
+“Can you enlarge their records?” Julian asked.
+
+The display brought the parchment into focus. The marks were irregular, but the sequence was clear. A pair of observers had recorded the same stellar movement from different locations. Their estimates disagreed by a small margin.
+
+“Are they asking for assistance?” Julian said.
+
+“No request has been transmitted beyond their own community,” Threshold-01 replied.
+
+“Could we correct the table?”
+
+“Yes.”
+
+Julian watched the two scholars. The older one drew a line through a column and wrote a new figure. The younger man shook his head, took the parchment and began the calculation again.
+
+“Do not.”
+
+“Understood.”
+
+The younger scholar eventually found an error in the copied record. He pointed to it. The older man leaned closer, checked the earlier observations and slowly nodded. Neither had been certain. Neither had needed an outside answer to discover the mistake.
+
+Julian let the window close.
+
+“Record the result, but do not add it to their archive.”
+
+“Why?”
+
+“Because it is theirs. We can learn from it without claiming it.”
+
+The distinction had once seemed simple to him. Observe, preserve continuity, intervene only when the environment itself was at risk. The Simulation's native inhabitants had been given a world with rules, but not a programme of discoveries. Their mistakes belonged to them as much as their successes.
+
+“Understood,” Threshold-01 said.
+
+“Keep their local records intact.”
+
+“Confirmed.”
+
+“Director,” Atlas said, “the Companion Project is ready for its next authorization.”
+
 The planet faded. In its place appeared a clean-room schematic: a circular chamber surrounded by diagnostic equipment, with a humanoid figure standing at its centre.
 
 Julian's expression changed. The distant focus he had given the Simulation softened into something more personal.
