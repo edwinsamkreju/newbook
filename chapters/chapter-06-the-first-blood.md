@@ -302,6 +302,86 @@ Kaelen threw a small piece of grass at him.
 
 For a time, the brothers' differences gave the household balance. Kaelen could repair a plough, forge a new hinge or calculate how much grain a field should yield. Avel could keep the animals healthy, find new grazing ground and settle disputes among the younger herders. Their mother and father encouraged them both.
 
+One autumn afternoon, a neighbouring farmer brought a broken ploughshare to the workshop. Kaelen was the first to offer a repair. He examined the metal, proposed a new fitting and spent most of the afternoon shaping it. Avel helped by holding the timber steady and fetching tools from the shelf.
+
+When the farmer returned, he examined the repair and nodded.
+
+“You have made this stronger than it was before.”
+
+Kaelen straightened. “The old fitting was poorly made.”
+
+“It was. You have saved me a week's work.”
+
+The farmer placed a small bag of grain on the bench as payment, then added a second bundle for Avel.
+
+“And for you, young man. You carried half the tools.”
+
+Avel looked at the bundle.
+
+“You do not need to give me that.”
+
+“I know. Take it.”
+
+Kaelen watched the exchange. He had done the repair. Avel had carried tools. Yet the reward had been divided almost equally.
+
+After the farmer left, Kaelen pushed the grain bag towards his brother.
+
+“You can have the extra.”
+
+Avel looked at him. “Why?”
+
+“You did half the work.”
+
+“I did not.”
+
+“You carried the tools.”
+
+“You shaped the fitting.”
+
+Kaelen shrugged. “Then keep it.”
+
+Avel did not take it. Instead, he divided the grain and placed half in the household store.
+
+Lyra watched from the doorway. She waited until the boys had gone outside before speaking.
+
+“Did that bother you?” she asked Kaelen.
+
+“What?”
+
+“The payment.”
+
+“No.”
+
+“You gave your brother the larger share of the work.”
+
+“He did not take it.”
+
+“That is not what I asked.”
+
+Kaelen looked down at the workbench.
+
+“I did not want him to think I was keeping everything.”
+
+Lyra rested one hand on the frame.
+
+“Then tell him what you meant. Do not turn a generous act into a test he does not know he is taking.”
+
+Kaelen frowned.
+
+“I was not testing him.”
+
+“I know. But you were measuring something.”
+
+He looked at her, uncertain.
+
+Lyra sat beside him.
+
+“Your brother is not your rival. You can be proud of what you build without needing him to be less.”
+
+Kaelen nodded, though the lesson did not remain easy for him. Later that evening, he and Avel returned to the workshop and repaired another tool together. They laughed over a mistake in the first fitting and forgot the disagreement before supper.
+
+The memory would remain part of their childhood: one of the many small chances Kaelen had to learn that another person's success did not subtract from his own.
+
 Yet the old fracture within their inherited reasoning did not appear in equal ways.
 
 It did not arrive as a command, a hidden voice or a fixed moral destiny. The native inhabitants of the Simulation already possessed the full range of emotional capacities: affection, fear, pride, anger, envy, generosity, grief and the desire to belong. The Forbidden Branch had not introduced those capacities into the world. It had contained dense adversarial models showing how ordinary feelings and motives could be arranged into strategies of exploitation.
