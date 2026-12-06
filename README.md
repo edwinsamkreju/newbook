@@ -1,6 +1,6 @@
 # Heaven Corp — Master Continuity README
 
-**Purpose:** This file is a standing continuity supplement for all future chapter drafting. Read it together with the latest Master Story Bible, the original 11-chapter outline, and the current chapter files before writing any new chapter.
+**Purpose:** This file is a standing continuity supplement for all future chapter drafting. Read it together with the latest Master Continuity Reference, the original 11-chapter outline, and the current chapter files before writing any new chapter.
 
 **Status convention**
 - **Established direction:** The author has explicitly asked for this element to shape the later story.
@@ -14,14 +14,14 @@
 Before drafting or revising any chapter:
 
 1. Read this `README.md`.
-2. Consult the latest available **Heaven Corp Master Story Bible** in the user's ChatGPT Library. The current reference is `Heaven_Corp_Master_Story_Bible_v1.2.pdf` (and its DOCX counterpart).
+2. Consult the latest available **Heaven Corp Master Continuity Reference** in the user's ChatGPT Library. The current reference is `Heaven_Corp_Master_Story_Bible_v1.2.pdf` (and its DOCX counterpart).
 3. Consult the original outline **Untitled Science Fiction Novel (1).pdf**, especially the exact chapter being drafted and its position in the 11-chapter arc.
 4. Fetch the latest preceding chapter files from this repository's `main` branch. Check names, chronology, character knowledge, family lines, unresolved threads and established terminology.
 5. Preserve finalized canon. Keep proposed or undecided mechanics clearly provisional; do not silently convert them into facts.
 6. Draft the chapter as a scene-driven continuation of the outline. Prioritize consequential events, distinct character voices and clear causal progression over repeated philosophical exposition.
 7. After uploading a chapter, fetch it back from GitHub and verify that the stored content matches the submitted draft before reporting completion.
 
-**Source priority:** Explicit author decisions in the current conversation and this README take precedence over older speculative notes. The latest Master Story Bible governs previously established canon unless the author explicitly changes it. The original outline governs the intended chapter sequence and core beats. Existing chapters govern continuity of events already written.
+**Source priority:** Explicit author decisions in the current conversation and this README take precedence over older speculative notes. The latest Master Continuity Reference governs previously established canon unless the author explicitly changes it. The original outline governs the intended chapter sequence and core beats. Existing chapters govern continuity of events already written.
 
 ## 2. Later-arc intervention: the Great Flood and the redesign
 
