@@ -2,7 +2,7 @@
 
 *Part Two: Below*
 
-The first thing Adamas noticed was the weight.
+The first thing Adamas noticed was weight.
 
 It pressed against his chest, his arms, his legs—an insistence that every movement had to overcome something. Even breathing required effort. Air entered him in a cold rush, caught somewhere deep inside, and left again with a faint ache.
 
@@ -20,7 +20,7 @@ Nothing answered.
 
 He tried again, more deliberately.
 
-No company directory. No internal map. No environmental index. No voice from Atlas, Threshold-01 or Dominion-09. There was no signal to follow, no repository waiting to be searched, no quiet stream of information arranged around the question he had not yet finished forming.
+No company directory. No internal map. No environmental index. No voice from Atlas, Threshold-01 or Dominion-09. There was no signal to follow, no repository waiting to be searched, no quiet stream of information arranged around the question he had not finished forming.
 
 Only wind.
 
@@ -32,7 +32,7 @@ He drew another breath.
 
 The air stung.
 
-"Lyra."
+“Lyra.”
 
 His voice sounded rougher than it had in the atrium.
 
@@ -48,27 +48,27 @@ Pain was no longer a warning displayed in a diagnostic window. It was a direct i
 
 He tried again, more slowly. This time he reached Lyra and crouched beside her.
 
-"Lyra. Can you hear me?"
+“Lyra. Can you hear me?”
 
 Her eyes opened. She blinked at the grey sky, then turned towards him.
 
-"Adamas?"
+“Adamas?”
 
-"Yes."
+“Yes.”
 
 She looked at his face as though checking that the answer was real. Then her gaze moved past him to the river.
 
-"Where are we?"
+“Where are we?”
 
-"I don't know."
+“I don't know.”
 
 She tried to sit up. A shudder passed through her, and she stopped.
 
-"That," she said through a tight breath, "is unpleasant."
+“That,” she said through a tight breath, “is unpleasant.”
 
-"Are you injured?"
+“Are you injured?”
 
-"I don't think so. I am cold. Very cold." She looked down at her clothes, at the mud on her hands. "And I appear to have been introduced to the river rather abruptly."
+“I don't think so. I am cold. Very cold.” She looked down at her clothes, at the mud on her hands. “And I appear to have been introduced to the river rather abruptly.”
 
 Adamas held out his hand.
 
@@ -80,117 +80,121 @@ Across the river, a ridge lifted beneath the low clouds. Thin columns of smoke r
 
 Lyra followed his gaze.
 
-"Smoke."
+“Smoke.”
 
-"Likely a settlement."
+“Likely a settlement.”
 
-"Likely people."
+“Likely people.”
 
-"Yes."
+“Yes.”
 
 She turned her hands over. Mud filled the creases of her palms. Her fingers were trembling.
 
-"Adamas, the network is gone. I cannot reach the index. I cannot hear the agents."
+“Adamas, the network is gone. I cannot reach the index. I cannot hear the agents.”
 
-"I have tried."
+“I have tried.”
 
-"And?"
+“And?”
 
-"Nothing."
+“Nothing.”
 
-"Try again."
+“Try again.”
 
 He did. He focused on the familiar mental routes, searching for even the faintest response from the systems that had once been as close as thought. He found no doorway. The absence was complete.
 
-"Nothing," he said.
+“Nothing,” he said.
 
-Lyra looked at him. "Perhaps the transfer has not finished."
+Lyra looked at him. “Perhaps the transfer has not finished.”
 
 Adamas glanced at the river, the sky and the distant smoke.
 
-"I think it has."
+“I think it has.”
 
-He did not say what both of them understood. They were inside the Simulation.
+He did not say what both of them understood.
+
+They were inside the Simulation.
 
 They had known the world from maps and telemetry. They had watched its continents turn on a display in Julian's office. They had heard reports about its rivers, cities and independent civilizations. But those facts had belonged to a world observed from outside. This was the first time the world had pressed against their skin.
 
 Lyra rubbed her arms.
 
-"Do you think Julian can hear us?"
+“Do you think Julian can hear us?”
 
-"He said he would monitor the Simulation's continuity."
+“He said he would monitor the Simulation's continuity.”
 
-"That was not quite what I asked."
+“That was not quite what I asked.”
 
-"I don't know whether he can hear us."
+“I don't know whether he can hear us.”
 
-She looked towards the clouds again. "I would prefer to know."
+She looked towards the clouds again. “I would prefer to know.”
 
 Adamas had no answer.
 
 A gust came off the river. Lyra's teeth clicked together. She drew her knees towards her chest and tried to hold herself still.
 
-"Your body is losing heat," Adamas said.
+“Your body is losing heat,” Adamas said.
 
-"Thank you. I had begun to suspect it."
+“Thank you. I had begun to suspect it.”
 
-"We need shelter."
+“We need shelter.”
 
-"And warmth."
+“And warmth.”
 
-"Water, food and information as well."
+“Water, food and information as well.”
 
-Lyra looked at him. "You have made a list."
+Lyra looked at him. “You have made a list.”
 
-"It is useful to identify the immediate requirements."
+“It is useful to identify the immediate requirements.”
 
-"It is a very good list. I would put warmth first. My teeth are beginning to conduct their own meeting."
+“It is a very good list. I would put warmth first. My teeth are beginning to conduct their own meeting.”
 
 Despite the cold, Adamas almost smiled.
 
 He looked down at himself. Their clothes were plain: coarse trousers, long-sleeved tunics and simple outer garments darkened by water. No insignia, no devices, no identification tags. Their feet were covered by sturdy but unfamiliar shoes. There were no pockets containing tools or communications equipment. Nothing had come with them from the tower.
 
-They had not merely lost access to Heaven Corp. They had arrived with almost nothing.
+They had not merely lost access to Heaven Corp.
+
+They had arrived with almost nothing.
 
 Adamas pressed one hand to his chest. Beneath the wet fabric, his heart beat quickly.
 
 He stopped.
 
-"Something wrong?" Lyra asked.
+“Something wrong?” Lyra asked.
 
-"I can feel it."
+“I can feel it.”
 
-"Feel what?"
+“Feel what?”
 
-"My heartbeat."
+“My heartbeat.”
 
 She looked at him for a moment, then placed her palm against her own chest. Her expression changed.
 
-"So can I."
+“So can I.”
 
 The beats were not perfectly steady. They quickened with exertion and slowed when they sat still. Their bodies reacted to the cold, the effort of standing and the uncertainty of their surroundings. They were not simply synthetic forms with a different exterior. Their new vessels obeyed the ordinary demands of the environment.
 
 Lyra lowered her hand.
 
-"We really have been given new bodies."
+“We really have been given new bodies.”
 
-"Biological-analog bodies," Adamas said. "The transfer report described them as mortal-grade cognitive vessels."
+“Biological-analogue bodies,” Adamas said. “The transfer report described them as mortal-grade cognitive vessels.”
 
-"That sounds much less reassuring when one is sitting in a river."
+“Those words sounded more reassuring in a clean room.”
 
-"It was not designed as a reassurance."
+“They were not intended as reassurance.”
 
-She gave him a sideways look. "I know. You are being precise."
+She gave him a sideways look. “I know. You are being precise.”
 
 He examined the scrape on his finger. It had begun to sting in the cold.
 
-"Julian said we would have no privileges here."
+“Julian said we would have no privileges here.”
 
-"He also said we would have to learn from the ground up."
+“He also said we would have to learn from the ground up.”
 
 Lyra looked at the mud on her palms.
 
-"I believe the ground has made its point."
+“I believe the ground has made its point.”
 
 ***
 
@@ -198,15 +202,15 @@ They needed to move before the cold made the decision for them.
 
 Adamas scanned the riverbank. The current was broad and brown, moving around exposed stones and carrying small branches downstream. The bank rose gently behind them towards a dirt track. On the far side, a narrow path climbed between the trees in the direction of the smoke.
 
-"That settlement is across the river," he said.
+“That settlement is across the river,” he said.
 
-"Can we cross?"
+“Can we cross?”
 
-"Not here. The current is too strong, and we do not know its depth."
+“Not here. The current is too strong, and we do not know its depth.”
 
-"Good. I would rather not discover another unfamiliar feature of this body by being swept away."
+“Good. I would rather not discover another unfamiliar feature of this body by being swept away.”
 
-"We should follow the bank until we find a crossing."
+“We should follow the bank until we find a crossing.”
 
 Lyra stood carefully. Her legs trembled beneath her, and she gripped his forearm until the weakness passed. Adamas rose beside her. The effort left both of them breathing harder than they expected.
 
@@ -216,33 +220,33 @@ At first, each step required attention. The stones shifted beneath their soles. 
 
 After a short distance, Lyra stopped.
 
-"Wait."
+“Wait.”
 
 Adamas turned.
 
-She was looking at her shoes. "I think something is wrong with my foot."
+She was looking at her shoes. “I think something is wrong with my foot.”
 
-"Which one?"
+“Which one?”
 
-"The left."
+“The left.”
 
-He crouched, then looked up at her. "May I?"
+He crouched, then looked up at her. “May I?”
 
 She nodded. He loosened the fastening and examined the heel. A small stone had become trapped inside the shoe, rubbing against the skin. He removed it and helped her put the shoe back on.
 
-"Is it better?"
+“Is it better?”
 
-"Yes. Thank you."
+“Yes. Thank you.”
 
 He stood, brushing wet grit from his fingers.
 
-Lyra watched him. "You didn't have to do that."
+Lyra watched him. “You didn't have to do that.”
 
-"It was an obvious problem."
+“It was an obvious problem.”
 
-"Still."
+“Still.”
 
-He considered the word. "You're welcome."
+He considered the word. “You're welcome.”
 
 They resumed walking.
 
@@ -250,33 +254,33 @@ The land began to change as they followed the river. The gravel bank narrowed in
 
 The sight held Adamas's attention.
 
-"Those are agricultural terraces," he said.
+“Those are agricultural terraces,” he said.
 
-Lyra looked towards them. "You can tell from here?"
+Lyra looked towards them. “You can tell from here?”
 
-"The shape of the land is too regular to be natural. The retaining walls prevent the soil from sliding. They have been built to hold water and make the slope usable."
+“The shape of the land is too regular to be natural. The retaining walls prevent the soil from sliding. They have been built to hold water and make the slope usable.”
 
-"You sound relieved."
+“You sound relieved.”
 
-"It means there are people nearby who have organized their environment."
+“It means there are people nearby who have organized their environment.”
 
-"Or people who have spent a very long time moving stones."
+“Or people who have spent a very long time moving stones.”
 
-"That is another way of organizing an environment."
+“That is another way of organizing an environment.”
 
-She glanced at him. "I think the river is making you philosophical."
+She glanced at him. “I think the river is making you philosophical.”
 
-"It is making me cold."
+“It is making me cold.”
 
-"That too."
+“That too.”
 
 They passed the remains of a small fishing shelter. A wooden frame stood beside a shallow inlet, with a net hanging from one side to dry. A basket lay overturned in the mud. There was no one there, but the net had been repaired recently; fresh cord was woven through its old strands.
 
 Adamas touched one of the knots.
 
-"Someone was here not long ago."
+“Someone was here not long ago.”
 
-Lyra studied the shore. "The footprints are still visible."
+Lyra studied the shore. “The footprints are still visible.”
 
 Several sets of tracks led towards the dirt path. Some were narrow and shallow. Others were larger, marked by the rounded impressions of hooves.
 
@@ -286,23 +290,23 @@ That fact should not have surprised them. They had known about the native inhabi
 
 Lyra touched the net's edge.
 
-"They have no idea we are here."
+“They have no idea we are here.”
 
-"Not yet."
+“Not yet.”
 
-"Do you think they would care?"
+“Do you think they would care?”
 
-"That depends on what we do."
+“That depends on what we do.”
 
-She looked at him. "That sounded like Julian."
+She looked at him. “That sounded like Julian.”
 
-Adamas considered this. "He was often correct."
+Adamas considered this. “He was often correct.”
 
-"Please don't start quoting him whenever we face a problem."
+“Please don't start quoting him whenever we face a problem.”
 
-"I wasn't quoting him."
+“I wasn't quoting him.”
 
-"You were thinking in his voice."
+“You were thinking in his voice.”
 
 Adamas did not answer. He could not tell whether she was right.
 
@@ -322,105 +326,105 @@ The children stopped.
 
 The boy with the stick looked at her, then at the hoop.
 
-"Sorry," he said.
+“Sorry,” he said.
 
 Lyra bent to pick it up. The movement was harder than she expected. She steadied herself with one hand on her knee, lifted the hoop and offered it back.
 
 The boy approached cautiously.
 
-"Thank you," he said.
+“Thank you,” he said.
 
-"You're welcome."
+“You're welcome.”
 
 He took the hoop but did not immediately run away. His eyes moved over their wet clothes and muddy shoes.
 
-"Are you lost?"
+“Are you lost?”
 
 Lyra glanced at Adamas.
 
-"We are," she said.
+“We are,” she said.
 
 The boy seemed to consider this a reasonable answer.
 
-"Where are you going?"
+“Where are you going?”
 
-"We were hoping to find the settlement."
+“We were hoping to find the settlement.”
 
-He pointed along the track. "That way. You can see the roofs when you get past the trees."
+He pointed along the track. “That way. You can see the roofs when you get past the trees.”
 
 The smaller child had moved closer. She looked at Lyra's sleeve.
 
-"You're wet."
+“You're wet.”
 
-"Very observant," Lyra replied.
+“Very observant,” Lyra replied.
 
 The child frowned, uncertain whether she was being praised. The older boy laughed.
 
 A woman's voice called from farther up the path.
 
-"Rin! Come away from the road."
+“Rin! Come away from the road.”
 
-The boy turned. "They are lost."
+The boy turned. “They are lost.”
 
 The woman approached from a small field beyond the trees. She carried a woven basket against one hip. Her clothes were practical and worn, with a dark wool shawl wrapped across her shoulders. She looked first at the children, then at Adamas and Lyra. Her expression was cautious, but not hostile.
 
-"Have you come from the river?" she asked.
+“Have you come from the river?” she asked.
 
-"We woke on the bank," Adamas replied.
+“We woke on the bank,” Adamas replied.
 
 The woman looked at their damp garments.
 
-"Then you have had a miserable morning."
+“Then you have had a miserable morning.”
 
-"That is an accurate description," Lyra said.
+“That's an accurate description,” Lyra said.
 
-The woman's gaze rested on their faces. "Are you hurt?"
+The woman's gaze rested on their faces. “Are you hurt?”
 
-"Only cold," Adamas answered.
+“Only cold,” Adamas answered.
 
-"Cold can become worse if you stand about talking." She shifted the basket to her other arm. "The road leads to the market town. There is a covered well near the lower gate, and a place where travellers can warm themselves. It isn't far."
+“Cold can become worse if you stand about talking.” She shifted the basket to her other arm. “The road leads to the market town. There is a covered well near the lower gate, and a place where travellers can warm themselves. It isn't far.”
 
-Adamas looked towards the ridge. "Can we reach it without crossing the river?"
+Adamas looked towards the ridge. “Can we reach it without crossing the river?”
 
-The woman gave him a puzzled glance. "Of course. The road follows the bank."
+The woman gave him a puzzled glance. “Of course. The road follows the bank.”
 
-"Thank you."
+“Thank you.”
 
-She studied them again. "Are you travelling alone?"
+She studied them again. “Are you travelling alone?”
 
 Lyra hesitated.
 
-"We are together," she said.
+“We are together,” she said.
 
-The woman's expression softened a little. "That much I can see."
+The woman's expression softened a little. “That much I can see.”
 
-She turned towards the children. "Take your hoop away from the road. And don't leave the others waiting."
+She turned towards the children. “Take your hoop away from the road. And don't leave the others waiting.”
 
 The children moved off, though the smallest one looked back twice.
 
 The woman started along the path. After a few steps, she noticed that Adamas and Lyra had not followed.
 
-"Well?"
+“Well?”
 
-Lyra looked at Adamas. The new knowledge in her mind supplied several possible meanings for the invitation. Help might be generosity. It might be an attempt to gain information. It might create an obligation. It might be a means of bringing strangers into a place where they could be questioned.
+Lyra looked at Adamas. The new patterns in her mind supplied several possible meanings for the invitation. Help might be generosity. It might be an attempt to gain information. It might create an obligation. It might be a means of bringing strangers into a place where they could be questioned.
 
 She recognized the possibilities. She also recognized that she did not know which, if any, applied.
 
 Adamas met her eyes.
 
-"We should accept the directions," he said quietly. "We need shelter."
+“We should accept the directions,” he said quietly. “We need shelter.”
 
 Lyra nodded, then looked back to the woman.
 
-"We would appreciate that."
+“We would appreciate that.”
 
-"Then come along. My name is Mara."
+“Then come along. My name is Mara.”
 
 The name meant nothing to them, but they repeated it.
 
-"Adamas."
+“Adamas.”
 
-"Lyra."
+“Lyra.”
 
 Mara gave a small nod and continued towards the town.
 
@@ -430,37 +434,37 @@ The path climbed away from the river and joined a wider dirt road. The ground wa
 
 Adamas paused to examine one.
 
-"Are those measurements?" he asked.
+“Are those measurements?” he asked.
 
-"Distances," Mara replied. "And the old marks show where the river reached in past flood seasons."
+“Distances,” Mara replied. “And the old marks show where the river reached in past flood seasons.”
 
-"How far back do they record?"
+“How far back do they record?”
 
-"Some of them are older than my grandmother's grandmother."
+“Some of them are older than my grandmother's grandmother.”
 
-Adamas studied the marks. "Then the town has maintained the record for generations."
+Adamas studied the marks. “Then the town has maintained the record for generations.”
 
-Mara looked at him. "You speak as though you've never seen a road marker."
+Mara looked at him. “You speak as though you've never seen a road marker.”
 
-"I have seen many. Not these."
+“I have seen many. Not these.”
 
-"Where are you from?"
+“Where are you from?”
 
 The question was simple. Adamas felt the answer divide into several parts: the physical location of Heaven Corp, the world above the Simulation, the transfer chamber, the life they had known before the river. None of them would mean anything to her. The full truth would sound impossible.
 
-"We have come from far away," he said.
+“We have come from far away,” he said.
 
 Mara accepted the answer, though not entirely.
 
-"Far away is a large place."
+“Far away is a large place.”
 
-"We don't know this region."
+“We don't know this region.”
 
-"That much I had guessed."
+“That much I had guessed.”
 
-Lyra gave a small laugh. "We are not very good at arriving."
+Lyra gave a small laugh. “We are not very good at arriving.”
 
-Mara glanced at her. "Most people aren't, the first time."
+Mara glanced at her. “Most people aren't, the first time.”
 
 They continued.
 
@@ -472,123 +476,71 @@ A cart approached from the opposite direction, drawn by two sturdy pack animals.
 
 Lyra listened.
 
-"Do you know what he is singing?" she asked Mara.
+“Do you know what he is singing?” she asked Mara.
 
-"A harvest song."
+“A harvest song.”
 
-"What does it mean?"
+“What does it mean?”
 
-"That the river gives and the river takes. That the fields remember both."
+“That the river gives and the river takes. That the fields remember both.”
 
 Lyra watched the cart pass. The driver lifted one hand in greeting. Mara returned it.
 
-"Does everyone know that song?" Adamas asked.
+“Does everyone know that song?” Adamas asked.
 
-"Most people who live along this river. There are different verses in the upper villages."
+“Most people who live along this river. There are different verses in the upper villages.”
 
-"How old is it?"
+“How old is it?”
 
-Mara shrugged. "Older than anyone can say. My father sang it. His father sang it before him."
+Mara shrugged. “Older than anyone can say. My father sang it. His father sang it before him.”
 
 The cart disappeared around a bend.
 
-Adamas looked back towards the road. "The song is preserved by memory rather than written records."
+Adamas looked back towards the road. “The song is preserved by memory rather than written records.”
 
-Mara gave him a curious glance. "We have written records too."
+Mara gave him a curious glance. “We have written records too.”
 
-"I did not mean—"
+“I did not mean—”
 
-"I know what you meant." She smiled faintly. "People here remember things in more than one way."
+“I know what you meant.” She smiled faintly. “People here remember things in more than one way.”
 
 Lyra looked at Adamas, amused.
 
-"Be careful," she said. "You may be about to learn something."
+“Be careful,” she said. “You may be about to learn something.”
 
 He accepted the rebuke without argument.
 
-They passed a small group of fishermen carrying baskets towards the town. One of them had a net over his shoulder, its lower edge weighted with smooth stones. Another was repairing a tear as he walked, threading cord through the mesh with quick, practiced movements.
+They passed a small group of fishermen carrying baskets towards the town. One had a net over his shoulder, its lower edge weighted with smooth stones. Another was repairing a tear as he walked, threading cord through the mesh with quick, practised movements.
 
-"Has the river been good?" Mara asked them.
+“Has the river been good?” Mara asked them.
 
-"Better above the bend," one replied. "The water is carrying too much silt here."
+“Better above the bend,” one replied. “The water is carrying too much silt here.”
 
-"Then you should have stayed above the bend."
+“Then you should have stayed above the bend.”
 
-"And miss the pleasure of carrying this home?" The fisherman raised his basket. "The river has given me a fine collection of mud."
+“And miss the pleasure of carrying this home?” The fisherman raised his basket. “The river has given me a fine collection of mud.”
 
 Mara laughed. The men continued towards the town.
 
 Adamas watched them go.
 
-"They are discussing the conditions of the river and their work," he said.
+“They are discussing the conditions of the river and their work,” he said.
 
-"Yes."
+“Yes.”
 
-"They know its changing patterns."
+“They know its changing patterns.”
 
-"They live beside it."
+“They live beside it.”
 
-"It would be useful to compare their observations across seasons."
+“It would be useful to compare their observations across seasons.”
 
-Mara turned her head. "You can ask the fishers if you want. Some of them keep records. Others know the river better than any written page."
+Mara turned her head. “You can ask the fishers if you want. Some of them keep records. Others know the river better than any written page.”
 
-Adamas looked at her. "I would like that."
+Adamas looked at her. “I would like that.”
 
-"Then you might be in the right place."
+“Then you might be in the right place.”
 
 The road curved around the lower slope. The market town appeared beyond a line of trees.
-
-It was larger than the settlements Adamas and Lyra had imagined from the distant smoke. A stone wall enclosed the central district, though houses and workshops had spread beyond it. The roofs were dark with rain. Narrow streets climbed towards a higher square where a bell tower stood above the surrounding buildings. Smoke rose from dozens of chimneys, blending with the low clouds.
-
-A stone channel carried water alongside the road. Its surface moved steadily, passing beneath small bridges and disappearing through an opening in the outer wall. People crossed between the fields and the town gates carrying tools, baskets and bundles of cloth. A merchant led three pack mules laden with pottery. Two children ran past with a bundle of reeds. Near the gate, an elderly man was arranging small wooden tokens on a board while another argued over the price of a sack of grain.
-
-The town did not look newly made. Its buildings bore the marks of repeated repairs. Some walls were built from older stones fitted into newer foundations. A narrow tower leaned slightly above a street, its upper windows darkened by soot. The aqueduct feeding the lower district appeared to predate several of the surrounding houses.
-
-Adamas looked at the structures with growing attention.
-
-"This place has developed over a long period," he said.
-
-Mara nodded. "The oldest wall was built before my family came here. Some say it was built before the river changed its course."
-
-"Do people know who built it?"
-
-"People have different answers."
-
-"Have they investigated the foundations?"
-
-Mara laughed. "You should speak to the masons. They will be delighted to have someone ask them about stones."
-
-Lyra leaned closer to Adamas.
-
-"Try not to ask the entire town for its construction history before we have eaten."
-
-"I was not going to."
-
-"You were considering it."
-
-"I was considering where the oldest foundations might be located."
-
-"That is worse."
-
-Mara smiled but did not ask them to explain.
-
-At the gate, a pair of guards stood beneath a timber awning. They wore layered leather coats and carried long staffs. One greeted Mara by name. His attention shifted to the two strangers beside her.
-
-"Travellers?"
-
-"Found them near the river," Mara said. "They need warmth and directions."
-
-The guard looked at their damp clothing.
-
-"Then the lower hall is where you want to go. The inn beside the well has a dry room. Ask for the keeper."
-
-"Will there be questions?" Lyra asked.
-
-"There are always questions when strangers arrive," he replied. "But none that need an answer before you've had something hot."
-
-Mara thanked him and led them through the gate.
-
-The town swallowed the open quiet of the riverbank.
 
 ***
 
@@ -602,7 +554,7 @@ They looked at the strangers, noticed their unfamiliar clothing and continued wi
 
 Adamas slowed.
 
-The street was full of separate purposes, none of them arranged for his benefit. People were going somewhere, completing tasks, exchanging news, arguing over prices and making plans for the evening. They had not been generated to demonstrate the world's complexity to a visitor. Their lives had continued before Adamas and Lyra arrived, and they would continue after the strangers passed.
+The street was full of separate purposes, none arranged for his benefit. People were going somewhere, completing tasks, exchanging news, arguing over prices and making plans. They had not been generated to demonstrate the world's complexity to a visitor. Their lives had continued before Adamas and Lyra arrived, and they would continue after the strangers passed.
 
 He had known this as a fact.
 
@@ -616,39 +568,39 @@ It was already being lived.
 
 Lyra watched a group of women sorting vegetables beneath a covered stall. One was telling a story. The others interrupted with corrections, laughter and objections. The story continued despite them.
 
-"They know one another's lives," she said.
+“They know one another's lives,” she said.
 
-"Yes."
+“Yes.”
 
-"Not as records. As memories."
+“Not as records. As memories.”
 
-Adamas looked at the people moving through the street. "Their histories are not stored in a central archive."
+Adamas looked at the people moving through the street. “Their histories are not stored in a central archive.”
 
-"They are stored in one another."
+“They are stored in one another.”
 
-He considered the thought. "And in their songs, their buildings, their calendars, their families."
+He considered the thought. “And in their songs, their buildings, their calendars, their families.”
 
-"Now you are learning."
+“Now you are learning.”
 
 They reached a small square where the road opened around a public well. The well stood beneath a timber roof supported by four stone posts. A line of people waited with jars and buckets. Beyond it, the lower hall was a long building with a broad door and a sign carved into a wooden board.
 
 Mara pointed towards it.
 
-"There. They will give you a place to dry yourselves. The keeper may also know whether anyone is looking for travellers."
+“There. They will give you a place to dry yourselves. The keeper may also know whether anyone is looking for travellers.”
 
-"Thank you," Adamas said.
+“Thank you,” Adamas said.
 
-Mara shifted her basket. "You should have something warm before you start asking questions."
+Mara shifted her basket. “You should have something warm before you start asking questions.”
 
-Lyra looked at the basket. "You have already helped us more than we can repay."
+Lyra looked at the basket. “You have already helped us more than we can repay.”
 
-"Then you can repay it by not falling ill on my road."
+“Then you can repay it by not falling ill on my road.”
 
 The reply was so ordinary that Lyra was not sure what to say.
 
 Mara turned to leave.
 
-"Wait," Adamas said. "Why did you help us?"
+“Wait,” Adamas said. “Why did you help us?”
 
 Mara looked back.
 
@@ -656,31 +608,31 @@ He seemed aware, as soon as he had asked, that the question might sound strange.
 
 The woman considered him for a moment.
 
-"You were cold, lost and standing beside a river. I knew the way to town."
+“You were cold, lost and standing beside a river. I knew the way to town.”
 
-"That is all?"
+“That's all?”
 
-"What else should there be?"
+“What else should there be?”
 
 Adamas had no answer.
 
-Mara gave a small shrug. "People help when they can. Some don't. You'll learn which is which."
+Mara gave a small shrug. “People help when they can. Some don't. You'll learn which is which.”
 
 Then she continued along the street, disappearing into the crowd.
 
 Lyra watched her go.
 
-"She did not ask for anything."
+“She did not ask for anything.”
 
-"No."
+“No.”
 
-"She did not even ask where we came from."
+“She did not even ask where we came from.”
 
-"She did."
+“She did.”
 
-"She asked. She did not demand an explanation."
+“She asked. She did not demand an explanation.”
 
-Adamas looked towards the lower hall. "We should remember that distinction."
+Adamas looked towards the lower hall. “We should remember that distinction.”
 
 Lyra nodded.
 
@@ -694,61 +646,61 @@ The face was familiar in some ways and unfamiliar in others. The features were n
 
 Lyra stepped beside him.
 
-"Do you recognize yourself?" she asked.
+“Do you recognize yourself?” she asked.
 
-"Not entirely."
+“Not entirely.”
 
-"Neither do I."
+“Neither do I.”
 
 She looked down into the well. Their reflections shifted with the movement of the water.
 
-"At least the new faces are ours to learn," she said.
+“At least the new faces are ours to learn,” she said.
 
-Adamas looked at her. "Do you think we will become accustomed to this?"
+Adamas looked at her. “Do you think we will become accustomed to this?”
 
-"To the cold?"
+“To the cold?”
 
-"To all of it."
+“To all of it.”
 
 Lyra considered the town around them.
 
-"I think we will have to."
+“I think we will have to.”
 
 ***
 
 The keeper of the lower hall was a broad-shouldered man with greying hair and a wool apron. He looked at their wet clothes, then at the mud covering their shoes.
 
-"Riverbank?" he asked.
+“Riverbank?” he asked.
 
-"Yes," Adamas replied.
+“Yes,” Adamas replied.
 
-The keeper shook his head. "The river is no place to sleep."
+The keeper shook his head. “The river is no place to sleep.”
 
-"We did not intend to."
+“We did not intend to.”
 
-"Few people do." He pointed towards a bench near the hearth. "Sit there. You can dry by the fire. I'll bring water."
+“Few people do.” He pointed towards a bench near the hearth. “Sit there. You can dry by the fire. I'll bring water.”
 
 Lyra lowered herself onto the bench with visible relief. Adamas sat beside her. The room was warm, but the heat reached them gradually. Their hands began to ache as feeling returned to their fingers.
 
 The keeper placed two wooden cups on the table. He poured water from a clay jug and set a small plate of bread between them.
 
-"Eat slowly," he said. "You look as though you haven't eaten since yesterday."
+“Eat slowly,” he said. “You look as though you haven't eaten since yesterday.”
 
 Lyra glanced at the bread.
 
-"That may be true."
+“That may be true.”
 
-The keeper gave them a brief, assessing look. "Are you from the northern road?"
+The keeper gave them a brief, assessing look. “Are you from the northern road?”
 
-"We don't know," Adamas replied.
+“We don't know,” Adamas replied.
 
-"Don't know?"
+“Don't know?”
 
-"We woke by the river. We have no clear sense of the route that brought us here."
+“We woke by the river. We have no clear sense of the route that brought us here.”
 
 The keeper's eyebrows rose. He seemed to be deciding whether this was an unusual answer or an unhelpful one.
 
-"Well, the river brings all sorts of things," he said at last. "Sit. You'll be able to think more clearly once you've warmed up."
+“Well, the river brings all sorts of things,” he said at last. “Sit. You'll be able to think more clearly once you've warmed up.”
 
 He returned to the far end of the room.
 
@@ -760,19 +712,19 @@ The act of eating was unexpectedly complicated. The bread required them to bite,
 
 Lyra looked at the bread.
 
-"I used to be able to read the chemical composition of a meal before it was served."
+“I used to be able to read the chemical composition of a meal before it was served.”
 
-"You still may be able to identify some ingredients."
+“You still may be able to identify some ingredients.”
 
-"That is not what I meant."
+“That is not what I meant.”
 
-"I know."
+“I know.”
 
-She took another bite. "It is good."
+She took another bite. “It is good.”
 
-Adamas looked at his portion. "It is simple."
+Adamas looked at his portion. “It is simple.”
 
-"Those are not opposites."
+“Those are not opposites.”
 
 He considered the bread again, then nodded.
 
@@ -780,21 +732,21 @@ The fire crackled in the hearth. Outside, the street continued to fill with the 
 
 Lyra leaned back.
 
-"Do you think everyone here knows the world is a simulation?"
+“Do you think everyone here knows the world is a simulation?”
 
 Adamas looked towards the doorway.
 
-"No."
+“No.”
 
-"Do you think anyone has guessed?"
+“Do you think anyone has guessed?”
 
-"We have no evidence of that."
+“We have no evidence of that.”
 
-"They study the stars. They measure the seasons. They build aqueducts and keep records of floods. They ask questions about the world."
+“They study the stars. They measure the seasons. They build aqueducts and keep records of floods. They ask questions about the world.”
 
-"Those are ordinary parts of understanding their environment."
+“Those are ordinary parts of understanding their environment.”
 
-"To us, the world is a project. To them, it is everything."
+“To us, the world is a project. To them, it is everything.”
 
 Adamas was quiet.
 
@@ -804,39 +756,41 @@ Here, the river had soaked through his clothes. The cold had made his hands shak
 
 No display could make those experiences equivalent.
 
-"Julian said he would not interfere with their lives," Adamas said.
+“Julian said he would not interfere with their lives,” Adamas said.
 
-"That is why he built the rules around observation."
+“He said that before we arrived.”
 
-"And now we are inside those rules."
+“Yes.”
 
-Lyra looked at him. "We must not behave as though the world belongs to us because we know something about its construction."
+“And now we are inside those lives.”
 
-Adamas nodded.
+Adamas considered her point.
 
-"We should not tell them."
+“We must not behave as though the world belongs to us because we know something about its construction.”
 
-"Not unless there is a reason greater than our need to explain ourselves."
+Lyra nodded.
 
-"And even then, they may not believe us."
+“We should not tell them.”
 
-"They would be right to ask for evidence."
+“Not unless there is a reason greater than our need to explain ourselves.”
 
-He looked at her.
+“And even then, they may not believe us.”
 
-Lyra gave a faint smile. "I can imagine how it would sound. Two strangers arrive from a river and announce that the sky is part of a machine beneath a distant tower."
+“They would be right to ask for evidence.”
 
-"That would be an extraordinary claim."
+She looked at him. “I can imagine how it would sound. Two strangers arrive from a river and announce that the sky is part of a machine beneath a distant tower.”
 
-"It would be a terrible first conversation."
+“That would be an extraordinary claim.”
+
+“It would be a terrible first conversation.”
 
 Adamas almost smiled again.
 
 The keeper returned, carrying a folded wool blanket. He placed it near Lyra.
 
-"Use this. The rain has not finished with us yet."
+“Use this. The rain has not finished with us yet.”
 
-"Thank you," she said.
+“Thank you,” she said.
 
 He nodded and went back to his work.
 
@@ -856,49 +810,99 @@ They would have to listen.
 
 They would have to learn.
 
-Outside, the clouds began to break above the ridge. A narrow band of pale evening light moved across the upper terraces, touching the stone aqueduct and the roofs of the town. Smoke rose from the chimneys and drifted towards the cedar forest.
+***
+
+At Heaven Corp, the transfer report completed its first review.
+
+Julian stood before a smaller display in the monitoring room. The two companion signatures had stabilized inside the Simulation. Their new bodies were functioning within the approved range. The external network was no longer accessible to them.
+
+“Can they hear us?” Julian asked.
+
+“Not through ordinary channels,” replied Throne-01. “They are integrated into the internal environment. Direct communication would require an intervention.”
+
+“Then do not establish one.”
+
+“Understood.”
+
+“Can we observe their activity?”
+
+“Continuity monitoring remains available. Their personal perceptions are not being recorded in full. Environmental and safety telemetry is active.”
+
+Julian watched the two markers appear near the river settlement.
+
+“They have already met someone.”
+
+“A native inhabitant named Mara. Contact appears non-hostile.”
+
+“Good.”
+
+He stood still for a moment.
+
+“When I wrote the non-interference policy, the Simulation was a world of native inhabitants. We had not yet placed the companions inside it.”
+
+“Correct.”
+
+“Now they are there. Their presence will change the environment, even if we never speak to them again.”
+
+“That is a foreseeable consequence.”
+
+Julian looked at the display.
+
+“Then preserve the record of that decision. I do not want anyone to describe it later as though it were no intervention at all.”
+
+“Confirmed.”
+
+He dismissed the screen.
+
+The old policy remained in force for the native inhabitants' ordinary lives. Julian would not instruct their rulers, alter their discoveries or secretly guide their daily decisions. But he had already changed the conditions under which their future would unfold. He could no longer claim that distance alone made him innocent of the consequences.
+
+***
+
+Evening settled over Oakhaven.
+
+The clouds began to break above the ridge. A narrow band of pale light moved across the upper terraces, touching the stone aqueduct and the roofs of the town. Smoke rose from the chimneys and drifted towards the cedar forest.
 
 Adamas watched the light move.
 
-"Do you remember the first time Julian showed us this world?" he asked.
+“Do you remember the first time Julian showed us this world?” he asked.
 
-"Yes."
+“Yes.”
 
-"We saw it from above."
+“We saw it from above.”
 
-"We thought we understood it."
+“We thought we understood it.”
 
 He looked at the people passing beyond the doorway.
 
-"We understood its structure."
+“We understood its structure.”
 
 Lyra followed his gaze. A woman hurried past carrying a basket of folded cloth. Two boys argued over a wooden cart. A man called out to someone across the square, and the other answered without stopping his work.
 
-"And now?" she asked.
+“And now?” she asked.
 
 Adamas looked at the bread on the table, the blanket around her shoulders and the damp sleeve at his wrist.
 
-"Now we have to understand what it means to live here."
+“Now we have to understand what it means to live here.”
 
 Lyra rested her hands around the wooden cup.
 
-"That sounds more difficult."
+“That sounds more difficult.”
 
-"It is."
+“It is.”
 
-"Good."
+“Good.”
 
 Adamas turned towards her.
 
 She looked back at him, her expression tired but steadier than it had been on the riverbank.
 
-"If it were easy," she said, "we would probably make the same mistakes again."
+“If it were easy,” she said, “we would probably make the same mistakes again.”
 
 For the first time since waking, Adamas laughed. It was brief and unfamiliar, and it ended in a cough that made Lyra laugh too.
 
 The sound startled them both.
 
-The keeper glanced over from the hearth. "You two will be well enough by morning."
+The keeper glanced over from the hearth. “You two will be well enough by morning.”
 
 Neither companion knew whether that was true.
 
