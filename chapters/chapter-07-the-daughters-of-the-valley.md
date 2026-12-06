@@ -406,6 +406,58 @@ A younger daughter, Sella, was born several seasons later. She was fascinated by
 
 The children grew up among neighbours who did not share all their family's beliefs.
 
+The children grew up among neighbours who did not share all their family's beliefs.
+
+Eren's first responsibility in the water guild came earlier than she expected. A section of the old aqueduct had begun leaking, and the senior masons disagreed about whether to replace the arch or reinforce its outer wall. Eren had followed the repair crews for years. She knew the history of the structure and had copied the measurements from three previous inspections.
+
+She asked to see the original plans.
+
+The masons were reluctant. One told her that the decision belonged to the senior builders. Another suggested she should leave the calculations to people who had spent longer on the work.
+
+Eren did not argue. She placed the old records beside the new measurements and showed them that the leak had moved each time the water level changed. The arch itself remained stable. The problem was a damaged channel behind the wall.
+
+The senior mason examined the figures.
+
+“You have been keeping these records?”
+
+“My mother taught me to.”
+
+“Then your mother taught you well.”
+
+Eren was given permission to supervise the next inspection. She did not become a master builder overnight. She spent the next several years learning from the people who knew the stone, the mortar and the pressure of the river. But the work established her reputation as someone whose measurements could be trusted.
+
+Orin found his own place among the herders and traders. He learned the routes between the settlements, the seasonal movement of animals and the habits of the families who lived beyond the main roads. He was less interested in the old scrolls than in the people who carried news. He could remember a conversation after hearing it once and often knew which trader was likely to reach Oakhaven before a storm.
+
+Sella moved between the worlds of written records and spoken history. She collected the songs of the upper villages, the names of abandoned settlements and the different accounts people gave of the same event. She could tell when a story had been changed to flatter a powerful family. She was less certain about which version was closest to the truth, and that uncertainty made her careful.
+
+One evening, she asked Sethan why the family kept both the old scrolls and the newer guild records.
+
+“Because neither is enough by itself,” he said.
+
+“Then how will anyone know what happened?”
+
+“By comparing them. By asking who wrote each account, what the writer could have known and what the writer wanted the reader to believe.”
+
+Sella looked at the cedar chest.
+
+“Does that apply to the records about the Architect?”
+
+“It applies to every record.”
+
+She considered this.
+
+“Then even our family can be wrong.”
+
+“Especially our family.”
+
+She smiled. “I think I will write that down.”
+
+Sethan handed her a blank sheet.
+
+“Then make certain you write it accurately.”
+
+***
+
 They attended the same seasonal gatherings, learned the same measures and traded the same goods. They knew the local stories about the river spirits and the old stones. They also knew the story of the Architect beyond the sky, though their understanding of it differed.
 
 Eren treated the family records as a responsibility.
