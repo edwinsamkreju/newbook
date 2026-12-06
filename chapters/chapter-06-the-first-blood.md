@@ -588,31 +588,154 @@ Kaelen looked at him.
 
 "Then I will go alone."
 
-Avel glanced towards their parents. Lyra was watching from the doorway. She did not intervene.
 
-"All right," Avel said. "But call if you need me."
+Avel glanced towards their parents. Lyra was watching from the doorway.
 
-Kaelen gave no answer.
+"I can go with him," Avel said. "I know where the water has been running strangely."
 
-He left before sunset.
+Kaelen looked at him. For a moment he seemed about to refuse. Then he nodded.
 
-For the next hour, the family continued its work. Adamas repaired a harness. Lyra prepared the evening meal. Avel checked the animals and returned to the house as the light began to fade.
+"Come, then. It will be quicker with two of us."
 
-Kaelen did not come back.
+Adamas studied his elder son. "Stay on the bank. The lower stones may have shifted."
 
-At first, this caused little alarm. The lower sluice was not close to the house, and a proper inspection could take time. But when the first stars appeared, Lyra looked towards the eastern path.
+"We will," Avel replied.
 
-"He should be back by now."
+Kaelen took a lantern and a short-handled tool. Avel brought a coil of cord, useful for measuring the width of the channel and marking the damaged section. They left while there was still a little light above the ridge.
 
-Adamas stood.
+The path descended through the lower fields and curved beneath a line of alder trees. The broken sluice lay where the irrigation channel left the terrace and dropped towards the river. It was an old structure, built from stone and reinforced more than once with timber. A narrow stream passed through its centre before dividing into two smaller channels.
 
-"I will go."
+They walked in silence for a while.
 
-Avel reached for his cloak.
+Avel was the first to speak.
 
-"I'll come."
+"You should talk to Father."
 
-The two of them took a lantern and followed the channel down the slope. They walked past the lower field, where the grain stubble moved in the wind, and continued towards the river. The sound of water grew louder as the channel descended.
+Kaelen kept his eyes on the path. "About what?"
+
+"About the field. About the last market day. About whatever has been troubling you."
+
+"Do you think I need you to explain my own family to me?"
+
+"No. I think you are angry, and I do not know why you will not tell us."
+
+"I have told you."
+
+"You have told us that the frost was unfair. You have told us that people praise the flock. You have told us that the field should have done better. But you have not told us what you want."
+
+Kaelen stopped.
+
+"What I want?"
+
+Avel stopped too. The lantern swung gently in his hand.
+
+"I want you to be able to come home without feeling that everyone has taken something from you."
+
+Kaelen looked at him for a long moment.
+
+"You say things like that because you have never had to ask for anything."
+
+"That isn't true."
+
+"You give things away and people thank you for it. I work until my hands ache and people say the field was unlucky."
+
+"I know how hard you work."
+
+"Do you?"
+
+"Yes."
+
+Kaelen turned and continued down the path.
+
+Avel followed.
+
+The alder trees thickened near the river. Their branches leaned over the lower bank, and the last light from the western sky broke into narrow strips across the water. The sluice was visible ahead, its stone sides dark with damp.
+
+Kaelen set the lantern on a flat rock.
+
+"Here," he said. "The water is escaping beneath the lower joint."
+
+Avel crouched beside the channel. He set down the cord and leaned closer to the moving water.
+
+"The lower stone has shifted," he said. "The current is cutting beneath it. We should block the channel above and lift the loose piece before the earth gives way."
+
+"Can it wait until morning?"
+
+"It could, but we may lose more of the bank if the water keeps running through."
+
+Kaelen looked at the narrow stream. He had known the damage was there. He had known that the stone had moved. He had also known that Avel would come if he asked, because Avel had always come when someone needed help.
+
+A heavy iron boundary stone lay beside the old sluice. It had once marked the division between two adjoining plots before the channel was rebuilt. Its surface was dark with age, and one edge was worn from years of being moved during repairs.
+
+Avel reached towards the water.
+
+For a moment, Kaelen watched him as he had watched him since childhood: the younger brother crouched by a stream, patient with a small creature or a broken thing, certain that attention itself was a form of care.
+
+The thought came to Kaelen with the force of a conclusion he had been approaching for years.
+
+*If you are not favored, seize what stands in your shadow.*
+
+It did not sound like another person's voice. It arrived as his own certainty, shaped from every grievance he had rehearsed and every comparison he had refused to release. The words did not compel him. They offered him a way to make his anger seem like justice.
+
+Avel glanced back.
+
+"Did you say something?"
+
+Kaelen looked at the water.
+
+"No."
+
+Avel turned towards the sluice again. He was still trusting him to hold the lantern, to watch the channel and to help when the stone had to be moved.
+
+Kaelen looked at the iron boundary stone.
+
+There was time to step away. There was time to call his brother's name, to tell him to stand up, to admit that the thought in his mind was wrong. The valley was quiet around them. The river continued past the alder roots. No one had forced him to act.
+
+He chose.
+
+Kaelen lifted the heavy stone and struck Avel.
+
+The sound was brief and terrible. Avel fell beside the water and did not rise.
+
+For several seconds, Kaelen remained where he stood. The lantern flame trembled in the moving air. Water passed through the broken sluice, carrying small leaves downstream. The boundary stone slipped from his hands and settled against the earth.
+
+"Avel?"
+
+His brother did not answer.
+
+Kaelen stepped closer. He said the name again, louder this time, as though volume might change what had happened. He reached down, then stopped. The familiar shape of his brother's shoulder, the stillness of his hands, the absence of any response—each fact arrived separately, and none could be made to fit inside the explanation he had prepared.
+
+He had not meant to see Avel lying there.
+
+He had meant to end the feeling that had followed him for years. He had mistaken the person who stood beside him for the cause of the pain within him.
+
+Now the river moved between the stones, and there was no argument left to make.
+
+Kaelen backed away.
+
+He went to the water and lowered his hands into it. The current ran cold over his fingers. He rubbed at his palms and sleeves, then looked down as if the river might tell him that the marks were only mud. He washed again. The water carried away what it could, but it could not return the evening to what it had been.
+
+The first stars appeared above the ridge.
+
+Kaelen remained beside the river.
+
+***
+
+The next hour, the family continued its work. Adamas repaired a harness. Lyra prepared the evening meal. As the light faded, she looked towards the lower path and noticed that neither son had returned.
+
+"They have been gone a long time," she said.
+
+Adamas set down the leather strap.
+
+"The sluice may be worse than we thought."
+
+"Then they should have come back for another tool."
+
+He stood. "I will go."
+
+Lyra took the lantern from its hook. "We will go together."
+
+They followed the irrigation channel down the slope, calling the brothers' names as they walked. The fields were empty. The last of the evening wind moved through the grain stubble. When they reached the alder trees, the sound of the river rose around them.
 
 They found the sluice.
 
