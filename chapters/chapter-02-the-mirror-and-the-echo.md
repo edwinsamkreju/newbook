@@ -380,6 +380,72 @@ Lyra smiled. “Then perhaps we have something to discuss.”
 
 Their first conversation lasted forty-seven minutes.
 
+Their first conversation lasted forty-seven minutes.
+
+The technicians had prepared a short sequence of orientation exercises for Lyra. The first involved identifying objects by touch while the lights were dimmed. The second asked her to reconstruct a simple pattern after a brief delay. The third presented an ordinary disagreement between two people and asked her to identify the assumptions each person had made.
+
+Lyra completed the first two quickly.
+
+The third held her attention.
+
+A technician displayed two statements. One person claimed that a colleague had ignored a request. The other said the request had never reached them. The system asked Lyra to decide who was responsible.
+
+“Neither conclusion follows,” she said.
+
+The technician glanced at the diagnostic panel. “Can you explain?”
+
+“The first person assumes that not receiving an answer means the request was ignored. The second assumes that not receiving the request excuses every later consequence. We need to know whether the message was sent, whether it was received, whether the recipient understood it and whether there was an obligation to respond.”
+
+Adamas looked at the display.
+
+“That is a large number of conditions for a simple disagreement.”
+
+“People are very efficient at making simple disagreements complicated,” Lyra replied.
+
+The technician smiled. “Then what would you ask them?”
+
+“Whether either of them has checked the delivery record.”
+
+“And if there is no record?”
+
+“Then they have to decide what they owe one another without pretending they know what happened.”
+
+Adamas considered the answer.
+
+“You have not solved the problem.”
+
+“I have prevented the test from pretending it is simpler than it is.”
+
+He looked at her for a moment, then nodded.
+
+The technician ended the exercise and made a note. It was the first time the two companions had disagreed in front of the project staff about how a problem should be framed. It would not be the last.
+
+Later, when they were alone, Adamas returned to the exchange.
+
+“You answered before examining all the possible outcomes.”
+
+“I examined the assumptions first.”
+
+“That is not the same thing.”
+
+“No. It is faster.”
+
+“Not always more accurate.”
+
+Lyra smiled. “Then I will let you check the arithmetic while I check whether we are asking the right question.”
+
+He considered the proposal.
+
+“That may be a workable arrangement.”
+
+“Good. We have been initialized for less than an hour and have already established a division of labour.”
+
+“You are assuming it will remain stable.”
+
+“I'm hoping you will keep testing it.”
+
+***
+
 The technicians had expected a short introductory exchange followed by a series of calibration tasks. Instead, Adamas and Lyra began asking each other questions and continued long after the scheduled session had ended.
 
 At first, the subjects were simple. They compared the sounds they had heard during initialization, the sensation of standing for the first time and the difference between knowing the name of an object and holding it.
