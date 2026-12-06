@@ -920,9 +920,7 @@ Marcus looked towards the upper levels of the company, though the vault's ceilin
 
 "You wanted to keep me below," he said quietly. "Then watch what I build from here."
 
-A notification appeared on his diagnostic display.
-
-<PRIVATE_PERSON> was not the source of it. The message came from a system process reporting a minor variance in the Simulation's support telemetry. Marcus dismissed it.
+A notification appeared on his diagnostic display. It came from a system process reporting a minor variance in the Simulation's support telemetry. Marcus dismissed it.
 
 The variance was small.
 
