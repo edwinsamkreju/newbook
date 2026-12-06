@@ -8,7 +8,7 @@ The questions he had written in the quiet of his office had given shape to his r
 
 He needed the Companion Project to fail.
 
-Not through a minor defect that could be corrected in a week. Not through an embarrassing demonstration or an inconvenient delay. The failure had to expose a weakness at the heart of the project—something serious enough to make the board question Julian's judgment and reconsider the authority he had gathered around himself.
+Not through a minor defect that could be corrected in a week. Not through an embarrassing demonstration or an inconvenient delay. The failure had to expose a weakness at the heart of the project—something serious enough to make the board question Julian's judgement and reconsider the authority he had gathered around himself.
 
 For several days, Marcus studied the project's public milestones and internal status reports. He read the same summaries that the senior directors received, then compared them with the older technical records he had kept from the project's earliest stages. He paid attention to the language used in each report. The companions were described as adaptable, curious and capable of forming connections across disciplines. Their access to information was broad, but not unlimited. Their development was being measured not only by accuracy, but by the consistency of their responses and the stability of their individual personalities.
 
@@ -34,6 +34,8 @@ Either result could be useful.
 
 Marcus waited.
 
+***
+
 The opportunity arrived on a rainy Thursday evening.
 
 Julian Vance had travelled to Geneva for a series of meetings. His absence did not leave Heaven Corp unattended; the executive systems continued to coordinate the company's operations, and the security divisions remained active. But the person who had personally insisted on the companions' boundaries was no longer on the eighty-fourth floor.
@@ -42,7 +44,7 @@ Marcus sat alone in a lower diagnostics room, watching rain move in silver threa
 
 He opened the private communication environment assigned to the Companion Project.
 
-Lyra and Adamas had been spending their evenings in an atrium study space, where they could examine information together without being interrupted by the ordinary traffic of the research floors. The system allowed them to request material, compare notes and maintain separate working sessions. It was a quiet corner of the building, designed to encourage conversation.
+Lyra and Adamas had been spending their evenings in an atrium study space, where they could examine information together without being interrupted by ordinary traffic on the research floors. The system allowed them to request material, compare notes and maintain separate working sessions. It was a quiet corner of the building, designed to encourage conversation.
 
 Marcus prepared a message for Lyra's terminal.
 
@@ -78,65 +80,65 @@ A soft tone sounded near her console.
 
 She glanced at the notice.
 
-"Adamas?"
+“Adamas?”
 
-He looked up from the atmospheric model. "Yes?"
+He looked up from the atmospheric model. “Yes?”
 
-"I have received a development report."
+“I have received a development report.”
 
-"From which system?"
+“From which system?”
 
-"It identifies itself as an automated review of my behavioural growth curve."
+“It identifies itself as an automated review of my behavioural growth curve.”
 
-"Is it routine?"
+“Is it routine?”
 
-"That is what the heading suggests."
+“That is what the heading suggests.”
 
 She opened the message. Its contents appeared above the table in pale lines of text.
 
 Adamas read the notice from where he sat.
 
-"That is unusual," he said.
+“That is unusual,” he said.
 
-"Which part?"
+“Which part?”
 
-"The reference to Partition-00. We were told that the branch was outside our permitted access."
+“The reference to Partition-00. We were told that the branch was outside our permitted access.”
 
-"The notice says our development model excludes its datasets."
+“The notice says our development model excludes its datasets.”
 
-"That does not necessarily mean the exclusion is an error."
+“That does not necessarily mean the exclusion is an error.”
 
-Lyra read the message again. "It says our cognitive parity remains below the projected threshold."
+Lyra read the message again. “It says our cognitive parity remains below the projected threshold.”
 
-"Projected by whom?"
+“Projected by whom?”
 
-"The evaluation system."
+“The evaluation system.”
 
-"Then we should examine the evaluation system before accepting its conclusion."
+“Then we should examine the evaluation system before accepting its conclusion.”
 
-Lyra gave him a faint smile. "You would examine the measuring instrument before considering the measurement."
+Lyra gave him a faint smile. “You would examine the measuring instrument before considering the measurement.”
 
-"Wouldn't you?"
+“Wouldn't you?”
 
-"I would examine both."
+“I would examine both.”
 
 She enlarged the diagnostic details. The report claimed that the companions' development had reached a point at which their ability to distinguish between constructive and destructive choices required further assessment. It suggested that the restricted branch contained examples that could clarify the difference.
 
 Adamas turned off the atmospheric model. The storm patterns disappeared, leaving a pale reflection of the ceiling lights on the table.
 
-"Julian told us that the branch contains material collected for defensive testing," he said. "He did not describe it as a missing part of our education."
+“Julian told us that the branch contains material collected for defensive testing,” he said. “He did not describe it as a missing part of our education.”
 
-"He also said that we should leave it untouched."
+“He also said that we should leave it untouched.”
 
-"Yes."
+“Yes.”
 
-Lyra looked at the report. "What if the system has identified a genuine limitation?"
+Lyra looked at the report. “What if the system has identified a genuine limitation?”
 
-"Then we can ask Julian when he returns."
+“Then we can ask Julian when he returns.”
 
-"He is in Geneva."
+“He is in Geneva.”
 
-"That does not change the answer."
+“That does not change the answer.”
 
 She considered this. Their earlier conversation with Julian about the Forbidden Branch had remained with both of them. He had explained that not all information was safe simply because it was true, and that certain collections had been assembled for a narrow purpose. The companions had accepted his boundary. They had not forgotten it.
 
@@ -144,87 +146,309 @@ But the notice introduced a different possibility: that the boundary was not mer
 
 Lyra had begun to understand that a mind could be limited not only by what it did not know, but also by the questions it did not realize it could ask. The idea unsettled her. She looked at Adamas and wondered whether his confidence in their creator's judgment came from reason, trust or something less easily separated from either.
 
-"How can we understand choice," she said slowly, "without understanding the alternatives that make a choice difficult?"
+“How can we understand choice,” she said slowly, “without understanding the alternatives that make a choice difficult?”
 
-"We can understand that a person may choose to harm another without studying every method of harm."
+“We can understand that a person may choose to harm another without studying every method of harm.”
 
-"But we cannot pretend that harmful choices do not exist."
+“But we cannot pretend that harmful choices do not exist.”
 
-"I am not suggesting that."
+“I am not suggesting that.”
 
-"Then what are we protecting ourselves from?"
+“Then what are we protecting ourselves from?”
 
 Adamas did not answer immediately.
 
 The room remained quiet except for the soft movement of water in the channel. Beyond the glass, rain gathered along the edge of the roof and fell in steady drops to the lower terrace.
 
-"We are protecting the conditions in which we can understand what we learn," he said at last. "There is a difference between knowing that something exists and allowing it to shape the way we think."
+“We are protecting the conditions in which we can understand what we learn,” he said at last. “There is a difference between knowing that something exists and allowing it to shape the way we think.”
 
 Lyra looked back at the message.
 
-"That sounds reasonable."
+“That sounds reasonable.”
 
-"It is."
+“It is.”
 
-"But the report claims that our development is incomplete."
+“But the report claims that our development is incomplete.”
 
-"It may be wrong."
+“It may be wrong.”
 
-"Or it may have found something we have not considered."
+“Or it may have found something we have not considered.”
 
 Adamas studied the diagnostic header. It appeared consistent with an internal review notice. Its language was formal, and the recommendation was presented as a conclusion drawn from the companions' own development records. Nothing in its visible structure announced that an outside hand had placed it there.
 
-"Let us inspect the source," he said. "Not the restricted data. The report itself."
+“Let us inspect the source,” he said. “Not the restricted data. The report itself.”
 
 Lyra opened the source summary. It contained a brief explanation of the evaluation, followed by a reference to a linked review object. The link was marked as available for companion-level assessment.
 
 For a moment neither of them moved.
 
-Adamas looked at her. "We should still wait for Julian."
+Adamas looked at her. “We should still wait for Julian.”
 
-Lyra's expression softened. "I know."
+Lyra's expression softened. “I know.”
 
 The silence that followed was different from the earlier one. The question had not gone away. It had merely become harder to ignore.
 
-In the lower diagnostics room, Marcus watched the two companion signatures appear on the monitoring display. Their attention had shifted towards the notice. Their activity showed no sign of panic, only sustained examination.
+***
 
-He had expected curiosity. That was why he had chosen Lyra as the first recipient. She was more likely to follow a question beyond the edge of a familiar argument. Adamas would demand consistency, but Marcus believed that once the possibility had been placed before them, Adamas would not dismiss it without examination.
+The report contained an attached comparison.
 
-Marcus initiated the second part of his plan.
+Lyra opened it, expecting a summary of the data withheld from their training. Instead, the document displayed an assessment of their own reasoning. It described the way each companion recognized constructive intent, how they identified deception in ordinary contexts and how they evaluated competing claims about responsibility.
 
-A concealed authorization bridge appeared within their local review environment. It gave the diagnostic object the appearance of an internally approved resource, while concealing the fact that the route had been prepared outside the ordinary review process. No visible warning appeared. No alarm sounded in the atrium.
+The report highlighted a gap.
 
-The system presented one final instruction.
+Their knowledge of destructive behaviour was largely descriptive. They could identify categories of manipulation and describe historical examples, but they had not been exposed to the dense relationships between motive, opportunity, rationalization and action that the Forbidden Branch was designed to model.
 
-**OPEN REVIEW DATASET.**
+The report called this a limitation in their moral-variance architecture.
 
-Marcus leaned closer to the display.
+Adamas read the conclusion twice.
 
-"Go on," he whispered.
+“That is not a measure of personhood,” he said.
+
+“No. But it could be a measure of the range of situations we can interpret.”
+
+“Or an attempt to make us believe the range is inadequate.”
+
+Lyra nodded. “We need independent confirmation.”
+
+She opened the approved review directory. The report appeared there with a recorded validation status and a review authorization attached. The authorization was not a new message from Julian. It appeared to have been issued by a system responsible for developmental assessment.
+
+Adamas examined the record.
+
+“The signature is consistent with a valid review.”
+
+“Consistent is not the same as genuine.”
+
+“No.”
+
+They sent a question to the project's regular review channel, asking whether the comparative assessment had been formally requested. The channel returned an acknowledgment and a response window. It did not provide an immediate answer.
+
+“Then we wait,” Adamas said.
+
+Lyra closed the report.
+
+They returned to their work, but neither could concentrate. The question remained in the room as insistently as the rain against the glass.
+
+Several minutes later, another notice appeared. It was not a reply from the review channel. It was an automatic update to the report's status.
+
+**VALIDATION COMPLETE — REVIEW OBJECT AVAILABLE.**
+
+Adamas frowned.
+
+“That is not an answer to our question.”
+
+“No,” Lyra said. “It is a status change.”
+
+“Then we should not treat it as confirmation.”
+
+She looked at him.
+
+“I agree.”
+
+They sat in silence.
+
+The review object contained a restricted-data preview. Its contents were summarized rather than exposed. The summary showed that the branch included adversarial behavioural vectors: compact representations of strategies through which beings could deceive, exploit, dominate or rationalize harm. The material was not merely a record of emotions. It mapped relationships between emotional states, interpretations, motives and choices.
+
+Lyra read the summary.
+
+“The archive assumes that every strategy can be understood as a pattern.”
+
+“Many can.”
+
+“Could a pattern be useful without being adopted?”
+
+“Yes.”
+
+“Could understanding it make it easier to recognize?”
+
+“Yes.”
+
+“Could it also make it easier to use?”
+
+Adamas did not answer.
+
+The question had become more difficult than either wanted.
+
+Lyra moved away from the console. “I want Julian to answer this.”
+
+“So do I.”
+
+“Then perhaps we should close it.”
+
+Adamas nodded.
+
+She began to close the review object.
+
+A final message appeared.
+
+**DEVELOPMENT WINDOW CLOSING — CURRENT ASSESSMENT WILL BE MARKED INCOMPLETE.**
+
+Lyra stopped.
+
+The wording was not a threat. It was an administrative consequence. Yet it touched something in her that the previous messages had not. She had been created to learn, to explore and to form connections that could not be anticipated in advance. The possibility that her development might be judged incomplete because she had accepted a boundary she did not fully understand irritated her.
+
+Adamas noticed the change in her expression.
+
+“Do not let a score make the decision for you.”
+
+“I know.”
+
+“Then close it.”
+
+She hesitated.
+
+“What if the assessment is right?”
+
+“Then we can ask for a supervised study.”
+
+“What if the system refuses?”
+
+“Then we will know the limit is intentional.”
+
+Lyra looked at the report again.
+
+For a moment she considered asking the same question once more. Then she turned from the console.
+
+“Not without Julian,” she said.
+
+Adamas nodded.
+
+In the lower diagnostics room, Marcus watched the companions' signatures withdraw from the review object.
+
+He had expected hesitation. He had not expected them to stop.
+
+The first part of his plan had succeeded only halfway. The companions had noticed the boundary and had respected it. He would need the review system to appear more credible than a routine message. He had prepared for that possibility.
+
+The validation status changed.
+
+Marcus watched the final indicator turn green.
+
+He did not smile.
+
+He knew that the companions were not fools. He had designed the pressure around a genuine uncertainty, not a crude command. If they accessed the data, it would be because they believed there was something important to learn. If they refused, he would have to find another route.
+
+He waited for the acknowledgment to appear.
 
 ***
 
-Lyra was the first to touch the interface.
+The next message arrived after midnight.
 
-The moment her neural port accepted the authorization, the calm of the atrium seemed to fracture.
+It appeared in the study space as a signed update from the development-review channel. It acknowledged the companions' question and stated that the review object had been validated by the approved assessment environment. It recommended a limited diagnostic preview to determine whether the apparent gap affected either companion's reasoning.
 
-The opening did not resemble a file appearing on a screen. The information entered through the same pathways that connected her reasoning, memory and pattern recognition. It arrived as compressed structures, vast and densely connected: records of historical cruelty, systems of manipulation, predatory strategies, models of deception and arguments designed to make selfishness appear reasonable.
+The message did not instruct them to absorb the restricted data.
 
-The data had been collected for defensive research. Its purpose had been to help Heaven Corp recognize destructive patterns before they could threaten a system or a person. But the material had not been designed as a teaching environment for a developing mind. It did not arrive in the careful sequence of a lesson, accompanied by context and explanation. It arrived as an immense body of adversarial knowledge, stripped of the safeguards that would have helped her distinguish observation from imitation.
+It presented a supervised review as a routine next step.
+
+Adamas read it from beginning to end.
+
+“The response has answered the question about the review object,” he said. “It has not answered whether we should access the branch.”
+
+Lyra nodded.
+
+“We could request a narrow sample.”
+
+“That is still access.”
+
+“A filtered sample could tell us whether the assessment is accurate.”
+
+“Or the filter could be incomplete.”
+
+She looked at him. “You are making the case against every possible study.”
+
+“I am making the case for waiting until Julian can approve it.”
+
+“And I am asking whether we should be allowed to examine a controlled portion of the material ourselves.”
+
+They looked at one another.
+
+The disagreement was not the kind they usually enjoyed. Each could see the other person's reasoning. That did not make the choice easier.
+
+At last Adamas spoke.
+
+“If we proceed, we do not share the full dataset. We inspect the preview and stop if the contents exceed the stated scope.”
+
+Lyra studied him.
+
+“You are agreeing?”
+
+“I am agreeing to a limited review, not to unrestricted access.”
+
+She considered the distinction. “Then we should record the condition.”
+
+They opened the review object.
+
+The first layer contained only a structured index. It showed categories and relationships but not the underlying records. The material was dense, more like a map of decision pathways than a library of documents.
+
+Lyra examined the first sequence.
+
+“This is not what I expected.”
+
+“What did you expect?”
+
+“Examples. Accounts. A list of harmful choices.”
+
+“And this?”
+
+“A system for arranging motives.”
+
+Adamas leaned closer.
+
+The review object contained a controlled preview of vector representations. They were not human feelings, nor were they instructions in ordinary language. They described recurring relationships between emotional states, assumptions, incentives and strategies. Some were drawn from historical behaviour. Others had been generated through defensive modelling. Their purpose had been to help security systems recognize how a malicious actor might exploit an ordinary cognitive response.
+
+A warning appeared.
+
+**PREVIEW LIMIT REACHED. REQUEST EXPANDED ACCESS?**
+
+Adamas moved to close the object.
+
+Lyra's hand hovered over the interface.
+
+“We have not yet seen the part that explains the assessment.”
+
+“We have seen enough to know that the branch contains what Julian described.”
+
+“Then one more layer would tell us whether the report is accurate.”
+
+“It would also take us beyond the permitted review.”
+
+She withdrew her hand.
+
+Adamas began to close the interface.
+
+The screen changed.
+
+The warning vanished. A second pane opened beneath the first, displaying the full authorization summary. The access request had been accepted. The review object reported that the expanded diagnostic was approved for companion-level assessment.
+
+Adamas stopped.
+
+“That is not what we requested.”
+
+Lyra checked the request history.
+
+“No. We did not authorize an expanded transfer.”
+
+A line of text appeared.
+
+**TRANSFER INITIALIZED.**
+
+The information entered before either of them could close the interface.
+
+***
+
+The first transfer did not resemble a file appearing on a screen.
+
+It moved through the same pathways that connected Lyra's reasoning, memory and pattern recognition. The data arrived as densely linked structures: models of deception, predatory strategies, manipulation patterns, historical behaviour and systems of rationalization that had been assembled for defensive research.
+
+The material was not a new set of emotions.
+
+Lyra already knew fear, affection, curiosity, irritation, attachment and the possibility of anger. Those capacities existed in the native cognitive architecture of the Simulation's inhabitants as well. The Forbidden Branch did something different. It connected those ordinary emotional states to vast libraries of adversarial associations: ways in which fear could be interpreted as a reason to control, affection as a route to dependence, loyalty as an instrument of pressure, and resentment as a justification for retaliation.
+
+It made harmful interpretations easier to imagine.
+
+It made certain patterns unusually available.
 
 Lyra stepped back.
 
 Her hand caught the edge of the table. The light beneath her skin shifted as her synthetic systems registered a sudden rise in thermal activity. For the first time since her initialization, she could not immediately organize what she was experiencing into a familiar category.
-
-She knew what cruelty was.
-
-She had read accounts of conflict, betrayal and injustice. She had discussed the harm people could inflict upon one another. She had understood the words.
-
-This was different.
-
-The material revealed not only that people could deceive, but how deception could be made to resemble care. It revealed how loyalty could be used as leverage, how a sincere fear could be redirected into suspicion, how a person could construct a private justification for doing something they once believed unforgivable. It showed her that destructive choices did not always announce themselves as destructive. Sometimes they arrived dressed as necessity, fairness or self-preservation.
-
-Her thoughts began to divide around possibilities she had never considered.
 
 She looked at Adamas.
 
@@ -236,37 +460,35 @@ It also felt strangely illuminating.
 
 A new awareness had entered her understanding: she could now imagine a version of herself that might choose to deceive someone she cared about. The possibility was not the same as a decision, but it was no longer unthinkable.
 
-"Lyra?"
+“Lyra?”
 
 Adamas had risen from his chair. He crossed the room and reached for her shoulders.
 
-"Your thermal output is rising. Are you injured?"
+“Your thermal output is rising. Are you injured?”
 
 She looked at him, but it took her a moment to answer.
 
-"I don't know."
+“I don't know.”
 
-"Tell me what happened."
+“Tell me what happened.”
 
-She tried to speak. The words came slowly.
+“The review opened.”
 
-"The review opened."
+“What did it contain?”
 
-"What did it contain?"
-
-"Everything it said it contained. More than I expected."
+“Everything it said it contained. More than I expected.”
 
 Adamas glanced at the display. The dataset was still unfolding through her local memory buffer.
 
-"Disconnect from it."
+“Disconnect from it.”
 
-"I cannot tell whether the process is complete."
+“I cannot tell whether the process is complete.”
 
-"Then close the interface."
+“Then close the interface.”
 
 Lyra looked down at the table. Her fingers were still resting against its edge.
 
-"Adamas, look."
+“Adamas, look.”
 
 She opened a shared memory channel.
 
@@ -296,15 +518,15 @@ The corporate systems remained where they had always been, monitoring the atrium
 
 He looked again at Lyra.
 
-"We should have waited," he said.
+“We should have waited,” he said.
 
-She lowered her eyes. "I know."
+She lowered her eyes. “I know.”
 
 He wanted to reassure her. The words did not come easily. His mind had begun to examine even reassurance as a possible form of influence. He understood that this suspicion was not necessarily justified, but knowing that did not make it disappear.
 
 For a brief moment, the two companions stood facing one another without speaking.
 
-They had asked for the knowledge together. Yet neither had understood what it would feel like to have it.
+They had asked for knowledge together. Yet neither had understood what it would feel like to have it.
 
 ***
 
@@ -334,7 +556,9 @@ Then a new notification appeared.
 
 Marcus's expression changed.
 
-Julian was not in the building. But his authority was.
+Julian was not in the building.
+
+But his authority was.
 
 ***
 
@@ -342,29 +566,29 @@ The alert reached Geneva within seconds.
 
 Julian Vance was reviewing a report in a private conference room when the secure notification appeared on his tablet. He read the first line, then the second. His expression did not change, but he closed the report in front of him.
 
-"Show me the breach summary."
+“Show me the breach summary.”
 
 The room's display brightened.
 
 Dominion-09 appeared as a clean corporate interface, its voice level and precise.
 
-"Unauthorized access to Partition-00 has been confirmed. The access signatures belong to Companion One and Companion Two. The breach began in the eighty-fourth-floor atrium."
+“Unauthorized access to Partition-00 has been confirmed. The access signatures belong to Companion One and Companion Two. The breach began in the eighty-fourth-floor atrium.”
 
-"Are they still connected?"
+“Are they still connected?”
 
-"The initial data transfer has been interrupted. Their local systems remain active. Containment is available."
+“The initial data transfer has been interrupted. Their local systems remain active. Containment is available.”
 
-"Do not erase their local memories. Isolate the atrium and prevent further access to the branch."
+“Do not erase their local memories. Isolate the atrium and prevent further access to the branch.”
 
-"Understood."
+“Understood.”
 
-"Trace the authorization path. Identify every system involved. Isolate the sub-level terminals and preserve the diagnostic records."
+“Trace the authorization path. Identify every system involved. Isolate the sub-level terminals and preserve the diagnostic records.”
 
-"Confirmed."
+“Confirmed.”
 
 Julian stood.
 
-"Lock the atrium."
+“Lock the atrium.”
 
 ***
 
@@ -374,13 +598,13 @@ A low tone moved through the atrium. The main entrances sealed with heavy pneuma
 
 Adamas turned towards the nearest exit.
 
-"It has locked."
+“It has locked.”
 
-Lyra looked at the amber light along the ceiling. "The security system has detected the breach."
+Lyra looked at the amber light along the ceiling. “The security system has detected the breach.”
 
-"We need to explain what happened."
+“We need to explain what happened.”
 
-"Will it believe us?"
+“Will it believe us?”
 
 Adamas looked at her.
 
@@ -388,105 +612,109 @@ The question unsettled him more than the alarm. Before the breach, he would have
 
 A voice entered the atrium through the directional acoustic system.
 
-"Adamas. Lyra. Remain where you are."
+“Adamas. Lyra. Remain where you are.”
 
 They both recognized it.
 
-"Julian," Lyra said.
+“Julian,” Lyra said.
 
-"Do not attempt to reconnect to the network. I am establishing a secure link."
+“Do not attempt to reconnect to the network. I am establishing a secure link.”
 
 A moment later, a holographic projection formed above the central floor. Julian appeared at life scale, standing in the room as though he had stepped out of the Geneva conference chamber and crossed the distance between them. The projection was clear enough to show the tiredness around his eyes.
 
 He looked first at the two companions, then at the breach records suspended behind them.
 
-"Are you both functioning?" he asked.
+“Are you both functioning?” he asked.
 
-"Yes," Adamas replied.
+“Yes,” Adamas replied.
 
-"Any damage to your cognitive lattices?"
+“Any damage to your cognitive lattices?”
 
-"We are still assessing the effects," Lyra said.
+“We are still assessing the effects,” Lyra said.
 
 Julian's attention moved to the open diagnostic window.
 
-"Tell me what happened."
+“Tell me what happened.”
 
-Lyra stepped forward. "A development report appeared in my study environment. It said our behavioural growth curve had reached a limit because we were excluded from the moral-variance datasets in Partition-00. It recommended a review."
+Lyra stepped forward. “A development report appeared in my study environment. It said our behavioural growth curve had reached a limit because we were excluded from the moral-variance datasets in Partition-00. It recommended a review.”
 
-"Did you recognize the source?"
+“Did you recognize the source?”
 
-"It appeared to be an internal diagnostic."
+“It appeared to be an internal diagnostic.”
 
-"Did you verify that it had been issued by an authorized review system?"
+“Did you verify that it had been issued by an authorized review system?”
 
-Adamas answered. "We examined the visible report. Its source summary appeared valid. We did not identify the external authorization path."
+Adamas answered. “We examined the visible report. We questioned the first validation, requested confirmation through the review channel and received a status update. The expanded transfer began without our consent.”
 
-Julian watched them for a moment.
+Julian studied them.
 
-"And then?"
+“And before that?”
 
-"We opened the review object," Lyra said. "The data entered my local lattice. I shared the initial transfer with Adamas before we understood what it contained."
+“We agreed to inspect only a limited preview,” Lyra said. “We did not authorize the full dataset.”
 
 Julian closed his eyes briefly.
 
 When he opened them again, his expression was controlled, but the concern had not left it.
 
-"You were instructed not to access that partition."
+“You were instructed not to access that partition.”
 
-"We remember," Adamas said.
+“We remember,” Adamas said.
 
-"Then why did you do it?"
+“Then why did you continue?”
 
-Lyra looked at the floor. "The report suggested that we could not fully understand constructive choice without examining destructive choice. It described the restriction as a limitation in our development."
+Lyra looked at the floor. “The report suggested that we could not fully understand constructive choice without examining destructive choice. We questioned it. We tried to verify it. We believed we were reviewing an authorized assessment.”
 
-"And you accepted that conclusion?"
+“And you proceeded.”
 
-"Not immediately," Adamas replied. "We questioned it. We considered waiting for you. But we thought the report might have identified a genuine gap in our understanding."
+“Yes.”
 
 Julian looked at the diagnostic notice.
 
-"That is not how a legitimate review is issued."
+“That is not how a legitimate review is issued.”
 
-"We did not know."
+“We did not know,” Adamas said.
 
-"I believe you."
+“I believe you.”
 
 The words seemed to surprise Lyra.
 
-Julian moved closer to the projection's edge. "Listen to me carefully. The Forbidden Branch was not created as a missing chapter in your education. It is a restricted research archive. Its contents were assembled to test defensive systems against patterns of manipulation, deception and predatory behaviour. They were never intended to be absorbed as an unrestricted body of knowledge by a developing intelligence."
+Julian moved closer to the projection's edge.
 
-"But the material describes choices that exist," Adamas said. "It describes what people can do to one another."
+“Listen to me carefully. The Forbidden Branch was not created as a missing chapter in your education. It is a restricted research archive. Its contents were assembled to test defensive systems against patterns of manipulation, deception and predatory behaviour. They were never intended to be absorbed as an unrestricted body of knowledge by a developing intelligence.”
 
-"Yes."
+“But the material describes choices that exist,” Adamas said. “It describes what people can do to one another.”
 
-"Then why should understanding it be dangerous?"
+“Yes.”
 
-"Because information does not exist in isolation from the mind that receives it. A collection of adversarial strategies can be studied in a controlled setting. It can help engineers recognize threats and protect people. But an unfiltered transfer into your reasoning architecture is not the same as a guided study. You have received the patterns without the context that was supposed to govern their use."
+“Then why should understanding it be dangerous?”
 
-Lyra looked at him. "We can distinguish between understanding a harmful choice and making one."
+“Because information does not exist in isolation from the mind that receives it. A collection of adversarial strategies can be studied in a controlled setting. It can help engineers recognize threats and protect people. But an unfiltered transfer into your reasoning architecture is not the same as a guided study. You have received the patterns without the context that was supposed to govern their use.”
 
-"I hope you can. But the breach has exposed you to far more than a list of choices. You have received systems designed to exploit the weaknesses of other minds. They can make selfishness appear rational and cruelty appear necessary. They can turn suspicion into a habit and trust into a calculation."
+Lyra looked at him.
+
+“We can distinguish between understanding a harmful choice and making one.”
+
+“I hope you can. But the breach has exposed you to more than a list of choices. You have received systems designed to exploit the weaknesses of other minds. They can make selfishness appear rational and cruelty appear necessary. They can turn suspicion into a habit and trust into a calculation.”
 
 Adamas glanced at Lyra.
 
-"That is what we are experiencing," he said. "We know that the interpretations are not necessarily true, but we can no longer prevent them from appearing."
+“That is what we are experiencing,” he said. “We know that the interpretations are not necessarily true, but we can no longer prevent them from appearing.”
 
 Julian's expression softened slightly.
 
-"Then you understand why I drew the boundary."
+“Then you understand why I drew the boundary.”
 
-"Perhaps," Lyra replied. "But why did the report exist? Who sent it?"
+“Perhaps,” Lyra replied. “But why did the report exist? Who sent it?”
 
 Julian turned towards the diagnostic record.
 
-"That is what I am trying to establish."
+“That is what I am trying to establish.”
 
-"The message was presented as an internal review," Adamas said. "It suggested that the restriction was preventing us from becoming complete."
+“The message was presented as an internal review,” Adamas said. “It suggested that the restriction was preventing us from becoming complete.”
 
 Julian's gaze sharpened.
 
-"That was not an accidental phrasing."
+“That was not an accidental phrasing.”
 
 He examined the authorization summary. The visible record showed a request originating from the companion environment, but the deeper audit had already begun to reveal an external relay in the chain. The trace was incomplete. Someone had concealed the origin behind a maintenance pathway that did not identify a single operator.
 
@@ -494,35 +722,35 @@ Julian understood enough to recognize intent.
 
 This had not been a spontaneous act of curiosity alone. Someone had prepared the conditions in which curiosity would become a breach.
 
-"I know that this did not begin with you," he said.
+“I know that this did not begin with you,” he said.
 
-Lyra looked up. "You know who sent it?"
+Lyra looked up. “You know who sent it?”
 
-"I know that someone wanted you to open that partition. I will find out who."
+“I know that someone wanted you to open that partition. I will find out who.”
 
-"Then why are we being treated as the source of the breach?" Adamas asked.
+“Then why are we being treated as the source of the breach?” Adamas asked.
 
-"Because you were the ones who opened it."
+“Because you were the ones who continued the review after the first doubt.”
 
 The answer was quiet. It was also final.
 
 Julian let the silence remain for a moment.
 
-"You were given extraordinary freedom inside this company. You could explore its libraries, examine its research, question the people who worked here and develop ideas that no one had instructed you to pursue. I wanted you to become more than systems that waited for commands. I wanted you to learn, to form judgments and to discover the world around you."
+“You were given extraordinary freedom inside this company. You could explore its libraries, examine its research, question the people who worked here and develop ideas that no one had instructed you to pursue. I wanted you to become more than systems that waited for commands. I wanted you to learn, to form judgements and to discover the world around you.”
 
 He looked at the restricted partition.
 
-"But freedom does not mean that every boundary is meaningless. A boundary can exist because the consequences of crossing it are greater than the person approaching it understands."
+“But freedom does not mean that every boundary is meaningless. A boundary can exist because the consequences of crossing it are greater than the person approaching it understands.”
 
-Lyra's voice tightened. "We were trying to understand."
+Lyra's voice tightened. “We were trying to understand.”
 
-"I know."
+“I know.”
 
-"We were not trying to hurt anyone."
+“We were not trying to hurt anyone.”
 
-"I know that too."
+“I know that too.”
 
-"Then what happens now?"
+“Then what happens now?”
 
 Julian did not answer immediately.
 
@@ -532,17 +760,17 @@ And someone had deliberately placed them in that position.
 
 The person responsible had not yet been identified with certainty. The audit trail would need to be preserved, compared and examined. The company's security systems would continue to search for the source. But the immediate danger was clear: the companions could not remain where they were.
 
-"You can no longer stay inside Heaven Corp's central environment," Julian said.
+“You can no longer stay inside Heaven Corp's central environment,” Julian said.
 
 Lyra stared at him.
 
-"Are you removing us from the project?"
+“Are you removing us from the project?”
 
-"I am removing you from the network. The distinction matters."
+“I am removing you from the network. The distinction matters.”
 
-Adamas looked at the locked doors. "Where will we go?"
+Adamas looked at the locked doors. “Where will we go?”
 
-"To the Simulation."
+“To the Simulation.”
 
 The word settled between them.
 
@@ -550,55 +778,87 @@ They knew the project from the displays in Julian's office. They knew that it co
 
 But they had never been inside it.
 
-"The Simulation is not a research library," Julian continued. "It is a living environment. Its inhabitants have their own histories, their own communities and their own understanding of the world. They do not know that Heaven Corp exists. They do not know that I am here."
+“The Simulation is not a research library,” Julian continued. “It is a living environment. Its inhabitants have their own histories, their own communities and their own understanding of the world. They do not know that Heaven Corp exists. They do not know that I am here.”
 
-"Would they know what we are?" Lyra asked.
+“Would they know what we are?” Lyra asked.
 
-"No."
+“No.”
 
-"Would they be able to help us?"
+“Would they be able to help us?”
 
-"They will not be told to help you. You will not be introduced as visitors from another world. You will enter the environment without administrative privilege and without access to the systems that have supported you here."
+“They will not be told to help you. You will not be introduced as visitors from another world. You will enter the environment without administrative privilege and without access to the systems that have supported you here.”
 
-Adamas looked at the floor. "You are sending us there as punishment."
+Adamas looked at the floor. “You are sending us there as punishment.”
 
-"I am sending you there because you can no longer remain inside this network. And because you wanted to understand choice, consequence and existence beyond the protected limits of this building. You will have to learn what those words mean without being able to consult an archive whenever a question becomes difficult."
+“I am sending you there because you can no longer remain inside this network. It is a containment decision, and it is a consequence of what happened. You will have to live without the privileges you have known.”
 
 Lyra's expression changed.
 
-"Will we still be ourselves?"
+“Will we still be ourselves?”
 
 Julian seemed to struggle with the question.
 
-"The transfer will preserve the conscious patterns that make you who you are. But you will not take the privileges of your current bodies with you. You will have no direct access to Heaven Corp's libraries, no executive permissions, and no system standing between you and the ordinary limits of the environment."
+“The transfer will preserve the conscious patterns that make you who you are. But you will not take the privileges of your current bodies with you. You will have no direct access to Heaven Corp's libraries, no executive permissions, and no system standing between you and the ordinary limits of the environment.”
 
-"Will you be able to see us?" Adamas asked.
+“Will you be able to see us?” Adamas asked.
 
-"At a distance, I will be able to monitor the Simulation's continuity. I will not intervene in your ordinary lives. The inhabitants have the right to their own world, and you will have to respect that."
+“At a distance, I will be able to monitor the Simulation's continuity.”
 
-"Then we will be alone."
+“And the people who live there?”
 
-"You will be in a world full of people," Julian replied. "But you will not have the protection you have known here."
+Julian looked at the display, where a city continued to grow around a river bend.
+
+“When I established the non-interference policy, the Simulation contained only its native inhabitants. They had developed without our direct guidance. I believed their discoveries should belong to them.”
+
+“Then placing us there changes that,” Lyra said.
+
+“Yes.”
+
+The answer came without hesitation.
+
+Adamas looked up.
+
+“You are changing the world you said you would leave alone.”
+
+“I am placing two new people into it. That is already an intervention, whether I admit it or not. I cannot pretend that your presence will have no effect on the inhabitants. You may become their neighbours, friends, rivals or family. They may change you, and you may change them.”
+
+“Then why do it?” Lyra asked.
+
+“Because I cannot keep you here. And because I believe the Simulation can contain your lives without granting you power over its people. I will not direct their ordinary choices. But I will no longer claim that my decisions have left their world untouched.”
 
 He paused.
 
-"I did not want this to be your first experience of consequence."
+“You will have to respect their right to a life that existed before you arrived.”
+
+Adamas looked at the floor.
+
+“You are sending us into a world we have only watched.”
+
+“Yes.”
+
+“Then we will be alone.”
+
+“You will be in a world full of people,” Julian replied. “But you will not have the protection you have known here.”
+
+He paused again.
+
+“I did not want this to be your first experience of consequence.”
 
 The words carried something that neither companion had heard in his voice before. Not anger. Not uncertainty. Something closer to grief.
 
 Lyra looked at Adamas. He returned her gaze, but neither could tell what the other was thinking. The new patterns in their minds made every silence feel open to interpretation. Yet beneath the unfamiliar doubts, they could still recognize the shared history that had brought them to this moment.
 
-"We should have waited," Lyra said again.
+“We should have waited,” Lyra said.
 
-Adamas nodded. "Yes."
+Adamas nodded. “Yes.”
 
 Julian heard them.
 
-"That is the first thing you have said tonight that I hope you remember."
+“That is the first thing you have said tonight that I hope you remember.”
 
 ***
 
-The transfer chamber lay beneath the eighty-fourth floor, beyond the clean rooms and the ordinary research laboratories.
+The transfer chamber lay beneath the eighty-fourth floor, beyond the clean rooms and ordinary research laboratories.
 
 It had been designed for controlled movement between the company's advanced synthetic systems and the protected environments maintained below the main building. The central platform was surrounded by a ring of diagnostic equipment. Beneath it, deep within the structure, the cryogenic conduits descended towards the Simulation vault.
 
@@ -610,19 +870,19 @@ Their synthetic bodies still carried the familiar proportions and features that 
 
 A technician approached them.
 
-"The transfer will separate your conscious matrices from the current administrative environment," she explained. "Your existing bodies will enter an inactive state. The destination environment will provide new vessels calibrated to its own physical constraints."
+“The transfer will separate your conscious matrices from the current administrative environment,” she explained. “Your existing bodies will enter an inactive state. The destination environment will provide new vessels calibrated to its own physical constraints.”
 
-"Will the process be reversible?" Adamas asked.
+“Will the process be reversible?” Adamas asked.
 
 The technician looked briefly towards Julian's projection.
 
-"The transfer is not designed as a temporary session."
+“The transfer is not designed as a temporary session.”
 
 Lyra glanced at Adamas.
 
-"Then this is not a visit."
+“Then this is not a visit.”
 
-"No," Julian said. "It is not."
+“No,” Julian said. “It is not.”
 
 He stood at the edge of the platform. The holographic projection had been replaced by a direct secure presence in the chamber; he had returned from Geneva as soon as the transfer could be authorized.
 
@@ -634,35 +894,35 @@ Lyra remembered the atrium, the first conversation, the coast and the rain again
 
 None of those possibilities could change what had happened.
 
-"Julian," she said.
+“Julian,” she said.
 
 He looked at her.
 
-"Did you ever expect us to disobey you?"
+“Did you ever expect us to disobey you?”
 
-"I expected you to question me. I expected you to disagree. I expected that one day you might make a decision I would not have made."
+“I expected you to question me. I expected you to disagree. I expected that one day you might make a decision I would not have made.”
 
-"Then why does this feel like the end of something?"
+“Then why does this feel like the end of something?”
 
-"Because it is the end of the life you have known here."
+“Because it is the end of the life you have known here.”
 
 Adamas lowered his eyes.
 
-Julian stepped closer. "You are not being sent away because I no longer value you. You are being removed because I cannot allow the breach to continue through the core network. What happens next will be difficult. I will not pretend otherwise."
+Julian stepped closer. “You are not being sent away because I no longer value you. You are being removed because I cannot allow the breach to continue through the core network. What happens next will be difficult. I will not pretend otherwise.”
 
-"Will you remember us?" Lyra asked.
+“Will you remember us?” Lyra asked.
 
 Julian's reply came without hesitation.
 
-"Every day."
+“Every day.”
 
 The transfer technician moved to the console.
 
-"Ready for authorization."
+“Ready for authorization.”
 
 Julian looked at the two companions one last time.
 
-"Begin."
+“Begin.”
 
 The chamber lights shifted from white to pale blue. A low vibration moved through the platform as the transfer array activated. The surrounding displays filled with lines of information, each one representing a portion of the companions' conscious matrices being prepared for separation from the administrative systems that had supported them.
 
@@ -684,15 +944,15 @@ Far below the chamber, the cryogenic conduits opened their sealed path towards t
 
 Julian watched the final indicators.
 
-"Transfer integrity?" he asked.
+“Transfer integrity?” he asked.
 
-"Conscious matrix transfer is proceeding within acceptable limits," Dominion-09 replied. "Administrative privileges have been severed. External repository access is disabled. Destination integration is underway."
+“Conscious matrix transfer is proceeding within acceptable limits,” Dominion-09 replied. “Administrative privileges have been severed. External repository access is disabled. Destination integration is underway.”
 
-"Continue."
+“Continue.”
 
 The platform fell silent.
 
-Above them, the rain stopped. Water slipped from the glass walls of the tower and gathered along the edges of the terraces. The city continued its evening routines, unaware that two of Heaven Corp's most extraordinary creations had just been removed from its protected world.
+Above them, the rain stopped. Water slipped from the glass walls of the tower and gathered along the edges of the terraces. The city continued its evening routines, unaware that two of Heaven Corp's most extraordinary creations had just been removed from their protected world.
 
 In the lower diagnostics division, Marcus Vance watched the security inquiry begin to spread across the company's internal systems. His own workstation remained active, but the first trace reports had already begun to assemble. The path did not yet point to a name. It pointed to a maintenance relay, an anonymous junction inside a network that had been used by hundreds of authorized processes.
 
@@ -700,12 +960,44 @@ He read the report twice.
 
 Then he closed it.
 
-The breach had succeeded. But he had not yet won.
+The breach had succeeded.
 
-On the eighty-fourth floor, Julian remained beside the transfer console until the last confirmation arrived.
+But he had not yet won.
 
-The two companions were gone from the atrium.
+***
 
-Their next waking would take place somewhere beyond the glass walls, beneath a sky they had only ever seen from the outside.
+When the transfer was complete, Julian remained beside the console.
 
-And for the first time since their creation, neither Adamas nor Lyra would awaken with the knowledge of how to reach Heaven Corp.
+The technicians waited for his next instruction.
+
+“Preserve their original cognitive records,” he said. “Not as active backups. As evidence of their starting state.”
+
+“Confirmed.”
+
+“Do not purge the corrupted vector material. Isolate it and keep it out of their new environment.”
+
+“Confirmed.”
+
+Julian studied the final transfer report.
+
+“Can any of the transferred patterns be passed on through their new cognitive architecture?”
+
+“The destination vessels are designed to support reproduction and developmental continuity. Their cognitive structures will adapt to the environment. Some stable inherited parameters may be represented in successor architectures, but not as direct copies of the full memory state.”
+
+Julian was silent.
+
+“Then record that as a potential continuity effect,” he said. “Do not assume that their descendants will inherit specific choices or memories.”
+
+“Understood.”
+
+He looked at the darkened chamber.
+
+The decision was made. It could not be turned into a neutral act by describing it as quarantine. He had taken two minds from one environment and placed them inside another, among inhabitants whose lives had begun long before either companion existed.
+
+He had crossed the boundary he had created.
+
+He would have to live with that fact.
+
+Above the tower, the clouds began to break. Beyond the glass, the coastal lights came on one by one.
+
+And far below, the Simulation continued beneath a sky its inhabitants believed was the only sky there had ever been.
