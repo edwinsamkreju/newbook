@@ -1278,6 +1278,52 @@ They knew only that the land held a record they had not written.
 
 Mara looked at the marks.
 
+The former council clerk was called from the archive room. He had spent years comparing land records, trade agreements and copied charters. He examined the exposed stone without touching it.
+
+“It is not writing,” he said.
+
+“No,” Noam replied.
+
+“Not a builder's mark either. The intervals are too regular.”
+
+The youngest son placed the new drawing beside the measurements from the riverbank.
+
+“Could it be part of the old city?”
+
+The clerk studied both pages.
+
+“Perhaps. But the marks are not from any stonework I have seen.”
+
+Mara opened the cedar chest and removed one of the oldest scrolls. Its final section had been copied so many times that several words were uncertain. A small diagram remained in the margin: a series of nested lines around a central shape. Its original meaning was no longer known.
+
+Noam placed the new pattern beside it.
+
+The resemblance was incomplete, but enough to make them pause.
+
+“Do not write that they are the same,” Mara said.
+
+“I won't,” Noam replied.
+
+“Write that they resemble one another. Write where each record came from. Write who observed it.”
+
+The former clerk nodded.
+
+“That is how we keep a question from turning into a claim.”
+
+Noam entered the measurements into the ledger. He recorded the location, the time, the condition of the soil and the names of everyone who had examined the pattern. He made a second copy and placed it in a sealed compartment beside the older records.
+
+The children watched.
+
+“Will we understand it?” one asked.
+
+“Perhaps not,” Noam replied.
+
+“Then why keep it?”
+
+“Because someone may know more than we do.”
+
+The child considered this and returned to the worktable.
+
 “Will someone understand them?”
 
 “Perhaps.”
