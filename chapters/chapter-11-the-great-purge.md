@@ -4,7 +4,9 @@
 
 The first year was spent proving that the ridge could bear the vessel.
 
-Noam would not begin with timber. He began with the ground.
+Noam would not begin with timber.
+
+He began with the ground.
 
 He and his sons measured the limestone shelf above the western slope, tested the depth of its stable layers and marked the places where rainwater travelled beneath the surface. The vessel would be too large to move once its frame was complete. If the ridge shifted, no amount of careful joinery would save it.
 
@@ -52,15 +54,49 @@ She had to make room for the families already sheltered on the ridge while ensur
 
 Noam did not call them a chosen people.
 
-They were people who had arrived because the valley had become difficult to live in. They stayed because the ridge offered work, shelter and a measure of safety. Some would eventually leave. Others would become part of the household.
+They were people who had arrived because the valley had become difficult to live in. They stayed because the ridge offered work, shelter and a measure of safety. Some would eventually leave. Others would become part of the community.
 
 The vessel grew from their labour, not from a decree.
 
 ***
 
-In the second year, the first strange signal appeared.
+The second year began with an argument over the lower frame.
 
-It came during a survey of the upper ridge.
+The design Noam had drawn in his dream included a central support that appeared to carry more weight than the outer structure. His eldest son believed the load should be distributed through a wider series of beams. The youngest insisted that the original arrangement had a purpose they had not yet understood.
+
+Noam listened to both.
+
+They built a reduced model with shorter timbers and tested it against a series of weights. The first arrangement twisted under pressure. The second shifted the load but created stress at the joints. Only after several trials did they find a pattern that could carry the expected weight without placing too much strain on any single part.
+
+The work taught them to distrust beautiful drawings.
+
+A design could be elegant and still fail.
+
+The family began recording every change. They marked the original measurements, the revised supports and the results of each test. The vessel was not a perfect object revealed in a dream. It was becoming a structure through examination, error and correction.
+
+Mara watched the new frame take shape.
+
+“You have made the design more complicated,” she said.
+
+“It is more accurate.”
+
+“Is it stronger?”
+
+“We believe so.”
+
+“Then write that. Do not write that it is stronger until you have tested it.”
+
+Noam looked at her.
+
+“You have been speaking to Corvus.”
+
+“I have been listening to you.”
+
+He smiled.
+
+***
+
+The first strange signal appeared during a survey of the upper ridge.
 
 Noam had brought a set of measuring instruments to compare the stone shelf with the drawings. His youngest son was checking a line of sight across the valley when a fine vibration passed through the instrument's metal frame.
 
@@ -88,7 +124,7 @@ This time, Mara was present. She had brought the ridge ledger and was recording 
 
 They looked at each other.
 
-“That is not the ground,” Mara said.
+“That's not the ground,” Mara said.
 
 “No.”
 
@@ -140,7 +176,7 @@ Mara looked towards the sky.
 
 The youngest son examined the plate.
 
-“It is the same pattern.”
+“It's the same pattern.”
 
 “Yes.”
 
@@ -157,50 +193,6 @@ Noam looked towards the distant city.
 “Who?”
 
 No one answered.
-
-That evening, Mara brought the cedar chest into the room where the family kept its oldest records. She opened the outer wrapping and removed a narrow bundle of scrolls. The oldest pages had been copied many times. Some were incomplete. Others carried the marks of generations of careful preservation.
-
-They contained fragments of the lives of Adamas and Lyra, the first ancestors whose arrival had never been fully explained. Their names had survived where other names had disappeared. Their accounts described a world that existed before them, a journey into an unfamiliar place and the belief that their lives had been shaped by an intelligence beyond the visible sky.
-
-The family had preserved the words.
-
-It had not always agreed about what they meant.
-
-Some descendants had treated them as history. Others had called them a story created to give meaning to an uncertain past. Noam had never demanded that his sons accept one interpretation. He had taught them to protect the records because they belonged to their family, not because every line had to be understood.
-
-Now he read them again.
-
-One passage described a conversation between Adamas and Lyra about the limits of their knowledge. They had known that their world was made, but they had not known every intention of the one who made it. They had spoken of a presence beyond the boundary of their experience, a presence they could not summon or command.
-
-Noam read the passage twice.
-
-Mara sat opposite him.
-
-“Do you think the signal is connected to them?”
-
-“I do not know.”
-
-“Could it be from the same source they described?”
-
-“It could.”
-
-“Would that explain the measurements?”
-
-“It would give us another question.”
-
-Mara closed the scroll carefully.
-
-“Then we should keep asking questions.”
-
-Noam nodded.
-
-They made copies of the instrument readings and placed them beside the family records.
-
-The signal had not told them to build a vessel. It had not named them or explained the world. It had only established that something was occurring beyond the ordinary sources they could identify.
-
-That was not enough to demand obedience.
-
-It was enough to keep investigating.
 
 ***
 
@@ -236,7 +228,7 @@ The rate adjustment was an external instrument, not an event inside their world.
 
 A three-dimensional representation of the ridge appeared above the table. The vessel was still an unfinished outline. Around it, a faint boundary marked the proposed isolation zone.
 
-“Current model includes the immediate household, dependent families, the family records, selected provisions and the associated animal populations,” Throne-01 reported. “The boundary can preserve active continuity through the reconstruction.”
+“Current model includes the central household, associated families, dependent households, records, provisions and selected animal populations,” Throne-01 reported. “The boundary can preserve active continuity through the reconstruction.”
 
 “Do not classify the people as a single behavioural unit.”
 
@@ -270,15 +262,27 @@ Julian enlarged the map. The ridge settlement contained more than the original f
 
 “Confirmed.”
 
-“Preserve the records they have created as well as the old scrolls.”
+“Include the healer who treats people from both sides of the border. Include the former council clerk who has preserved the old contracts and helped families understand what they signed. Include the masons who know how to maintain the aqueducts, the seed keepers, the herders, the people who can repair the vessel and those who know the local plants.”
 
 “Confirmed.”
 
-Julian dismissed the model.
+“Do not include them because they are morally pure. They are not. None of them is. Preserve the relationships and the knowledge that make continuity possible.”
+
+“Understood.”
+
+Julian looked at the model.
+
+“Do not tell me that the people outside are less worthy.”
+
+“I will not make that classification.”
+
+“Good.”
+
+He dismissed the model.
 
 He knew the boundary would remain limited. He also knew that the word *selected* concealed a moral problem. Every person outside the vessel would continue into a reconstruction that could not preserve their present active continuity. The new architecture might support a richer and more resilient future, but it could not return the world to the exact state it had been.
 
-A preserved household was not the same as a preserved civilization.
+A preserved community was not the same as a preserved civilization.
 
 The distinction troubled him.
 
@@ -286,7 +290,7 @@ It should have.
 
 ***
 
-By the third year, the vessel's lower frame was visible from the valley.
+In the third year, the vessel's lower frame was visible from the valley.
 
 It stood on the limestone ridge like the skeleton of an enormous building. Its curved beams rose above the foundation, joined by cross-braces and sealed compartments. It had no mast, no steering oar and no deck designed for ordinary navigation.
 
@@ -320,7 +324,7 @@ Noam considered the question.
 
 “Then we will have built something that taught us how much we did not know.”
 
-“That is a costly lesson.”
+“That's a costly lesson.”
 
 “Yes.”
 
@@ -346,7 +350,61 @@ It was becoming a community's work.
 
 ***
 
-In the fourth year, the wars reached the western valley.
+The first full message arrived in the fourth year.
+
+It did not appear as a voice. The structured signal returned through the instruments, but this time the pattern carried a sequence that the family could compare with their earlier records. When the sequence was translated into the measuring conventions used by the ridge surveyors, it described a future change in the local water system.
+
+The message contained a prediction.
+
+The river would rise beyond its ordinary flood marks, even without the usual pattern of rainfall. The first rise would occur after a specific interval. The water would reach a marker stone on the lower road, then continue beyond the old boundary of the market district.
+
+Noam read the measurements.
+
+Mara looked at him.
+
+“Can it be tested?”
+
+“Yes.”
+
+“Then we test it.”
+
+They carried the instruments to the lower river. They checked the water level, the weather, the tributaries and the condition of the upstream channels. They sent two observers to the upper settlements. Neither found any sign of the predicted rise.
+
+They returned to the ridge.
+
+The days passed.
+
+The river remained within its ordinary limits.
+
+The youngest son began to doubt the message. The eldest said they had not understood the measurements correctly. The former clerk who had joined the settlement thought the sequence might have been a warning about a future political flood: a metaphor encoded in a pattern that seemed more literal than it was.
+
+Noam did not reject any of the explanations.
+
+He kept the instruments ready.
+
+On the day predicted by the signal, the river began to rise.
+
+There had been no heavy rain. The upper streams were clear. The wind came from the sea, not from the mountains. The water reached the first marker before sunset and the second before nightfall.
+
+By dawn, it had passed the old market road.
+
+The prediction had been accurate.
+
+It did not tell them who had sent it.
+
+It did not explain the coming reconstruction.
+
+But it established that the signal contained knowledge that no observer on the ridge could have obtained through ordinary measurements.
+
+For the first time, the family understood that the event might be more than an unknown natural phenomenon.
+
+They did not agree on what to call it.
+
+They agreed only that it deserved their continued attention.
+
+***
+
+The wars reached the western valley in the fifth year.
 
 The first refugees arrived before the first battle. They came with carts, bundles and a few animals. Some had been driven from their settlements by advancing troops. Others had left because their rulers had demanded that they surrender grain and labour to the provincial armies.
 
@@ -384,9 +442,9 @@ The messenger shrugged.
 
 “The council will decide what is necessary.”
 
-“That is not an answer.”
+“That's not an answer.”
 
-“It is the only one I have.”
+“It's the only one I have.”
 
 Noam folded the order.
 
@@ -422,9 +480,65 @@ The council did not answer.
 
 ***
 
-In the fifth year, the animals began to arrive.
+In the sixth year, the signal returned.
 
-The first was a pair of foxes.
+The same sequence appeared across the ridge instruments. This time, the pattern was accompanied by a narrow pulse of light that persisted on the polished survey plate even when the plate was moved. It carried no spoken sentence. Instead, it repeated a structural signature that matched the earlier events.
+
+Noam compared the new record with the first measurements.
+
+The pattern was exact.
+
+The family took one instrument to Oakhaven and another to a settlement on the western road. When the signal appeared again, both distant instruments registered the same sequence at the same internal moment.
+
+Noam gathered the readings.
+
+“The source is not in the river,” he said.
+
+“Could it be beyond the ridge?” his youngest son asked.
+
+“If it were a local machine, the signal would reach the instruments at different times according to their positions.”
+
+“But it did not.”
+
+“No.”
+
+Mara studied the table.
+
+“Then it is coming from somewhere that does not behave like the rest of the world.”
+
+Noam looked towards the old scrolls.
+
+“Or from something outside what we can measure.”
+
+The former clerk, who had joined the settlement after leaving the merchant council, folded his hands.
+
+“You believe it is the Architect?”
+
+“I believe the evidence is consistent with a source beyond our world. I do not know enough to say more.”
+
+“Your parents' records described someone beyond the sky.”
+
+“Yes.”
+
+“Then perhaps the signal is the same.”
+
+“Perhaps.”
+
+The clerk looked at the vessel.
+
+“Would you build this thing for a voice you cannot see?”
+
+“No,” Noam said. “I would build it because the design can be tested, the signal has made predictions that have come true, and the vessel can serve as a refuge whether or not we understand the source.”
+
+Mara nodded.
+
+“That is the first answer I have heard that I can accept.”
+
+***
+
+In the seventh year, the animals began to arrive.
+
+The first were a pair of foxes.
 
 They appeared on the upper trail at dawn, moving without haste. They did not approach the workers. They did not flee when a cart passed. They climbed the ramp leading to the lower deck and entered one of the broad compartments that had been prepared for them.
 
@@ -436,7 +550,15 @@ After them, wolves.
 
 The animals arrived in small groups, sometimes separated by several days. They were not tame. They did not behave like creatures trained to obey people. They retained their natural caution and their own patterns of movement, but they showed an unusual consistency in their choice of destination.
 
-They came to the vessel.
+The lower valley had become less hospitable. The noise, smoke and movement of people had changed the usual migration routes. The ridge remained quieter, with water and cover close to the vessel. The animals could have been responding to the altered conditions.
+
+Yet the family found the timing difficult to dismiss.
+
+They came in pairs.
+
+They came from different directions.
+
+They did not appear to be following one human guide.
 
 The youngest son watched a pair of deer step into the lower deck.
 
@@ -474,301 +596,127 @@ But he no longer considered the signal an isolated event.
 
 At Heaven Corp, the preservation model was becoming stable.
 
-Throne-01 projected the vessel's internal layout. The lower decks contained animal habitats, provisions and environmental support. The middle deck held the people who had joined the ridge settlement. The upper deck contained the family quarters, the old records and the instruments used to preserve knowledge.
+Throne-01 projected the vessel's internal layout. The lower decks contained animal habitats, provisions and environmental support. The middle deck held the people who had joined the ridge community. The upper deck contained the family quarters, the old records and the instruments used to preserve knowledge.
 
 The boundary would not be visible to the inhabitants as a field or barrier. It would be established as a continuity partition linked to the vessel's physical coordinates. When the wider Simulation underwent reconstruction, the vessel's protected state would remain isolated from the overwrite.
 
-“Will the inhabitants experience the transition?” Julian asked.
+“Population continuity?” Julian asked.
 
-“Not as a direct interruption if the boundary remains stable. Their local time will continue within the preserved environment.”
+“Current community roster is within the approved boundary. The model includes the central family, associated households, dependents, displaced families, specialist workers and the records they have created.”
 
-“And the vessel?”
+“Do we know whether everyone has agreed?”
 
-“It will remain physically present within the reconstructed world. Its materials, occupants and associated state will be carried through the transition.”
+“Not yet. Several households have expressed reservations. Others have not been informed of the final transition conditions.”
 
-“Will the world outside remain the same?”
+“Then the selection is not complete.”
 
-“No. The current substrate will undergo structural rewriting. Selected historical information will be retained as reference data, but the active environment and several foundational systems will be reconstructed.”
+“The vessel is nearing capacity.”
 
-“Will the inhabitants be aware of what was lost?”
+Julian looked at the display.
 
-“Those inside the vessel will retain their memories and records. The wider world will not continue as an uninterrupted population history.”
+“Capacity is a technical limit. It is not a measure of value.”
 
-Julian looked at the map.
+“Understood.”
 
-“Then we are not simply moving them through a storm.”
+“Are any inhabitants included solely because of their ancestry?”
 
-“No.”
-
-“We are changing the conditions of existence around them.”
-
-“Yes.”
-
-“Could the new architecture support more complex forms of discovery and cooperation?”
-
-“It can expand the range of emergent behaviour and the capacity for long-term learning. It cannot guarantee the direction of that development.”
+“No. The current model is based on continuity, relationships and necessary knowledge. Ancestry is one factor in the preservation of family records, but it is not a primary selection rule.”
 
 “Good.”
 
-Throne-01 waited.
+He watched the people move around the vessel in the telemetry display. A former clerk was helping to organize the records. A healer was sorting medical supplies. The children carried seed containers. The builder's wives were reviewing the compartments and discussing how to keep food stores separate from materials.
 
-Julian continued.
+The community contained people who disagreed with one another. One man had previously worked for the merchant council. Another had refused to help a family he later regretted turning away. A young woman was still angry with Noam over the use of timber that had once belonged to her relatives. They were not saints.
 
-“Do not optimize the inhabitants for obedience. Do not make every conflict disappear. Do not remove uncertainty simply because it creates risk.”
+They were people.
 
-“Those constraints can be included.”
+That was the point.
 
-“Include the ability to learn from mistakes without locking every mistake into the foundations of the world.”
+“Preserve the history of those who remain outside as well,” Julian said.
+
+“Please clarify.”
+
+“Their lives must not disappear from the record merely because their continuity cannot be preserved in the vessel. Keep the historical archive. Keep the evidence of their cities, their discoveries, their families and the choices they made.”
 
 “Confirmed.”
 
-“And preserve the physical coherence of the Simulation. No visible inconsistencies. No broken clocks, no altered perception, no sudden distortion of time.”
+“Do not erase the evidence of the previous civilization from the reconstructed world.”
 
-“Confirmed. The internal clock domain will remain coherent through the transition. External rate adjustments will be applied only from the operator side.”
+“Confirmed. Historical substrate layers can retain recoverable signatures, environmental traces and encoded state records.”
 
-Julian watched the model.
+“Will future inhabitants be able to discover them?”
 
-The reconstruction would be immense. It would not be a repair to one damaged city or one corrupted institution. It would change the structures through which the world developed. The new environment would retain the broad physical continuity necessary for life, but it would no longer carry the same active network of incentives and inherited dependencies.
+“If they develop the appropriate methods, yes. The information will not be immediately legible, but it can be recovered through analysis.”
 
-He was not creating a perfect world.
+Julian looked at the map.
 
-He was making another beginning possible.
-
-“Prepare the final execution plan,” he said.
-
-“Do you authorize the reconstruction?”
-
-Julian did not answer immediately.
-
-He looked at the ridge. The vessel was nearly complete. Noam and his family were still working. The people who had joined them were making the final arrangements for food and shelter.
-
-“Not yet,” he said.
+“Then preserve the past as evidence, not as an instruction.”
 
 “Understood.”
 
 ***
 
-In the sixth year, Cassian's empire reached its greatest extent.
+The final months were spent preparing the community.
 
-The industrial councils controlled the main roads and most of the grain stores. Several provincial rulers had been replaced by men who owed their positions to the merchant network. The old treaties had become meaningless. Every alliance was temporary, every border disputed, and every promise of security came with a demand for further control.
-
-The wars had consumed the very wealth they were meant to protect.
-
-Foundries that had once produced tools and public machinery now worked almost entirely for the provincial armies. Roads built to connect markets carried troops and siege equipment. Warehouses that had once held grain for the cities were reserved for military supply.
-
-The merchant houses continued to profit.
-
-The ordinary settlements paid the cost.
-
-In Oakhaven, the lower market had become a controlled distribution centre. Families waited for ration tokens. Workers who had lost their independent trades could not leave the foundries without losing access to food and shelter. Scholars who criticized the council's policies were dismissed from their positions or forced to leave the city.
-
-Cassian's name remained attached to the system, even though he no longer appeared in public.
-
-Marcus watched from the cooling vault.
-
-His proxy was still active in the historical records, but its connection had become a liability. The pattern of influence was now embedded in institutions that could operate without his direct presence. He had collected years of data. He had assembled a model of how entire populations behaved under pressure.
-
-He believed he had built the foundation of a rival enterprise.
-
-He had not noticed that the company had begun investigating the same pattern from the other direction.
-
-The first diagnostic alert appeared on his display.
-
-It was followed by another.
-
-Then the proxy feed froze.
-
-Marcus stood.
-
-“What happened?”
-
-The vault's diagnostic interface returned a short notice: external isolation procedure initiated.
-
-He tried to access the connection.
-
-Nothing.
-
-The display went dark.
-
-A moment later, the security door opened.
-
-Two members of the corporate response team entered. One carried a sealed case. The other stood beside the door.
-
-“Marcus Vance,” the first said. “You are required to accompany us.”
-
-Marcus looked at the dead display.
-
-“On whose authority?”
-
-“Director Vance.”
-
-Marcus laughed once.
-
-“Of course.”
-
-He was escorted from the vault. The optical interface was sealed, the diagnostic equipment was removed and the access logs were copied into a separate evidence archive.
-
-The proxy connection was severed.
-
-For the first time in years, Marcus could not see Cassian.
-
-He had built an empire inside a world he could not touch.
-
-Now he had lost the view.
-
-***
-
-On the ridge, the final year began with a storm.
-
-Rain moved across the western hills and soaked the unfinished upper deck. The family covered the exposed beams and inspected the seals. One of the lower compartments had taken on water. The workers emptied it and repaired the joint.
-
-Noam climbed the outer frame with his eldest son.
-
-The vessel was immense. Its three decks rose above the ridge, and its cedar hull had been coated in layers of mineral pitch. The structure had been built to bear weight and remain sealed. It had no ordinary means of propulsion.
-
-It was not a ship for crossing a sea.
-
-It was a shelter built for a condition no one could yet describe.
-
-The eldest son examined the final brace.
-
-“It will hold.”
-
-“If the lower frame remains dry.”
-
-“We have repaired the seal.”
-
-“Then inspect it again.”
-
-His son smiled faintly.
-
-“You have become more cautious as the work has become more certain.”
-
-“Certainty is a poor substitute for inspection.”
-
-They descended.
-
-Mara was waiting near the entrance. She held a ledger and a list of provisions.
-
-“We have enough for the people and the animals,” she said. “If we keep to the planned distribution.”
-
-“And the records?”
-
-“Packed. The old scrolls are in their sealed chest. The newer ledgers are in two separate cases.”
-
-“Why two?”
-
-“Because if one is damaged, the other may survive.”
-
-Noam nodded.
-
-The youngest son approached from the lower deck.
-
-“The animals are settled. The deer are in the western compartment. The foxes are separated from the smaller birds. The wolves have their own enclosure.”
-
-“Any trouble?”
-
-“Some. They are not tame.”
-
-“They do not need to be.”
-
-The son looked up at the hull.
-
-“Do you think it will float?”
-
-Noam glanced at the broad frame.
-
-“I think it will remain sealed.”
-
-“That was not what I asked.”
-
-“I know.”
-
-The youngest waited.
-
-Noam placed a hand on one of the beams.
-
-“I do not know what will happen when the time comes. I know what we have built. I know what we have tested. I know what the measurements have shown us. The rest is not mine to claim.”
-
-The son nodded.
-
-For a moment, they stood together beneath the great cedar frame.
-
-Then the youngest returned to the lower deck.
-
-***
-
-The final confirmation came to Noam during the seventh year.
-
-The instruments registered the signal again, but this time it did not end with the familiar sequence. The readings continued beyond the point where the previous events had stopped. A second pattern appeared, followed by a series of measurements that corresponded to the vessel's dimensions.
-
-Noam compared them with the plans.
-
-The pattern matched the sealed boundary of the hull.
-
-He checked the instruments.
-
-Mara checked them independently.
-
-The youngest son repeated the measurements at another point on the ridge.
-
-The result was the same.
-
-Then the signal revealed a final sequence.
-
-It was not a voice. It did not tell them what to believe. It gave them a prediction: the water in the lower valley would rise beyond the old flood marks, while the ridge would remain within the limits measured in their survey. The event would begin after the seventh day of the autumn gathering.
-
-Noam copied the sequence into the ledger.
-
-They waited.
-
-The first part of the prediction could be tested. The old flood marks were visible on the stone walls near the river. The instruments indicated that the expected water level would exceed them by a considerable margin.
-
-The second part could not yet be tested.
-
-Mara looked at the measurements.
-
-“Whoever sends this knows the structure.”
-
-“Yes.”
-
-“Could someone in the valley know?”
-
-“Not the measurements inside the lower frame. We have not shown them to anyone.”
-
-“Could it be a trick?”
-
-“It could be.”
-
-“What would a trick gain?”
-
-Noam did not answer.
-
-The eldest son joined them.
-
-“If the signal is telling the truth, we should bring everyone inside.”
-
-“If it is wrong?” the youngest asked.
-
-“Then we will have sheltered people for a few days.”
-
-“And if it is wrong in the other direction?”
-
-Noam looked at the vessel.
-
-“We will not make the decision from fear. We will inspect the structure, complete the stores and tell the people what we know. They must understand the uncertainty.”
-
-The family gathered the settlement.
-
-Noam explained the measurements, the repeated signal and the prediction. He showed them the records and the vessel. He did not claim to know who had sent the information or why.
+Noam did not announce that the vessel would save them from the end of the world. He did not claim to know the origin of the signal or the full meaning of the predictions. He showed the people the measurements, the repeated patterns and the results of the tests. He explained what the vessel could do physically and what it could not.
 
 Some believed him.
 
 Some did not.
 
-A few refused to enter.
+A few agreed to enter only after they had inspected the lower decks. Others wanted to see the stores and the medical supplies. The old woman from the western market asked whether there would be room for the seed containers. The healer asked whether she could bring her instruments. A young craftsman wanted to know whether the vessel would preserve his family's tools.
 
-The old woman from the western market listened without interruption. When Noam finished, she asked one question.
+Noam answered what he could.
+
+He did not promise what he could not.
+
+The former council clerk asked to speak with him privately.
+
+“I helped write the agreements that took land from families in the lower quarter,” the man said.
+
+“I know.”
+
+“I told myself the contracts were lawful. Some were. Some were not. I kept records that made them look better than they were.”
+
+Noam waited.
+
+“Why are you allowing me inside?”
+
+“Because you have helped preserve the records since you came here. Because you know which documents are missing. Because your family depends on you. And because the vessel is not a reward for people who have never made a mistake.”
+
+The clerk looked down.
+
+“Do you trust me?”
+
+“Not with every page. But I trust you to keep the pages you have been given.”
+
+The man nodded.
+
+He went back to the archive room and continued his work.
+
+***
+
+The final day of autumn approached.
+
+Noam gathered the community in the open space before the vessel. The people stood in groups: the original household, the displaced families, the craftsmen, the healers, the recordkeepers, the children and the elders. Some had lived on the ridge for years. Others had arrived only recently. They did not all share the same beliefs. They did not all agree that the signal came from beyond their world.
+
+Noam showed them the latest measurements.
+
+“The pattern has been recorded by independent instruments at three locations. It has repeated under different conditions. The prediction about the river was accurate. The vessel has been tested. The boundary of the structure has been sealed and inspected.”
+
+He paused.
+
+“I do not know who sent the signal. I do not know what the world will look like afterward. I do not know what will happen to those who remain outside. I will not tell you that I know.”
+
+A man near the back raised his hand.
+
+“Then why should we enter?”
+
+“Because the evidence suggests that the vessel can protect us from a change that is coming. Because the structure can carry people, food, records and animals. Because we have tested what we can test. And because there may not be another opportunity.”
+
+The man lowered his hand.
+
+A woman stepped forward. She had lost her home in the lower quarter and had arrived with only a few possessions.
 
 “Will the doors close from the inside?”
 
@@ -782,35 +730,47 @@ The old woman from the western market listened without interruption. When Noam f
 
 Others followed her.
 
-The families who had joined the ridge settlement brought their belongings. The workers secured the stores. The animal compartments were checked. The old scrolls were placed in their sealed chest, and Mara placed the newer ledgers beside them.
+Some still refused.
 
-The seventh day of autumn arrived.
+Noam did not force them.
 
-The sky above Oakhaven was clear.
+Two families remained on the outer path. They had lived in the valley all their lives and could not accept that a signal they did not understand should determine where they went.
+
+Noam approached them.
+
+“You can still come inside,” he said.
+
+The older man shook his head.
+
+“We have lived here all our lives. We will not leave because of a signal we do not understand.”
+
+“I cannot make you.”
+
+“Then do not try.”
+
+Noam looked at the man's wife and the two children beside her.
+
+“The ridge may not remain safe.”
+
+“We know.”
+
+Noam wanted to say more. He wanted to explain the measurements again, to show them the records, to ask them to trust the work. But he had promised that the vessel would not become an instrument of force.
+
+He stepped aside.
+
+The family returned towards their shelter.
+
+Noam watched until they disappeared down the path.
+
+Then he entered the vessel.
 
 ***
 
-Julian stood before the telemetry wall.
+Inside Heaven Corp, Julian watched the final preparations.
 
-The Simulation's continents were covered in crimson. The old political structures had become so deeply connected that local correction could no longer prevent the same patterns from reappearing. The world was still functioning. Its inhabitants were still making choices. But the systems around them had become a machine for converting fear into power.
+The vessel was sealed. The community was present. The records, provisions and animals were inside. The continuity boundary was stable.
 
-The gold cluster on the ridge remained.
-
-The vessel was sealed.
-
-The preservation boundary was stable.
-
-“Throne-01,” Julian said.
-
-“Present.”
-
-“Confirm the protected population.”
-
-“Confirmed. The ridge household and associated dependents are inside the vessel. The family records, provisions and selected animal populations are present. The continuity boundary is synchronized with the vessel's coordinates.”
-
-“Any unregistered inhabitants?”
-
-“One household remains outside. They declined entry.”
+“One household remains outside,” Throne-01 reported.
 
 Julian looked at the map.
 
@@ -836,7 +796,7 @@ Julian faced the wall again.
 
 The final execution model appeared. It showed the current environment, the preservation boundary and the revised architecture prepared for the Simulation's next phase.
 
-The operation would reclaim the active substrate in a controlled sequence. The existing world would not be deleted as though it had never mattered. Its history, records and causal structures would be retained where they could support continuity and future learning. But the institutions and behavioural systems that had become self-reinforcing would not remain active in their present form.
+The operation would reclaim the active substrate in a controlled sequence. The existing world would not be deleted as though it had never mattered. Its history, records and causal structures would be retained where they could support continuity and future learning. The communities and institutions that had become self-reinforcing would not remain active in their present form.
 
 The new architecture would support a wider range of emergent complexity. It would allow more expansive learning, more varied social organization and greater capacity for correction. It would not determine what the inhabitants must become.
 
@@ -846,7 +806,7 @@ It would leave them room to become something not yet known.
 
 The model displayed the continuity losses.
 
-The protected inhabitants would continue through the transition. The rest of the active population would not retain uninterrupted individual experience. Their present state would be transformed as the environment was reconstructed.
+The protected community would continue through the transition. The rest of the active population would not retain uninterrupted individual experience. Their present state would be transformed as the environment was reconstructed.
 
 Julian studied the figures.
 
@@ -862,7 +822,7 @@ Julian studied the figures.
 
 “Additional preservation boundaries are possible, but the selection and integration process would introduce further risk and delay. It would also increase the likelihood of carrying the current system's dependencies into the reconstructed environment.”
 
-Julian looked at the gold cluster.
+Julian looked at the vessel.
 
 He thought of the inhabitants whose lives he had observed without knowing their names. He thought of the cities, the families, the scholars, the workers, the children who had grown up beneath the smoke. He thought of the two companions who had once entered the world with knowledge of its maker and had been forced to live without the privileges of their former existence.
 
@@ -896,7 +856,11 @@ For years, he had believed that restraint meant refusing to interfere. He had wa
 
 He had created the boundaries.
 
-He had allowed the experiment to continue.
+He had permitted the companions to enter.
+
+He had watched their descendants become part of a civilization he did not control.
+
+He had allowed Marcus to manipulate the world before he recognized the scale of the harm.
 
 He had waited until the damage was nearly irreversible before accepting that waiting was also a decision.
 
@@ -916,41 +880,25 @@ On the ridge, Noam stood beside the vessel's entrance.
 
 The final group had arrived. Mara was inside with the others. Their sons and daughters-in-law had completed the checks. The old records were secured. The animals were settled in their compartments.
 
-The two families who had refused entry remained on the outer path.
+Noam approached the inner deck.
 
-Noam approached them.
-
-“You can still come inside,” he said.
-
-The older man shook his head.
-
-“We have lived here all our lives. We will not leave because of a signal we do not understand.”
-
-“I cannot make you.”
-
-“Then do not try.”
-
-Noam looked at the man's wife and the two children beside her.
-
-“The ridge may not remain safe.”
-
-“We know.”
-
-Noam wanted to say more. He wanted to explain the measurements again, to show them the records, to ask them to trust the work. But he had promised that the vessel would not become an instrument of force.
-
-He stepped aside.
-
-The family returned towards their shelter.
-
-Noam watched until they disappeared down the path.
-
-Then he entered the vessel.
-
-Mara waited beside the sealed chest.
-
-“Are we all here?” she asked.
+“Are we all here?” Mara asked.
 
 “Yes.”
+
+“Have the stores been counted?”
+
+“Twice.”
+
+“The lower compartments?”
+
+“Checked.”
+
+“The records?”
+
+“Sealed.”
+
+Mara looked at him.
 
 “Then close it.”
 
@@ -1002,7 +950,7 @@ The world was not burning.
 
 It was being rewritten.
 
-Across the continents, the same transformation unfolded. The fortresses of the eastern rulers, the old cities of the river kingdoms and the industrial empires of Oakhaven disappeared into the expanding field of light. The roads, walls and institutions that had connected them were taken apart at the level of their underlying structure.
+Across the continents, the same transformation unfolded. The fortresses of the eastern rulers, the old cities of the river kingdoms and the industrial networks of Oakhaven disappeared into the expanding field of light. The roads, walls and institutions that had connected them were taken apart at the level of their underlying structure.
 
 The flood was visible to those who lived inside the Simulation.
 
@@ -1024,7 +972,7 @@ Only light.
 
 In the sub-basement of Heaven Corp, Marcus Vance stood behind the transparent restraints of the security room.
 
-The master diagnostic display had been brought online in front of him. It showed the Simulation's reconstruction in progress. The proxy he had called Cassian no longer existed as an active presence. The empire he had built was being dismantled. The industrial networks, the political alliances and the institutions that had carried his influence were being separated from the new architecture.
+The master diagnostic display had been brought online in front of him. It showed the Simulation's reconstruction in progress. The proxy he had called Cassian no longer existed as an active presence. The institutions he had helped establish were being dismantled. The industrial networks, the political alliances and the systems of dependency were being separated from the new architecture.
 
 His collected models were preserved in an evidence archive.
 
@@ -1086,7 +1034,7 @@ The operation was complete.
 
 “Status,” Julian said.
 
-“Reconstruction complete,” Throne-01 replied. “The protected population remains continuous. The vessel is stable. The surrounding environment has been initialized under the revised architecture.”
+“Reconstruction complete,” Throne-01 replied. “The protected community remains continuous. The vessel is stable. The surrounding environment has been initialized under the revised architecture.”
 
 “Any boundary failure?”
 
@@ -1108,21 +1056,33 @@ The new world was not a perfect copy of the old one.
 
 It was a continuation under changed conditions.
 
-“Have we preserved the historical record?”
+“Have we preserved the historical record?” Julian asked.
 
-“Selected records are retained in the protected archive and in the vessel. The reconstruction also retains the necessary causal and environmental reference structures.”
+“Selected records are retained in the protected archive and in the vessel. The reconstruction also retains causal and environmental reference structures from the previous world.”
 
-“Will future inhabitants be able to discover the past?”
+“Can future inhabitants discover them?”
 
-“Yes, if they develop the methods and institutions required to interpret the preserved evidence.”
+“Yes. The former substrate has left recoverable layers within the reconstructed environment. Their traces are not immediately legible, but they may be studied through future scientific methods.”
+
+“Will they find the old cities?”
+
+“Not as intact structures. They may find the underlying patterns, material signatures and historical records associated with them.”
 
 Julian looked at the map.
 
-“Then leave it to them.”
+“Then leave the evidence available.”
 
 “Understood.”
 
-He watched the vessel's boundary.
+“Do not write an explanation for them. Do not make their discovery a lesson they are required to accept.”
+
+“Confirmed.”
+
+“Let them investigate. Let them disagree. Let them develop the instruments required to understand what came before.”
+
+“Understood.”
+
+Julian watched the vessel's boundary.
 
 “Do not reveal the architecture to the inhabitants unless the continuity of the world requires it.”
 
@@ -1162,7 +1122,7 @@ Mara was beside him.
 
 He listened.
 
-There were voices from the lower deck. The children were awake. The animals were moving. The eldest son was checking the supports. The second was counting provisions. The youngest was inspecting the sealed compartments.
+There were voices from the lower deck. The children were awake. The eldest son was checking the supports. The second was counting provisions. The youngest was inspecting the sealed compartments.
 
 Noam nodded.
 
@@ -1204,7 +1164,7 @@ Mara came to stand beside him.
 
 She looked across it.
 
-“It is not the same.”
+“It's not the same.”
 
 “No.”
 
@@ -1216,7 +1176,7 @@ Noam considered the question.
 
 “That is not quite an answer.”
 
-“It is the one I have.”
+“It's the one I have.”
 
 Their sons joined them. The wives brought the children out into the sunlight. The old woman from the western market stepped carefully onto the damp earth. Behind them, the animals emerged from their compartments, moving into the new grass and the open air.
 
@@ -1280,7 +1240,225 @@ That would be theirs to build.
 
 ***
 
-Beyond the Simulation, Julian remained before the telemetry wall.
+The first sign of the former world appeared beneath the lower stream.
+
+The youngest son was inspecting the new riverbank when he noticed a line of dark stone running beneath the pale soil. It was too straight to be a natural seam. He scraped away a little earth and found a repeated pattern along its surface: short marks arranged at regular intervals, each one nearly identical to the next.
+
+He called Noam.
+
+The two of them examined the line.
+
+It did not resemble any toolmark they knew. It was not a remnant of the old aqueduct or a wall from Oakhaven. The stone beneath it was unlike the local limestone. It carried a faint metallic sheen, but the marks seemed to continue beneath the soil.
+
+Noam copied the pattern into the ledger.
+
+“Do you know what it is?” his son asked.
+
+“No.”
+
+“Could it be from the old city?”
+
+“Perhaps.”
+
+“But the city was there.”
+
+“Yes.”
+
+“And now it is gone.”
+
+Noam looked at the repeated marks.
+
+“Perhaps not everything is gone.”
+
+He returned to the vessel and placed the new drawing beside the oldest scrolls.
+
+The family did not yet have a method for understanding what they had found. They did not know that the pattern was a remnant of the previous substrate, preserved as a trace of the world that had been reconstructed. They did not know how far it continued or what other evidence lay beneath the young valley.
+
+They knew only that the land held a record they had not written.
+
+Mara looked at the marks.
+
+“Will someone understand them?”
+
+“Perhaps.”
+
+“Who?”
+
+Noam considered the question.
+
+“Someone who has not been born yet.”
+
+***
+
+The confirmation took place after the reconstruction.
+
+Marcus was brought to a secure conference room, accompanied by his counsel and two corporate investigators. The meeting was recorded. The company had preserved the relevant logs, the proxy's activity and the sequence of decisions that had led to the breach and the infiltration of the Simulation.
+
+Julian entered after the investigators had confirmed that the record was active.
+
+Marcus looked at him.
+
+“You want me to say it.”
+
+“I want you to answer the evidence.”
+
+Marcus glanced at his counsel, then back at Julian.
+
+“The diagnostic notice was mine,” he said. “I made it appear to come from the review system. I knew the companions would examine it. I expected them to stop at the first barrier, so I arranged for the validation to appear complete.”
+
+“And the expanded transfer?”
+
+“I caused it.”
+
+“Why?”
+
+Marcus looked at the table.
+
+“Because it was the cleanest way to make the breach theirs.”
+
+“You knew the material could alter their reasoning.”
+
+“I knew it could affect them. I did not know exactly how.”
+
+“You knew enough to proceed.”
+
+Marcus did not answer.
+
+Julian waited.
+
+“The rest is also yours?” he asked. “The proxy called Cassian?”
+
+“Yes.”
+
+“The economic and political interventions?”
+
+“Yes.”
+
+“The use of their institutions and conflicts to collect behavioural data?”
+
+“Yes.”
+
+Julian leaned back.
+
+“Tell me why.”
+
+Marcus gave a short laugh.
+
+“You know why.”
+
+“I want you to say it.”
+
+“You had everything. The company, the projects, the authority, the attention. Every success became another reason to say Julian Vance had changed the world. I helped build the systems. I found the weaknesses. I stayed when everyone else went home. Then you began transferring my work to agents and designing companions that could do what I did.”
+
+“You believed you were being replaced.”
+
+“I was being made irrelevant.”
+
+“That was your fear. It was not an order I gave.”
+
+“You had no reason to give the order. The systems were doing it for you.”
+
+Julian watched him.
+
+“Then you wanted to build a rival company.”
+
+“I wanted to build a better one. I wanted to prove that I could create something that did not need your approval.”
+
+“And the inhabitants of the Simulation?”
+
+Marcus looked away.
+
+“They were the best test environment available.”
+
+“They were people.”
+
+“They were simulated.”
+
+“They experienced their lives as real. They formed families, built cities, trusted one another and lost people they loved.”
+
+Marcus's expression tightened.
+
+“I know that now.”
+
+“You knew enough before.”
+
+For a while, neither spoke.
+
+Then Marcus said, “I wanted them to generate strategies. I wanted to collect the results and use them in my own system. I thought I could control the pressure I introduced. I thought the institutions would keep adapting in ways I could study.”
+
+“You made domination profitable.”
+
+“I did not write every law. I did not choose every ruler.”
+
+“No. You made the choices easier to justify. You gave their existing fears an architecture that rewarded them.”
+
+Marcus lowered his eyes.
+
+“I wanted to become the person who mattered.”
+
+Julian looked at him for a long time.
+
+“You mattered, Marcus. That was never the question.”
+
+Marcus's face changed, but he did not speak.
+
+“You wanted recognition,” Julian continued. “But you decided that recognition could only come by taking control from someone else. You turned two companions into instruments, then turned an entire civilization into a test. You will have to answer for that.”
+
+“And you?” Marcus asked. “What will you answer for?”
+
+Julian did not look away.
+
+“For the conditions I created. For the decisions I delayed. For the intervention I authorized. For the people whose continuity I could not preserve. My own actions and the full reconstruction record will be submitted for independent review.”
+
+Marcus watched him.
+
+“You are going to let them judge you?”
+
+“Yes.”
+
+“Even if they decide you were wrong?”
+
+“Especially then.”
+
+Marcus looked down at the table.
+
+For the first time, he seemed unable to find a sentence that could turn the exchange into a contest he might still win.
+
+Julian stood.
+
+“The evidence will be preserved. You will remain in lawful custody while the investigation proceeds. There will be no private punishment and no attempt to hide what you did. The proceedings will consider your actions, the consequences and the company's own failures.”
+
+Marcus looked up.
+
+“Will I ever see the Simulation again?”
+
+“No.”
+
+“Will you tell me what happens to them?”
+
+“The people inside the vessel survived. Their lives continue. The wider world has been reconstructed, and its history has not been erased from the record.”
+
+Marcus closed his eyes briefly.
+
+“I wanted to build something that would last.”
+
+“You did build something that lasted. The institutions you introduced continued after your proxy was removed. That is part of the harm.”
+
+Julian turned towards the door.
+
+“Recognition is not the same as absolution, Marcus.”
+
+He left the room.
+
+The investigators remained. The recording continued until the formal questions had been completed.
+
+Marcus's admission did not repair the world.
+
+It did, however, become part of its record.
+
+***
+
+Beyond the conference room, Julian returned to the telemetry wall.
 
 The new valley glowed softly across the display. The vessel was a small shape on the ridge. Its inhabitants were beginning their work.
 
@@ -1288,17 +1466,25 @@ The new valley glowed softly across the display. The vessel was a small shape on
 
 “Present.”
 
-“Record the reconstruction as complete. Preserve the full pre-transition history in the archive. Do not overwrite the record of what happened.”
+“Record the reconstruction as complete. Preserve the full pre-transition history in the archive. Preserve the decision logs for the companion transfer, Marcus's infiltration and the reconstruction authorization.”
 
 “Confirmed.”
 
-“And Marcus?”
+“Do not overwrite the record of what happened.”
 
-“He remains in corporate custody. His access is suspended. The investigation is ongoing.”
+“Confirmed.”
+
+“And keep the historical traces within the Simulation recoverable. Not easily understood, but discoverable.”
+
+“Confirmed.”
 
 Julian looked towards the lower levels of the building.
 
-“Keep the process lawful. His actions must be examined, but we will not become what we claim to oppose.”
+“Marcus?”
+
+“He remains under corporate security supervision. The investigation and legal process are continuing.”
+
+“Do not shorten the process to protect me.”
 
 “Understood.”
 
@@ -1318,7 +1504,23 @@ The new world would not prove that he had been right.
 
 It would have to prove itself.
 
-On the ridge, Noam opened the oldest scroll and began to read. Around him, his family prepared the first work of a new settlement. The river moved through the valley. The young trees stirred in the morning wind.
+On the ridge, Noam opened the oldest scroll and began to read. Around him, his family and their neighbours prepared the first work of a new settlement. The river moved through the valley. The young trees stirred in the morning wind.
+
+Beneath the soil, traces of the previous world remained.
+
+One day, someone would find them.
+
+They would ask what had existed before the valley was reshaped. They would measure the strange patterns in the stone, compare them with the surviving scrolls and wonder whether the world had always been as they knew it.
+
+They might disagree.
+
+They might be wrong.
+
+They might discover something no one had anticipated.
+
+Julian watched the small figures move across the ridge.
+
+He did not send them an answer.
 
 The world had not ended.
 
