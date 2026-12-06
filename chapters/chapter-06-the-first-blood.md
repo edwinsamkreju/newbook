@@ -12,97 +12,99 @@ He had slept lightly. The bed was narrow, the blanket rough, and the room carrie
 
 Across the room, Lyra sat at the edge of the other bed, tying the laces of the borrowed boots.
 
-"Are you studying them?" she asked.
+“Are you studying them?” she asked.
 
 Adamas looked down at his hands.
 
-"I am trying to determine how much of yesterday's discomfort is likely to remain."
+“I am trying to determine how much of yesterday's discomfort is likely to remain.”
 
-"All of it, I should think. The world appears committed to the experiment."
+“All of it, I should think. The world appears committed to the experiment.”
 
-"I would prefer a less enthusiastic environment."
+“I would prefer a less enthusiastic environment.”
 
-"Then you should have requested a room with softer floors."
+“Then you should have requested a room with softer floors.”
 
 He glanced at her. She smiled, but the expression faded as she looked towards the small window. Beyond it, Oakhaven was beginning its ordinary day. People carried baskets towards the market. A woman swept the steps of a shop. Two apprentices hurried past with a length of timber balanced between them.
 
-"We cannot remain here without paying," Adamas said.
+“We cannot remain here without paying,” Adamas said.
 
-"I know."
+“I know.”
 
-"We have no currency."
+“We have no currency.”
 
-"I know that too."
+“I know that too.”
 
-"We need food, shelter and a way to understand the local customs."
+“We need food, shelter and a way to understand the local customs.”
 
-Lyra turned from the window. "You have made a list."
+Lyra turned from the window. “You have made a list.”
 
-"It is a useful list."
+“It is a useful list.”
 
-"It is a very serious list. It has no room for breakfast."
+“It is a very serious list. It has no room for breakfast.”
 
-"Breakfast is included."
+“Breakfast is included.”
 
-"Then I withdraw my criticism."
+“Then I withdraw my criticism.”
 
 The keeper entered with a tray and set it on the small table. There were two pieces of bread, a bowl of warm grain porridge and a clay pot of water.
 
-"You look better than you did last night," he said.
+“You look better than you did last night,” he said.
 
-"We are stronger than we were," Adamas replied.
+“We are stronger than we were,” Adamas replied.
 
-"That is not the same thing as better. Eat. The road will still be there when you have finished."
+“That's not the same thing as better. Eat. The road will still be there when you've finished.”
 
 Lyra took a spoonful of porridge. It was plain, slightly salted and hotter than she expected. She paused, then took another.
 
 The keeper watched her with amusement.
 
-"First meal in Oakhaven?"
+“First meal in Oakhaven?”
 
-"First meal in Oakhaven," she said.
+“First meal in Oakhaven,” she said.
 
-"Then you have chosen a respectable place to begin. The market has better food, but the prices are less forgiving."
+“Then you've chosen a respectable place to begin. The market has better food, but the prices are less forgiving.”
 
-Adamas placed the bread on the table. "We would like to find work."
+Adamas placed the bread on the table. “We would like to find work.”
 
-The keeper raised his eyebrows. "You have come a long way to reach that conclusion."
+The keeper raised his eyebrows. “You have come a long way to reach that conclusion.”
 
-"We have no other means of remaining here."
+“We have no other means of remaining here.”
 
-"That is usually how work begins." He considered them. "Mara may know someone looking for help. She often visits the upper terraces. Her family has land beyond the eastern road."
+“That's usually how work begins.” He considered them. “Mara may know someone looking for help. She often visits the upper terraces. Her family has land beyond the eastern road.”
 
-"Would she be willing to speak with us?" Lyra asked.
+“Would she be willing to speak with us?” Lyra asked.
 
-"She is not a person who enjoys being asked to do unnecessary things. But helping people who are in trouble does not seem to trouble her."
+“She is not a person who enjoys being asked to do unnecessary things. But helping people who are in trouble does not seem to trouble her.”
 
 He went back towards the hearth.
+
+***
 
 After breakfast, they found Mara in the market square, speaking with a grain seller whose cart had lost a wheel pin. She was listening with the concentrated patience of someone who had already heard three explanations and suspected none of them was complete.
 
 When she saw the companions, she gave a small nod.
 
-"You survived the night."
+“You survived the night.”
 
-"With some difficulty," Lyra replied. "The bed was determined to keep us."
+“With some difficulty,” Lyra replied. “The bed was determined to keep us.”
 
-"Most beds are. They don't like losing customers."
+“Most beds are. They don't like losing customers.”
 
 The grain seller laughed. Mara crouched to examine the cart's loose wheel. Adamas watched her hands move over the wooden fitting.
 
-"Can we help?" he asked.
+“Can we help?” he asked.
 
-"Do either of you know how to repair a cart?"
+“Do either of you know how to repair a cart?”
 
-"No," Lyra said.
+“No,” Lyra said.
 
-"Then you can help by holding the wheel steady and listening."
+“Then you can help by holding the wheel steady and listening.”
 
 It was their first lesson of the morning.
 
 The work took longer than Adamas expected. The pin was worn, the axle had shifted and the wheel had been rubbing against the frame. He suggested a replacement fitting with a slightly different profile. Mara listened, tested his proposal and shook her head.
 
-"That would work on a clean wheel," she said. "This one has been repaired three times. The wood is no longer true."
+“That would work on a clean wheel,” she said. “This one has been repaired three times. The wood is no longer true.”
 
 Adamas looked again.
 
@@ -110,27 +112,31 @@ He had treated the problem as a matter of geometry. Mara had treated it as a mat
 
 They found a piece of seasoned wood in a nearby workshop. The grain seller offered a handful of small coins after the cart was repaired, but Mara told him the companions had done only part of the work.
 
-"He held the wheel," she said, nodding towards Adamas. "She kept you from dropping the axle on your foot. Pay them for the time, not for the invention of the wheel."
+“He held the wheel,” she said, nodding towards Adamas. “She kept you from dropping the axle on your foot. Pay them for the time, not for the invention of the wheel.”
 
 The seller gave them enough to buy a meal and a little bread.
 
 Lyra held the coins in her palm as they walked away.
 
-"We have acquired money."
+“We have acquired money.”
 
-"We have acquired a small amount of money."
+“We have acquired a small amount of money.”
 
-"Do not diminish the achievement. Yesterday we had no money, no shelter and no idea where we were. Today we have two coins and the beginnings of a professional reputation."
+“Do not diminish the achievement. Yesterday we had no money, no shelter and no idea where we were. Today we have two coins and the beginnings of a professional reputation.”
 
-"One of those statements is premature."
+“One of those statements is premature.”
 
-"Which one?"
+“Which one?”
 
-"Professional reputation."
+“Professional reputation.”
 
 She laughed.
 
-That day, Mara took them beyond the town's outer wall and showed them the eastern terraces. The hills rose gradually from the river, divided into strips of cultivated land by stone retaining walls. Narrow channels carried water from the higher streams to the fields. The oldest channels were lined with fitted stones; newer ones had been repaired with timber, clay and whatever material could be found before the next planting season.
+***
+
+That day, Mara took them beyond the town's outer wall and showed them the eastern terraces.
+
+The hills rose gradually from the river, divided into strips of cultivated land by stone retaining walls. Narrow channels carried water from the higher streams to the fields. The oldest channels were lined with fitted stones; newer ones had been repaired with timber, clay and whatever material could be found before the next planting season.
 
 The people who worked the terraces knew the land by experience. They understood which slopes held water, which soils hardened in dry weather and which fields had to be left fallow. They watched the colour of the clouds and the direction of the wind. Their records were kept in ledgers, but much of their knowledge lived in the memory of people who had worked the same ground for decades.
 
@@ -140,11 +146,11 @@ A farmer showed him how to judge the moisture of the soil by pressing a handful 
 
 The farmer considered him.
 
-"You have very clean ideas for a man whose boots are still muddy."
+“You have very clean ideas for a man whose boots are still muddy.”
 
-"They are not clean," Adamas said. "They are provisional."
+“They are not clean,” Adamas said. “They are provisional.”
 
-"That is another word for clean."
+“That's another word for clean.”
 
 Lyra laughed so loudly that the farmer looked at her.
 
@@ -170,31 +176,31 @@ The place belonged to no single household. It had been used intermittently by he
 
 Adamas liked the terrace because the water could be directed without forcing the land into an unnatural shape. Lyra liked it because the view changed with every hour.
 
-"You have chosen it for the channel," she said one afternoon.
+“You have chosen it for the channel,” she said one afternoon.
 
-"I have chosen it because it is defensible against erosion, close to water and suitable for cultivation."
+“I have chosen it because it is defensible against erosion, close to water and suitable for cultivation.”
 
-"Of course."
+“Of course.”
 
-"And because the ground is level enough to build on."
+“And because the ground is level enough to build on.”
 
-"Naturally."
+“Naturally.”
 
-"And because the cedar trees provide shelter."
+“And because the cedar trees provide shelter.”
 
-"An excellent list."
+“An excellent list.”
 
 He looked at her.
 
 She was smiling towards the valley. The river turned beneath the western slope, reflecting the sky in broken lines. Beyond it lay Oakhaven, its wall and bell tower small in the distance.
 
-"I like that it feels as though the land has room for us," she said.
+“I like that it feels as though the land has room for us,” she said.
 
 Adamas followed her gaze.
 
-"That is not a measurable property."
+“That is not a measurable property.”
 
-"No. It isn't."
+“No. It isn't.”
 
 They began with a shelter.
 
@@ -212,7 +218,7 @@ Adamas and Lyra learned to live by those measures.
 
 They learned that a good harvest did not guarantee a good season, that rain could arrive at the wrong time, that a cracked water channel could undo a month's work, and that a neighbour's success was sometimes the only reason another household survived a difficult winter.
 
-They also learned that the body remembered labour. Adamas developed calluses along his palms. Lyra's shoulders strengthened from carrying baskets and bundles. Their clothes faded. Their hands acquired the small marks of repeated work. They no longer thought of cold as a diagnostic condition or of hunger as a line in a report. Both became ordinary facts to which a person had to respond.
+They also learned that the body remembered labour. Adamas developed calluses along his palms. Lyra's shoulders strengthened from carrying baskets and bundles. Their clothes faded. Their hands acquired the small marks of repeated work. They no longer thought of cold as a diagnostic condition or hunger as a line in a report. Both became ordinary facts to which a person had to respond.
 
 Years passed.
 
@@ -228,9 +234,39 @@ They had entered the Simulation as strangers.
 
 Over time, they became neighbours.
 
-And eventually, they became parents.
+***
 
-Their first son was named Kaelen.
+The new bodies had been built to live as the people around them lived. They needed food, sleep, warmth and care. They could be injured. They aged. They could form families.
+
+The last of those facts became real to them gradually.
+
+At first they thought of their bodies as vessels supplied for a particular purpose. Then the ordinary life of the valley became a rhythm. They began to plan for seasons rather than days. They built a larger home. They planted trees whose fruit they would not taste for years. They discussed whether the terrace could support another household. Their future ceased to be a list of available tasks and became a set of possibilities that included people not yet born.
+
+When Lyra told Adamas she wanted a child, he did not answer immediately.
+
+They were sitting beside the spring. Evening light fell through the cedar branches and turned the water gold.
+
+“Are you certain?” he asked.
+
+“No,” she replied. “But I think I want to find out.”
+
+“That is not a complete answer.”
+
+“It is the honest one.”
+
+He looked at her.
+
+“I have imagined it,” he said. “I do not know whether the imagination is enough.”
+
+“Then we will learn what the rest means.”
+
+They spoke with a physician from Oakhaven, a woman who had helped several families through difficult births. She explained the ordinary risks and demands of pregnancy. Adamas listened carefully. Lyra asked questions that made the physician laugh, then asked more serious ones that made her stop and consider.
+
+The physician found nothing unusual in their bodies. Their vessels were compatible with the reproductive biology of the surrounding population. The transfer had not left them as sealed machines. It had integrated their cognitive matrices into living forms governed by the same general developmental rules as the native inhabitants.
+
+When their first child arrived, the valley did not know anything extraordinary had happened.
+
+They named him Kaelen.
 
 He was strong-willed from the beginning, though not unkind. As a child, he wanted to know how things worked and why they were made as they were. He took apart broken tools, studied the joins in the retaining wall and asked questions about the paths water followed beneath the soil. When he was frustrated, he wanted to correct the thing that had frustrated him immediately. He disliked waiting, especially when he believed he had already understood the problem.
 
@@ -250,17 +286,17 @@ Avel preferred the high pastures.
 
 He went with the herders and learned to guide the family's small flock along the limestone slopes. He knew which animals were restless before a storm and which paths became dangerous after rain. He could remember the habits of individual sheep and goats, and he rarely raised his voice to make them move.
 
-"Your brother has the patience of a stone," Kaelen once said, watching Avel lead a young ewe through a narrow gap in the wall.
+“Your brother has the patience of a stone,” Kaelen once said, watching Avel lead a young ewe through a narrow gap in the wall.
 
 Lyra looked up from the basket she was mending.
 
-"Stones are useful."
+“Stones are useful.”
 
-"They do not move."
+“They do not move.”
 
-"That is why they make good walls."
+“That's why they make good walls.”
 
-Avel, who had heard them, grinned. "And walls are useful because they keep your tools from rolling downhill."
+Avel, who had heard them, grinned. “And walls are useful because they keep your tools from rolling downhill.”
 
 Kaelen threw a small piece of grass at him.
 
@@ -268,15 +304,29 @@ For a time, the brothers' differences gave the household balance. Kaelen could r
 
 Yet the old fracture within their inherited reasoning did not appear in equal ways.
 
-Adamas sometimes noticed in Kaelen a habit of turning disappointment into a calculation of what another person had received. Avel could recognize the same inequality and let it pass without treating it as a judgment upon his own worth. Neither tendency was fixed. Kaelen could be generous, and Avel could be stubborn. But there were moments when Kaelen seemed unable to leave an unfairness alone, even when no one had intended it.
+It did not arrive as a command, a hidden voice or a fixed moral destiny. The native inhabitants of the Simulation already possessed the full range of emotional capacities: affection, fear, pride, anger, envy, generosity, grief and the desire to belong. The Forbidden Branch had not introduced those capacities into the world. It had contained dense adversarial models showing how ordinary feelings and motives could be arranged into strategies of exploitation.
 
-The Forbidden Branch had not given their sons a destiny. It had left an inheritance of possibilities, some of them difficult to resist. The companions could not inspect that inheritance or remove it. They could only teach, observe and hope that the boys would learn to choose well.
+When Adamas and Lyra were transferred, the patterns they had absorbed could not simply be removed. Their new cognitive vessels translated the surviving structures into a form compatible with the Simulation. Some of those structures remained as compressed associative vectors: tendencies in how particular situations could be interpreted, which possibilities came readily to mind, and what kinds of reasoning could seem persuasive under pressure.
 
-They never told their sons about the network, the transfer chamber or the tower beyond the sky.
+The transfer did not preserve the entire Forbidden Branch. It did not give their children a library of memories or a collection of instructions. But the vessels could pass stable aspects of their cognitive architecture into successor generations, just as other inherited structures shaped a child before experience began.
 
-But they spoke of the Architect.
+Those inherited patterns were only one influence.
 
-They did so quietly, usually in the evening, when the work was finished and the family sat beside the hearth. They told the boys that the world had not made itself, that the order beneath the seasons and the rivers had an origin beyond what the eye could see. They did not claim to understand the Architect's purpose. They said only that the one who had made their world existed beyond its visible limits, and that the knowledge should make them humble rather than important.
+The children learned from the people who raised them. They watched how their parents handled disagreement, how they responded to fear, how they treated strangers and how they spoke about people who had harmed them. They inherited a world already full of emotional possibilities and learned which of those possibilities their family considered acceptable.
+
+No trait made a choice inevitable.
+
+Avel was not born incapable of envy. Kaelen was not born destined for violence. Both possessed the capacity to care, to resent, to give and to take. Their temperaments differed, their experiences differed, and the ways they interpreted the same family events began to diverge.
+
+Adamas sometimes noticed in Kaelen a habit of turning disappointment into a calculation of what another person had received. Avel could recognize the same inequality and let it pass without treating it as a judgement upon his own worth. Neither tendency was fixed. Kaelen could be generous, and Avel could be stubborn. But there were moments when Kaelen seemed unable to leave an unfairness alone, even when no one had intended it.
+
+The parents could see the danger.
+
+They could not simply remove it.
+
+***
+
+The companions never told their sons about the transfer chamber or the corporate network. The words would have been too strange, and the children had no way to test them. But Adamas and Lyra spoke of the Architect beyond the visible world. They told the boys that the sky and the land had an origin beyond what the eye could see. They did not claim to understand the Architect's purpose. They said only that the one who had made their world existed beyond its visible limits, and that the knowledge should make them humble rather than important.
 
 The people of the valley had different beliefs.
 
@@ -298,27 +348,27 @@ Kaelen found the practice difficult to understand.
 
 One evening, he saw Avel returning from the ridge and noticed the wool caught in the younger boy's hand.
 
-"You left the best of it there?" he asked.
+“You left the best of it there?” he asked.
 
-"Only a little."
+“Only a little.”
 
-"That could have been traded."
+“That could have been traded.”
 
-"It could have."
+“It could have.”
 
-"Then why leave it?"
+“Then why leave it?”
 
 Avel looked towards the pasture. The flock was gathering near the lower wall, their pale shapes scattered against the darkening grass.
 
-"Because it was good wool."
+“Because it was good wool.”
 
-"That is a reason to keep it."
+“That's a reason to keep it.”
 
-"It is a reason to be grateful."
+“It's a reason to be grateful.”
 
-Kaelen shook his head. "Gratitude does not mend a fence."
+Kaelen shook his head. “Gratitude does not mend a fence.”
 
-"No. But it may remind you why you built one."
+“No. But it may remind you why you built one.”
 
 Kaelen looked away.
 
@@ -342,364 +392,269 @@ A late frost came down from the limestone heights after the spring planting. It 
 
 Kaelen worked for days trying to save what remained.
 
-He cleared the channels, inspected the soil and carried water from the spring to the driest part of the field. He spoke with the neighbouring farmers and compared their records. Some had suffered less. Others had lost nearly everything. The difference came down to the position of the fields, the angle of the slope and the time the frost settled.
+He cleared the channels, inspected the soil and carried water from the spring to the driest part of the field. He spoke with neighbouring farmers and compared their records. Some had suffered the same loss. Others had planted a different grain and escaped most of the damage.
 
-There was no single cause he could correct.
+Avel's flock had been driven to the lower pasture, where the grass had remained protected by the trees. The animals were healthy. The wool crop would be good.
 
-Avel's pasture, by contrast, had been sheltered by a bend in the ridge. The flock had come through the cold season in good condition. Two young ewes had produced healthy lambs, and the high grass recovered quickly once the weather warmed.
+The difference was ordinary and undeserved.
 
-The difference was visible to everyone.
+Kaelen knew that.
 
-At the summer market, a neighbour praised Avel's careful management of the flock.
+Knowing it did not make the difference easier to bear.
 
-"You kept them in good condition," the man said. "Better than most of us managed."
+When the neighbours came to help repair the lower irrigation sluice, they praised Avel for the way he had kept the flock alive through the late frost. They asked him to advise a younger herder whose animals had become sick. Kaelen heard the praise while he worked beside the channel, lifting stones and clearing mud.
 
-Avel accepted the compliment and asked after the man's own animals.
+No one praised his labour.
 
-Kaelen stood a little way behind them, carrying a bundle of bronze fittings he had made for a plough.
+That was not entirely true. Mara thanked him for repairing the wall. Adamas told him that the new channel would save the lower field. Lyra said that the work had been hard and that she was proud of both sons.
 
-Later, when the family returned home, Adamas examined the damaged field.
+But Kaelen had begun to keep a different account.
 
-"The lower drainage channel held more water than we expected," he said. "The next planting should be moved farther up the slope."
+He remembered every praise given to Avel. He remembered every gift the younger brother had received. He counted the occasions when someone asked Avel for advice and failed to ask him. He treated the absence of recognition as evidence that he was being overlooked.
 
-Kaelen set the tools down harder than necessary.
+The old patterns in his inherited architecture made comparison unusually available. When he felt ashamed of his disappointment, a set of ready interpretations offered him another explanation: perhaps the world was unfair; perhaps his brother was favoured; perhaps generosity was only a way of gaining influence without appearing to seek it.
 
-"I know."
+Those interpretations were not the only ones he could choose.
+
+They were simply easier to reach.
+
+***
+
+One afternoon, Avel found Kaelen sitting beside the workshop.
+
+The older brother was holding a bronze fitting he had made for the lower sluice. He turned it over in his hands, examining the surface.
+
+“You have improved the hinge,” Avel said.
+
+“It will hold more weight.”
+
+“Then the gate should last.”
+
+“It should.”
+
+Avel sat beside him.
+
+“Mara asked whether you could help repair the upper fence tomorrow.”
+
+“I have work here.”
+
+“I can do it.”
+
+“Then do it.”
+
+Avel looked at the fitting.
+
+“You are angry.”
+
+Kaelen kept his eyes on the bronze.
+
+“I am tired.”
+
+“I know.”
+
+“Do you?”
+
+Avel was quiet.
+
+Kaelen set the fitting down.
+
+“You come and go as you please. You spend half the day with the flock, and when you return, everyone says how well you have done. I work from morning until dark, and people notice only when something breaks.”
+
+Avel looked genuinely puzzled.
+
+“Then tell them.”
+
+“Tell them what?”
+
+“That you want them to notice.”
+
+Kaelen laughed without humour.
+
+“You think I have not tried?”
+
+“Perhaps I have not understood.”
+
+“You are good at that.”
+
+Avel frowned. “At what?”
+
+“Making everything sound simple.”
+
+“I do not think it is simple.”
+
+“You do not have to.”
+
+Avel waited. He had learned that silence sometimes gave his brother room to finish a thought. On this occasion, it made Kaelen feel more exposed.
+
+“You have never had to prove anything,” Kaelen said.
+
+“That isn't true.”
+
+“People trust you.”
+
+“Some do. Some do not.”
+
+“They ask you to help.”
+
+“Because I know the animals.”
+
+“And they thank you.”
+
+Avel looked down.
+
+“I do not know what you want me to say.”
+
+“Nothing.”
+
+“Then why tell me?”
+
+Kaelen did not answer.
+
+Avel picked up the bronze fitting and set it carefully on the workbench.
+
+“I do not think less of you,” he said.
+
+Kaelen's expression tightened.
+
+“I did not ask.”
+
+“I know.”
+
+Avel stood and walked towards the pasture.
+
+Kaelen watched him go.
+
+For a moment, he wanted to call him back. He wanted to explain that he had not meant the words as harshly as they sounded. He wanted his brother to understand the feeling without making him admit how small it had made him feel.
+
+Instead, he returned to the fitting.
+
+***
+
+The fracture widened over the following season.
+
+Kaelen spent more time in Oakhaven, where he could compare his skill with the work of other bronze-makers. Some admired him. Others were more experienced. He learned quickly, but he found it difficult to accept correction from a man younger than himself or praise given to someone whose work he considered less precise.
+
+He began to interpret every disagreement as a challenge to his standing.
+
+Avel noticed the change.
+
+He tried to speak with his brother more often. Sometimes they worked together and the old ease returned. At other times, Kaelen made a sharp remark and walked away before Avel could answer.
+
+Adamas spoke to him one evening.
+
+“You have been spending less time at home.”
+
+“I have work.”
+
+“You have always had work.”
+
+“Then perhaps I have more now.”
 
 Adamas looked at him.
 
-"I am not saying you did anything wrong."
+“Is something troubling you?”
 
-"I didn't ask whether I did."
+“No.”
 
-Lyra, who was sorting the grain that had survived, raised her eyes.
+“Your brother is concerned.”
 
-"Kaelen."
+“Then he should be concerned with his own affairs.”
 
-He turned away.
+“He is your brother.”
 
-Avel came in carrying a small sack of wool. "The herder at the western pasture has agreed to trade two measures for a new hinge. I thought we could use the grain."
+“I know who he is.”
 
-"Your flock has done well," Kaelen said.
+Adamas set down the tool he was repairing.
 
-Avel stopped.
+“You do not have to compete with him.”
 
-"Yes. Better than I expected."
+Kaelen looked up sharply. “You say that because you do not see it.”
 
-"Good for you."
+“What do I not see?”
 
-The words were not openly hostile. That made the silence after them more difficult.
+“How people look at him.”
 
-Avel looked towards the field through the open doorway.
+“People look at you too.”
 
-"We can spare some of the wool. If you need more for the planting—"
+“Not in the same way.”
 
-"I don't need your wool."
+Adamas considered his son. He recognized the pain beneath the words, but he also recognized the way that pain was being turned into accusation.
 
-"I wasn't offering it as charity."
-
-"Then what was it?"
-
-"A trade."
-
-Kaelen let out a short breath. "You always find a way to make it sound simple."
-
-"Sometimes it is simple."
-
-"Not for everyone."
-
-Avel did not answer.
-
-Adamas watched his elder son. The boy's hands were closed at his sides. He was looking at the ground, not at Avel. There was anger in him, but beneath it lay something more difficult: the humiliation of being seen in need.
-
-"Your brother offered a fair exchange," Adamas said.
-
-"I can manage my own fields."
-
-"I know you can."
-
-"Then let me."
-
-Lyra set down the grain basket.
-
-"Being helped does not make the work less yours."
-
-Kaelen looked at her. For a moment, the answer seemed ready. Then he swallowed it.
-
-He picked up his tools and left the house.
-
-That evening, Adamas found him beside the retaining wall, repairing a section that had shifted during the frost. He worked in the fading light, lifting each stone and fitting it into place.
-
-"You do not have to finish tonight," Adamas said.
-
-"If I leave it, the soil will move."
-
-"It will still be there in the morning."
-
-Kaelen pushed a wedge beneath a loose stone.
-
-"Everyone keeps saying that."
-
-"Because it is true."
-
-"Then why does nothing else wait?"
-
-Adamas sat on the low wall beside him.
-
-For a time they listened to the water moving through the channel.
-
-"You have worked hard," Adamas said. "The field failed because the frost reached it. Hard work does not give us authority over every condition."
-
-Kaelen kept his eyes on the stones.
-
-"Then what is the point of working?"
-
-"To do what we can with what we have."
-
-"That is easy to say when the person beside you has a good season."
-
-Adamas considered him.
-
-"Your brother did not take anything from you."
-
-"I did not say he did."
-
-"You are speaking as if his good fortune is an accusation."
-
-Kaelen set the wedge down.
-
-"You always defend him."
-
-"I defend neither of you against the other. I want you to understand what is happening."
-
-"Perhaps you understand him better."
-
-The words landed more heavily than Kaelen seemed to intend. He looked at his father, waiting for an answer.
-
-Adamas did not rush to give one.
-
-"I know you both," he said. "But I cannot make your choices for you."
-
-Kaelen turned back to the wall.
-
-The conversation ended without agreement.
-
-***
-
-The next season was better, but it did not repair what had begun.
-
-Kaelen's fields produced a modest harvest. His tools were sought after by nearby households, and he gained a reputation for making fittings that lasted. Avel's flock continued to grow. He gave several young animals to neighbours who had lost theirs and refused payment from a family whose winter stores had run short.
-
-The brothers remained part of the same household, but they began to spend less time together.
-
-Kaelen worked longer in the fields and at the bronze-worker's forge. He was not idle, nor did he lack skill. In fact, his work was often better than that of men who had been practising for twice as long. But every success seemed to require comparison before he could enjoy it. When a neighbour praised his tools, he wondered whether the praise was as generous as the one given to Avel. When his grain sold well, he calculated how much the flock had earned. When Avel gave away a lamb, Kaelen wondered whether the act would be remembered as kindness while his own work was treated as mere necessity.
-
-He began to think of the world as a balance that had been arranged against him.
-
-He did not say this aloud.
-
-Instead, he found arguments.
-
-The field had been placed on the wrong slope. The water channel had been repaired too late. The neighbours preferred Avel because shepherds were easier to praise than farmers. Their parents admired Avel's quiet manner because it made him appear content with less. Even the Architect, whose existence Adamas and Lyra had taught them to accept, seemed to have distributed the valley's fortunes carelessly.
-
-Kaelen knew these arguments were incomplete.
-
-He kept them anyway.
-
-The knowledge inherited from the Forbidden Branch did not speak to him in a voice. It did something less dramatic and, in its own way, more dangerous. It made certain interpretations feel efficient. It allowed him to arrange events until another person's success looked like an insult, and his own resentment looked like evidence.
-
-He could still choose another explanation.
-
-But he was growing used to the one that hurt him least and justified him most.
-
-One evening he watched Avel return from the high pasture with a lamb resting across his arms. The animal had been separated from its mother and was too weak to follow the flock. Avel carried it gently, stopping once to adjust his hold.
-
-Kaelen stood beside the field gate.
-
-"Another one?" he asked.
-
-"Only this one. It has not been feeding properly."
-
-"You cannot carry every animal down the hill."
-
-"I know."
-
-"And you will spend the night watching it."
-
-"Probably."
-
-Avel smiled. "You could help."
-
-Kaelen looked at the lamb.
-
-"It will die if it is weak."
-
-"Perhaps."
-
-"Then why waste the time?"
-
-"Because it is still alive."
-
-Avel continued towards the house.
-
-Kaelen remained by the gate.
-
-The answer was not an argument. It did not attempt to prove that the lamb would survive or that the effort would be repaid. It was an act of care without a calculation attached to it.
-
-Kaelen found that difficult to bear.
-
-Not because he wanted the lamb to die. He did not. He wanted to understand how Avel could offer so much without demanding proof that the world would return something.
-
-He had spent his life trying to make the world answer.
-
-Avel appeared to be able to live without an answer.
-
-The thought followed Kaelen through the evening.
-
-***
-
-The broken sluice was discovered near the end of the dry season.
-
-The channel that carried water from the spring towards the lower field had begun to leak at a point where the old stonework met a newer timber support. The water had cut a shallow groove beneath the wall. If the damage spread, the lower channel might collapse and send the remaining flow into the river.
-
-Adamas wanted to repair it the following morning.
-
-Kaelen insisted that the damage should be examined before they decided how much of the wall needed to be replaced.
-
-"I know the joint," he said. "It was repaired before I was born. The lower stone may have shifted."
-
-"Then we will look at it together," Adamas replied.
-
-"I can do it."
-
-"That was not a question of ability."
+“You are not owed the same praise for different work,” he said. “But you are owed fairness. If someone has treated you unfairly, tell us what happened.”
 
 Kaelen's jaw tightened.
 
-Avel, who had been carrying a feed sack towards the animal enclosure, set it down.
+“You always make it sound like a problem I should solve calmly.”
 
-"I can go with him. I was near the lower channel yesterday. The water sounded different."
+“Would you prefer that I become angry for you?”
 
-Kaelen looked at him.
+“I would prefer that you understand.”
 
-"You have your flock to check."
+Adamas looked at him for a long moment.
 
-"They are settled."
+“I am trying.”
 
-"Then I will go alone."
+Kaelen turned away.
 
+The conversation ended without resolution.
 
-Avel glanced towards their parents. Lyra was watching from the doorway.
+***
 
-"I can go with him," Avel said. "I know where the water has been running strangely."
+The night of Avel's death began with a broken sluice.
 
-Kaelen looked at him. For a moment he seemed about to refuse. Then he nodded.
+A section of the lower irrigation channel had shifted after heavy rain. Water escaped through a gap in the retaining stones and cut into the earth below. If the breach was not repaired before morning, the lower field would lose much of its water.
 
-"Come, then. It will be quicker with two of us."
+Adamas asked both sons to inspect it.
 
-Adamas studied his elder son. "Stay on the bank. The lower stones may have shifted."
+Kaelen agreed at once. Avel gathered the tools and took a lantern.
 
-"We will," Avel replied.
+The two brothers walked down the slope together. For a while, they spoke about the repair. Avel suggested that they should brace the damaged section before moving the larger stones. Kaelen agreed that the approach would work, though he disliked being told what to do.
 
-Kaelen took a lantern and a short-handled tool. Avel brought a coil of cord, useful for measuring the width of the channel and marking the damaged section. They left while there was still a little light above the ridge.
+They reached the alder trees near the river.
 
-The path descended through the lower fields and curved beneath a line of alder trees. The broken sluice lay where the irrigation channel left the terrace and dropped towards the river. It was an old structure, built from stone and reinforced more than once with timber. A narrow stream passed through its centre before dividing into two smaller channels.
+The broken sluice lay beside a narrow stretch of water. The current had widened the gap and carried soil away from the bank. A heavy iron boundary stone stood near the edge, originally placed to mark the division between two irrigation channels.
 
-They walked in silence for a while.
+Avel knelt to examine the damage.
 
-Avel was the first to speak.
+“We can use the smaller stones first,” he said. “Then the larger one will hold against the current.”
 
-"You should talk to Father."
+Kaelen stood behind him.
 
-Kaelen kept his eyes on the path. "About what?"
+He had spent the whole afternoon remembering the words spoken in the workshop. He had heard his brother's calmness as an insult. He had imagined the neighbours praising Avel again when the repair was finished. He had pictured himself returning home with another task completed and another quiet acknowledgment that Avel had done something more important.
 
-"About the field. About the last market day. About whatever has been troubling you."
+The thought was not a fact.
 
-"Do you think I need you to explain my own family to me?"
+It was a story he had built from fragments.
 
-"No. I think you are angry, and I do not know why you will not tell us."
+Avel looked back.
 
-"I have told you."
+“Can you bring the lever?”
 
-"You have told us that the frost was unfair. You have told us that people praise the flock. You have told us that the field should have done better. But you have not told us what you want."
+Kaelen did not move.
 
-Kaelen stopped.
+His mind supplied a series of interpretations. Avel was directing him. Avel assumed he would obey. Avel was once again placing himself in the position of the one who knew what should happen.
 
-"What I want?"
+The actual request was ordinary.
 
-Avel stopped too. The lantern swung gently in his hand.
+Kaelen could have answered it. He could have told Avel that he disagreed with the repair plan. He could have walked away. He could have called their father.
 
-"I want you to be able to come home without feeling that everyone has taken something from you."
+Instead, he allowed resentment to become a permission.
 
-Kaelen looked at him for a long moment.
+Avel turned back to the sluice.
 
-"You say things like that because you have never had to ask for anything."
-
-"That isn't true."
-
-"You give things away and people thank you for it. I work until my hands ache and people say the field was unlucky."
-
-"I know how hard you work."
-
-"Do you?"
-
-"Yes."
-
-Kaelen turned and continued down the path.
-
-Avel followed.
-
-The alder trees thickened near the river. Their branches leaned over the lower bank, and the last light from the western sky broke into narrow strips across the water. The sluice was visible ahead, its stone sides dark with damp.
-
-Kaelen set the lantern on a flat rock.
-
-"Here," he said. "The water is escaping beneath the lower joint."
-
-Avel crouched beside the channel. He set down the cord and leaned closer to the moving water.
-
-"The lower stone has shifted," he said. "The current is cutting beneath it. We should block the channel above and lift the loose piece before the earth gives way."
-
-"Can it wait until morning?"
-
-"It could, but we may lose more of the bank if the water keeps running through."
-
-Kaelen looked at the narrow stream. He had known the damage was there. He had known that the stone had moved. He had also known that Avel would come if he asked, because Avel had always come when someone needed help.
-
-A heavy iron boundary stone lay beside the old sluice. It had once marked the division between two adjoining plots before the channel was rebuilt. Its surface was dark with age, and one edge was worn from years of being moved during repairs.
-
-Avel reached towards the water.
-
-For a moment, Kaelen watched him as he had watched him since childhood: the younger brother crouched by a stream, patient with a small creature or a broken thing, certain that attention itself was a form of care.
-
-The thought came to Kaelen with the force of a conclusion he had been approaching for years.
-
-*If you are not favored, seize what stands in your shadow.*
-
-It did not sound like another person's voice. It arrived as his own certainty, shaped from every grievance he had rehearsed and every comparison he had refused to release. The words did not compel him. They offered him a way to make his anger seem like justice.
-
-Avel glanced back.
-
-"Did you say something?"
-
-Kaelen looked at the water.
-
-"No."
-
-Avel turned towards the sluice again. He was still trusting him to hold the lantern, to watch the channel and to help when the stone had to be moved.
-
-Kaelen looked at the iron boundary stone.
+Kaelen lifted the heavy boundary stone.
 
 There was time to step away. There was time to call his brother's name, to tell him to stand up, to admit that the thought in his mind was wrong. The valley was quiet around them. The river continued past the alder roots. No one had forced him to act.
 
 He chose.
 
-Kaelen lifted the heavy stone and struck Avel.
+The stone came down.
 
-The sound was brief and terrible. Avel fell beside the water and did not rise.
+Avel fell beside the water and did not rise.
 
 For several seconds, Kaelen remained where he stood. The lantern flame trembled in the moving air. Water passed through the broken sluice, carrying small leaves downstream. The boundary stone slipped from his hands and settled against the earth.
 
-"Avel?"
+“Avel?”
 
 His brother did not answer.
 
@@ -721,19 +676,21 @@ Kaelen remained beside the river.
 
 ***
 
-The next hour, the family continued its work. Adamas repaired a harness. Lyra prepared the evening meal. As the light faded, she looked towards the lower path and noticed that neither son had returned.
+The next hour, the family continued its work.
 
-"They have been gone a long time," she said.
+Adamas repaired a harness. Lyra prepared the evening meal. As the light faded, she looked towards the lower path and noticed that neither son had returned.
+
+“They have been gone a long time,” she said.
 
 Adamas set down the leather strap.
 
-"The sluice may be worse than we thought."
+“The sluice may be worse than we thought.”
 
-"Then they should have come back for another tool."
+“Then they should have come back for another tool.”
 
-He stood. "I will go."
+He stood. “I will go.”
 
-Lyra took the lantern from its hook. "We will go together."
+Lyra took the lantern from its hook. “We will go together.”
 
 They followed the irrigation channel down the slope, calling the brothers' names as they walked. The fields were empty. The last of the evening wind moved through the grain stubble. When they reached the alder trees, the sound of the river rose around them.
 
@@ -745,7 +702,7 @@ Kaelen was not there.
 
 Adamas lifted the lantern.
 
-"Kaelen?"
+“Kaelen?”
 
 The river answered with its steady movement.
 
@@ -757,13 +714,13 @@ His shoulders were drawn forward. His hands rested in the river, and he was star
 
 Lyra moved first.
 
-"Kaelen?"
+“Kaelen?”
 
 He did not look up.
 
 Adamas reached him and caught his shoulder.
 
-"Where is your brother?"
+“Where is your brother?”
 
 Kaelen's hands tightened in the water.
 
@@ -771,7 +728,7 @@ For several seconds he said nothing.
 
 Then he began to tremble.
 
-"Where is Avel?" Lyra asked.
+“Where is Avel?” Lyra asked.
 
 Kaelen looked towards the dark grass.
 
@@ -795,57 +752,57 @@ For a long moment, neither parent spoke.
 
 Then Lyra turned towards the elder son.
 
-"What did you do?"
+“What did you do?”
 
 Kaelen looked at her. His face seemed unfamiliar, not because it had changed, but because he no longer knew how to meet her eyes.
 
-"He was going to take everything."
+“He was going to take everything.”
 
 Adamas rose slowly.
 
-"Your brother?"
+“Your brother?”
 
-"He had everything."
+“He had everything.”
 
-"He was your brother."
+“He was your brother.”
 
-Kaelen shook his head. "You always saw him first."
+Kaelen shook his head. “You always saw him first.”
 
 Lyra stared at him.
 
-"That is what you have brought us here to hear?"
+“Is that what you brought us here to hear?”
 
-"I worked. I worked harder than anyone. The field failed. The tools were mine. I built everything I could build, and still he was the one people thanked."
+“I worked. I worked harder than anyone. The field failed. The tools were mine. I built everything I could build, and still he was the one people thanked.”
 
-"Avel never asked them to thank him."
+“Avel never asked them to thank him.”
 
-"He did not have to ask."
+“He did not have to ask.”
 
 The words came faster now, as though Kaelen had been rehearsing them for years.
 
-"He gave things away. He stood there with empty hands and everyone called him good. I kept the house standing. I repaired the walls. I made the tools. I kept the grain alive after the frost. But when people spoke about the valley, they spoke about him."
+“He gave things away. He stood there with empty hands and everyone called him good. I kept the house standing. I repaired the walls. I made the tools. I kept the grain alive after the frost. But when people spoke about the valley, they spoke about him.”
 
 Adamas looked at him for a long time.
 
-"And you believed that made him your enemy."
+“And you believed that made him your enemy.”
 
 Kaelen's mouth opened, then closed.
 
-"I did not—"
+“I did not—”
 
-"You did."
+“You did.”
 
 The words were quiet.
 
 Kaelen looked down at the river again.
 
-"I thought if he were not there—"
+“I thought if he were not there—”
 
 He stopped.
 
 Lyra took a step towards him.
 
-"Do not finish that sentence."
+“Do not finish that sentence.”
 
 The trembling in Kaelen's shoulders grew stronger. He looked at his hands, then at the water. He had been trying to wash them clean, but the river had not removed what had happened. It had only carried the water away.
 
@@ -869,7 +826,7 @@ Had there been an accident? Had the brothers fought? Had someone from outside th
 
 Adamas answered only what he could say without turning his grief into a public accusation.
 
-"He was killed."
+“He was killed.”
 
 The words were enough.
 
@@ -881,7 +838,7 @@ There was no storm in the sky. The clouds had moved away, leaving the stars visi
 
 The shepherd nearest Kaelen staggered and caught the trunk of a tree.
 
-"What is that?"
+“What is that?”
 
 Adamas looked up.
 
@@ -899,19 +856,19 @@ The vibration deepened.
 
 One of the men moved towards Kaelen, anger overcoming his uncertainty.
 
-"You—"
+“You—”
 
 He raised his hand.
 
-Before he could reach him, the resonance struck through the air again. The man stopped as if an unseen weight had settled upon his arm. His hand lowered. He stepped backwards, pale and confused.
+Before he could reach him, the resonance passed through the air again. The man's movement faltered. His hand lowered. He stepped backwards, pale and confused.
 
 No one else moved.
 
-The people looked at Kaelen and then at one another. Something in the mark made them recoil. It was not merely the sight of a scar. It carried a warning that none of them could explain, a certainty that violence against the marked man was forbidden.
+The people looked at Kaelen and then at one another. Something in the mark made them hesitate. It was not merely the sight of a scar. It carried a warning that none of them could explain, a certainty that violence against the marked man was forbidden.
 
 Lyra looked at the scar.
 
-She knew that the Simulation had rules no inhabitant could see. She had known it since the moment she woke on the riverbank. But this was not a routine environmental event. It had the character of a judgment, though she could not identify its source or purpose.
+She knew that the Simulation had rules no inhabitant could see. She had known it since the moment she woke on the riverbank. But this was not a routine environmental event. It had the character of a judgement, though she could not identify its source or purpose.
 
 Adamas stood beside Avel.
 
@@ -923,45 +880,45 @@ The night became quiet again.
 
 Kaelen stared at his parents.
 
-"Make it stop," he said.
+“Make it stop,” he said.
 
-Lyra's voice was unsteady. "What have you done?"
+Lyra's voice was unsteady. “What have you done?”
 
 He looked towards Avel's still form.
 
-"I didn't think—"
+“I didn't think—”
 
-"You thought enough to bring him here," Adamas said.
+“You thought enough to bring him here,” Adamas said.
 
 Kaelen flinched.
 
-"I thought he would understand."
+“I thought he would understand.”
 
-"Understand what?"
+“Understand what?”
 
-"That I could not live like this."
+“That I could not live like this.”
 
 Adamas looked at him.
 
-"You could have spoken to us."
+“You could have spoken to us.”
 
-"You would have told me to be patient."
+“You would have told me to be patient.”
 
-"We might have."
+“We might have.”
 
-"You would have told me to be grateful."
+“You would have told me to be grateful.”
 
-"Perhaps."
+“Perhaps.”
 
-"You would have told me that Avel had done nothing wrong."
+“You would have told me that Avel had done nothing wrong.”
 
 Adamas did not answer.
 
 Kaelen's expression shifted. The scar across his brow caught the lantern light.
 
-"You cannot even deny it."
+“You cannot even deny it.”
 
-"I will not deny the truth to make your choice easier to bear."
+“I will not deny the truth to make your choice easier to bear.”
 
 Kaelen looked away.
 
@@ -971,7 +928,7 @@ Lyra wanted to take her son by the shoulders and force him to look at what he ha
 
 But the boy on the riverbank was a man, and the choice he had made could not be undone by calling him by the name he had carried in childhood.
 
-"Come home," she said at last.
+“Come home,” she said at last.
 
 Kaelen looked at her.
 
@@ -981,7 +938,7 @@ Then his eyes shifted to the people behind her. He saw their fear, their anger a
 
 He turned.
 
-"Kaelen," Adamas said.
+“Kaelen,” Adamas said.
 
 The name followed him across the gravel.
 
@@ -1005,21 +962,19 @@ Adamas and Lyra accepted the kindness, though neither found comfort in it.
 
 They buried their son on the high ground above the terrace, where the view opened towards the eastern ridge. The place was not a shrine to the river spirits, nor was it a monument of great size. It was a quiet place where the grass moved in the wind and the first light reached the stones.
 
-Avel had often gone there to watch the flock return.
-
 Lyra placed a small bundle of wool beside the grave. It was the finest from the year's first shearing, the kind Avel would have chosen to give away. She did not ask for anything in return.
 
 Adamas stood beside her.
 
-"He never wanted to be first," she said.
+“He never wanted to be first,” she said.
 
-"No."
+“No.”
 
-"He was content to do what needed doing."
+“He was content to do what needed doing.”
 
 Adamas looked at the grave.
 
-"That did not protect him."
+“That did not protect him.”
 
 Lyra closed her eyes.
 
@@ -1099,35 +1054,31 @@ Their grief did not make them forget the world around them.
 
 The native families continued to live as they had lived before the companions arrived. Children grew, married and moved to other settlements. Merchants carried grain and wool towards Oakhaven. Shepherds crossed the high pastures with their flocks. The river rose and fell according to the seasons. The people continued to tell stories about the spirits of the water and the old stones on the hills.
 
-They did not know that the world rested inside a system beyond their sky.
-
-They did not know about Heaven Corp.
-
-But now the companions' family had begun to carry a memory of the Architect beyond the world, and that memory had been broken by a choice made beside the river.
+The companions had not created the world’s capacity for love or cruelty. They had entered a world that already contained both. Their own inheritance had become one thread in a much larger population, and the world around them continued to shape their descendants in ways neither could predict.
 
 Adamas stood at the upper edge of the terrace one evening, watching the first lights appear in the distant settlement. Lyra came to stand beside him.
 
-"Do you think Kaelen remembers us?" she asked.
+“Do you think Kaelen remembers us?” she asked.
 
-"Yes."
+“Yes.”
 
-"Do you think he understands what he has done?"
+“Do you think he understands what he has done?”
 
 Adamas looked towards the eastern ridge.
 
-"I think he understands enough to avoid looking back."
+“I think he understands enough to avoid looking back.”
 
 Lyra folded her arms against the wind.
 
-"We could search for him."
+“We could search for him.”
 
-"We could."
+“We could.”
 
-"Would we find him?"
+“Would we find him?”
 
-"Perhaps."
+“Perhaps.”
 
-"Would he come home?"
+“Would he come home?”
 
 Adamas did not answer.
 
@@ -1135,11 +1086,11 @@ The sky above the valley had turned the colour of slate. A line of cloud moved o
 
 Lyra looked down towards the grave on the ridge.
 
-"Avel would have wanted him to come home."
+“Avel would have wanted him to come home.”
 
-"I know."
+“I know.”
 
-"And Kaelen may never believe that."
+“And Kaelen may never believe that.”
 
 Adamas watched the lights in the east.
 
