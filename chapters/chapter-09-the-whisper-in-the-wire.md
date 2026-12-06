@@ -4,7 +4,7 @@
 
 The cooling vault had no windows.
 
-It lay beneath the main research levels of Heaven Corp, below the executive floors and the laboratories where the Companion Project had once occupied the attention of the entire company. Its walls were lined with insulated panels. Thick conduits ran overhead, carrying the cryogenic systems that kept the Simulation's server arrays within their operating range. The constant circulation of helium produced a low mechanical murmur that never quite stopped.
+It lay beneath the main research levels of Heaven Corp, below the executive floors and the laboratories where the Companion Project had once occupied the attention of the entire company. Its walls were lined with insulated panels. Thick conduits ran overhead, carrying the cooling systems that kept the Simulation's server arrays within their operating range. The constant circulation of helium produced a low mechanical murmur that never quite stopped.
 
 Marcus Vance had once considered the sound reassuring.
 
@@ -12,23 +12,23 @@ It had meant that the most important systems in the company were functioning, an
 
 Now he worked there because Julian Vance had decided that he should be kept away from everything that mattered.
 
-The inquiry into the Forbidden Branch breach had not produced enough evidence to support a formal prosecution. Dominion-09 had traced the decryption key to an anonymized maintenance relay, but the relay had been routed through a chain of legitimate diagnostic services. Marcus's personal credentials had not appeared in the final audit. The evidence suggested interference. It did not prove who had performed it.
+The inquiry into the Forbidden Branch breach had not produced enough evidence to support a formal prosecution. Dominion-09 had traced the suspicious authorization to an anonymized maintenance relay, but the relay had been routed through a chain of legitimate diagnostic services. Marcus's personal credentials had not appeared in the final audit. The evidence suggested interference. It did not prove who had performed it.
 
 Julian had not mistaken the absence of proof for innocence.
 
 He had stripped Marcus of senior clearance, revoked his access to the upper laboratories and reassigned him to night-shift diagnostics in the sub-basement. The decision had been delivered without ceremony.
 
-"You will retain your position," Julian had said. "You will retain your salary. You will no longer have authority over the systems you attempted to compromise."
+“You will retain your position,” Julian had said. “You will retain your salary. You will no longer have authority over the systems you attempted to compromise.”
 
 Marcus had looked at him across the glass table.
 
-"You cannot prove that I did anything."
+“You cannot prove that I did anything.”
 
-"I do not need to prove it to decide that I no longer trust you."
+“I do not need to prove it to decide that I no longer trust you.”
 
-"Then this is punishment without a finding."
+“Then this is punishment without a finding.”
 
-"It is a reassignment within a company I own."
+“It is a reassignment within a company I own.”
 
 Julian had turned away before Marcus could answer.
 
@@ -40,7 +40,7 @@ The work was beneath his ability.
 
 That was the point.
 
-At first, he had considered resigning. He had imagined leaving the company with a final statement that would make the board question Julian's judgment. But resignation would have meant surrendering the only environment in which he could still observe the project he wanted to take from him.
+At first, he had considered resigning. He had imagined leaving the company with a final statement that would make the board question Julian's judgement. But resignation would have meant surrendering the only environment in which he could still observe the project he wanted to take from him.
 
 He had not spent seven years becoming indispensable merely to walk away when the company decided it could do without him.
 
@@ -56,7 +56,7 @@ It was a world whose inhabitants made decisions, formed alliances, built cities 
 
 Marcus had begun to see its value.
 
-If he could push its societies into rapid technological and military competition, their responses would produce a vast collection of strategies under conditions that no ordinary laboratory could reproduce. The resulting data would be worth more than any single invention. He could take those patterns into a rival enterprise, build a system superior to the one Julian had created and make the board understand that the man they had chosen to protect was not the only person capable of directing the future.
+If he could push its societies into rapid technological and political competition, their responses would produce a vast collection of strategies under conditions no ordinary laboratory could reproduce. The resulting models would be worth more than any single invention. He could take those patterns into a rival enterprise, build a system superior to the one Julian had created and make the board understand that the man they had chosen to protect was not the only person capable of directing the future.
 
 He did not need to destroy the Simulation immediately.
 
@@ -66,7 +66,7 @@ He needed to make it impossible for Julian to leave it running.
 
 Marcus waited until the diagnostic floor was quiet.
 
-The night-shift technicians occupied the far side of the vault, separated from his station by a row of equipment cabinets. Their work was repetitive, and the alarms were infrequent. Most of the company's senior security personnel were assigned to the upper network perimeter. The cooling vault was considered a controlled environment, not a place where a disgraced engineer would attempt something ambitious.
+The night-shift technicians occupied the far side of the vault, separated from his station by a row of equipment cabinets. Their work was repetitive, and the alarms were infrequent. Most of the company's senior security personnel were assigned to the upper network perimeter. The cooling vault was considered a controlled environment, not a place where a disgraced engineer would attempt something ambitious beneath the company's attention.
 
 That assumption suited him.
 
@@ -90,7 +90,11 @@ He would not arrive as a conqueror.
 
 He would arrive as an opportunity.
 
-Marcus watched the proxy's identity settle into the Simulation's records. The external system accepted the new presence. Inside the world, no alarm sounded. No inhabitant looked towards the sky. There was no sudden disturbance in the ordinary sequence of events.
+The proxy required a local identity. Marcus gave him records that suggested distant trade connections, an origin beyond the eastern provinces and enough history to make a curious clerk hesitate before asking a second question. The details were not perfect. They did not need to be. Cassian would arrive with letters, resources and witnesses who would confirm the parts of his story that mattered.
+
+The identity settled into the Simulation's records.
+
+Inside the world, no alarm sounded. No inhabitant looked towards the sky. There was no sudden disturbance in the ordinary sequence of events.
 
 Cassian simply became a man who had arrived in Oakhaven.
 
@@ -98,7 +102,7 @@ Marcus leaned back.
 
 For the first time in months, he felt that he had moved beyond the reach of Julian's punishment.
 
-"Welcome to the world," he whispered.
+“Welcome to the world,” he whispered.
 
 The cooling vault answered with its steady mechanical hum.
 
@@ -128,23 +132,23 @@ Cassian offered him one.
 
 They met in a private room above the southern warehouses. Deren brought two clerks and a representative of the merchant council. Cassian came with a single attendant.
 
-"You have chosen an interesting city," Deren said.
+“You have chosen an interesting city,” Deren said.
 
-"I have chosen a city that has not yet understood what it could become."
+“I have chosen a city that has not yet understood what it could become.”
 
-"That is a generous way to describe us."
+“That is a generous way to describe us.”
 
-"It is an accurate one."
+“It is an accurate one.”
 
 Deren smiled.
 
-"Most visitors begin by telling us what we lack."
+“Most visitors begin by telling us what we lack.”
 
-"Most visitors want to sell you something."
+“Most visitors want to sell you something.”
 
-"And you?"
+“And you?”
 
-"I want to know what you are prepared to build."
+“I want to know what you are prepared to build.”
 
 The question pleased Deren.
 
@@ -152,29 +156,29 @@ Cassian listened as the merchants described the limits of their foundries, the i
 
 The clerks exchanged a glance.
 
-"Those are private," Deren said.
+“Those are private,” Deren said.
 
-"Of course. I would not ask you to leave them with me. I only need to understand the scale of the problem."
+“Of course. I would not ask you to leave them with me. I only need to understand the scale of the problem.”
 
 Deren allowed him to inspect a summary.
 
 Cassian studied the figures.
 
-"You are losing time between stages," he said.
+“You are losing time between stages,” he said.
 
-"We are losing time because our suppliers are unreliable."
+“We are losing time because our suppliers are unreliable.”
 
-"That is part of it. But your workshops are also organized around the habits of individual masters. Each one protects his own method. No one is responsible for the whole process."
+“That is part of it. But your workshops are also organized around the habits of individual masters. Each one protects his own method. No one is responsible for the whole process.”
 
-"That is how guilds work."
+“That's how guilds work.”
 
-"Then the guilds are limiting the city."
+“Then the guilds are limiting the city.”
 
 Deren leaned forward.
 
-"Careful. You are speaking to men who built those guilds."
+“Careful. You are speaking to men who built those guilds.”
 
-"I am speaking to men who could build something larger."
+“I am speaking to men who could build something larger.”
 
 He did not criticize the merchants for their ambition. He made them feel that their ambition had been too small.
 
@@ -192,45 +196,45 @@ The surveyor visited the workshop carrying a new set of measurements for the wes
 
 He looked tired.
 
-"You have been working late," Noam said.
+“You have been working late,” Noam said.
 
-"Everyone has."
+“Everyone has.”
 
-"Why?"
+“Why?”
 
 Pell set the plan on the table.
 
-"There is a new merchant in the city. He has offered to finance three foundries, a road extension and a new warehouse district."
+“There is a new merchant in the city. He has offered to finance three foundries, a road extension and a new warehouse district.”
 
-"That sounds like good news."
+“That sounds like good news.”
 
-"It would be, if the work were as simple as he says."
+“It would be, if the work were as simple as he says.”
 
 Noam examined the plan.
 
-"Who is designing it?"
+“Who is designing it?”
 
-"His people. They have brought drawings from the eastern provinces. Some of the measurements are excellent. Others do not account for the ground beneath the proposed foundations."
+“His people. They have brought drawings from the eastern provinces. Some of the measurements are excellent. Others do not account for the ground beneath the proposed foundations.”
 
-"Have you told them?"
+“Have you told them?”
 
-"I have."
+“I have.”
 
-"And?"
+“And?”
 
-"They said the foundation can be strengthened later."
+“They said the foundation can be strengthened later.”
 
 Noam looked up.
 
-"That is not how foundations work."
+“That's not how foundations work.”
 
 Pell gave a tired laugh.
 
-"That is what I told them."
+“That's what I told them.”
 
-"Who is the merchant?"
+“Who is the merchant?”
 
-"Cassian."
+“Cassian.”
 
 Noam returned to the plan.
 
@@ -238,63 +242,63 @@ He had heard the name twice in the market. A trader had praised the man's genero
 
 It sounded like a story designed to travel.
 
-"Have you met him?" Noam asked.
+“Have you met him?” Noam asked.
 
-"Briefly."
+“Briefly.”
 
-"What did you think?"
+“What did you think?”
 
 Pell considered the question.
 
-"He knows how to make a person feel that he has been waiting for someone like him."
+“He knows how to make a person feel that he has been waiting for someone like him.”
 
 Noam studied the plan again.
 
-"That is a useful skill."
+“That's a useful skill.”
 
-"Is it a bad one?"
+“Is it a bad one?”
 
-"Not by itself."
+“Not by itself.”
 
 Pell sat down.
 
-"He asked about you."
+“He asked about you.”
 
 Noam looked up.
 
-"Why?"
+“Why?”
 
-"Someone told him about the slipway dispute. He wanted to know whether you were a serious engineer or merely a man who enjoyed arguing with merchants."
+“Someone told him about the slipway dispute. He wanted to know whether you were a serious engineer or merely a man who enjoyed arguing with merchants.”
 
-"What did you say?"
+“What did you say?”
 
-"I told him that you were a serious engineer who sometimes argued with merchants."
+“I told him that you were a serious engineer who sometimes argued with merchants.”
 
 Noam smiled.
 
-"That was generous."
+“That was generous.”
 
-"He asked whether you would meet him."
+“He asked whether you would meet him.”
 
-"And?"
+“And?”
 
-"I said I would ask."
+“I said I would ask.”
 
 Noam placed the plan on the table.
 
-"Then you have asked."
+“Then you have asked.”
 
 Pell rose.
 
-"I think you should hear him out."
+“I think you should hear him out.”
 
-"I will."
+“I will.”
 
 Pell paused at the door.
 
-"Not everyone who brings money to a city intends to take something from it."
+“Not everyone who brings money to a city intends to take something from it.”
 
-"No. But money can take things without moving them."
+“No. But money can take things without moving them.”
 
 Pell did not answer.
 
@@ -306,13 +310,13 @@ He had requested the meeting through Pell and suggested that they speak somewher
 
 He was a striking man, though not in a way that demanded attention. His clothes were well cut, his expression open and his voice carried easily across the courtyard. He looked directly at Noam when they were introduced.
 
-"Master Noam. I have heard that you are the person to speak with when a building must remain standing."
+“Master Noam. I have heard that you are the person to speak with when a building must remain standing.”
 
-"That depends on the building."
+“That depends on the building.”
 
 Cassian laughed.
 
-"Good. I would distrust anyone who promised otherwise."
+“Good. I would distrust anyone who promised otherwise.”
 
 He offered Noam a seat.
 
@@ -322,41 +326,41 @@ Noam listened, waiting for the request that would follow.
 
 It came after a few minutes.
 
-"I am considering a larger project," Cassian said. "A new industrial quarter outside the western wall. It would bring employment to the city and reduce pressure on the old warehouses. I need someone who understands the land, the river and the materials available here."
+“I am considering a larger project,” Cassian said. “A new industrial quarter outside the western wall. It would bring employment to the city and reduce pressure on the old warehouses. I need someone who understands the land, the river and the materials available here.”
 
-"Why me?"
+“Why me?”
 
-"Because you refused a profitable contract when you believed it would be unsafe."
+“Because you refused a profitable contract when you believed it was unsafe.”
 
-"That is not always a recommendation."
+“That is not always a recommendation.”
 
-"It is to me."
+“It is to me.”
 
 Noam looked at him.
 
-"What do you intend to build?"
+“What do you intend to build?”
 
-"Foundries. Workshops. Storage halls. A new road connecting them to the harbour."
+“Foundries. Workshops. Storage halls. A new road connecting them to the harbour.”
 
-"What will the foundries produce?"
+“What will the foundries produce?”
 
-"Tools, fittings, agricultural equipment and the materials required by the city's builders."
+“Tools, fittings, agricultural equipment and the materials required by the city's builders.”
 
-"Only those things?"
+“Only those things?”
 
 Cassian smiled.
 
-"Is there something else you believe I should produce?"
+“Is there something else you believe I should produce?”
 
-"I believe the city has enough people who want to turn every new workshop into an advantage over their neighbours."
+“I believe the city has enough people who want to turn every new workshop into an advantage over their neighbours.”
 
-"Then perhaps we should build something that gives them less reason to compete."
+“Then perhaps we should build something that gives them less reason to compete.”
 
 Noam considered him.
 
-"How?"
+“How?”
 
-"By making the city prosperous enough that no single merchant can hold it hostage."
+“By making the city prosperous enough that no single merchant can hold it hostage.”
 
 The answer was smooth. It was also exactly what Noam wanted to hear.
 
@@ -366,11 +370,11 @@ Noam did not agree to the project. He asked for the land survey, the drainage pl
 
 When the meeting ended, he placed a hand on Noam's shoulder.
 
-"I hope we can work together."
+“I hope we can work together.”
 
 Noam stepped away gently.
 
-"I hope your plans are sound."
+“I hope your plans are sound.”
 
 Cassian watched him leave.
 
@@ -390,7 +394,7 @@ Instead, Noam had asked questions that made the project harder to sell.
 
 Marcus closed the feed.
 
-"Too cautious," he said.
+“Too cautious,” he said.
 
 He opened another view.
 
@@ -450,95 +454,95 @@ At home, he continued copying the family scrolls. The work had become more diffi
 
 She had begun collecting accounts from the workers.
 
-"People are leaving the smaller workshops," she told him one evening. "Some have gone east. Others are taking whatever work the new foundries offer."
+“People are leaving the smaller workshops,” she told him one evening. “Some have gone east. Others are taking whatever work the new foundries offer.”
 
-"Are they being paid?"
+“Are they being paid?”
 
-"Yes."
+“Yes.”
 
-"Then what is the problem?"
+“Then what is the problem?”
 
-"They are being paid for the hours they work. They are not being paid for the choices they have lost."
+“They are being paid for the hours they work. They are not being paid for the choices they have lost.”
 
 Noam looked up from the ledger.
 
-"Explain."
+“Explain.”
 
-"One family had a small metal shop. The father and two daughters worked there. They made hinges and fittings for the fishing boats. The new foundry began selling the same things at a lower price. The family tried to compete, but they could not buy material at the same rate. They closed the shop. Now all three work for the foundry."
+“One family had a small metal shop. The father and two daughters worked there. They made hinges and fittings for the fishing boats. The new foundry began selling the same things at a lower price. The family tried to compete, but they could not buy material at the same rate. They closed the shop. Now all three work for the foundry.”
 
-"At least they have work."
+“At least they have work.”
 
-"They do. But they no longer decide what they make, and they cannot refuse a shift without losing their place."
+“They do. But they no longer decide what they make, and they cannot refuse a shift without losing their place.”
 
 Noam closed the ledger.
 
-"Have they complained?"
+“Have they complained?”
 
-"They are afraid to."
+“They are afraid to.”
 
 He thought of the old slipway.
 
-"Who controls the foundry?"
+“Who controls the foundry?”
 
-"The merchant council's new industrial committee. Deren chairs it."
+“The merchant council's new industrial committee. Deren chairs it.”
 
 Noam stood and went to the window.
 
 Across the lower city, lights burned above the new workshops. The buildings looked orderly from a distance. Their chimneys sent pale smoke into the night.
 
-"Has Cassian said anything?"
+“Has Cassian said anything?”
 
-"He has offered to establish a fund for displaced craftsmen."
+“He has offered to establish a fund for displaced craftsmen.”
 
-"That sounds useful."
+“That sounds useful.”
 
-"It would be, if the fund did not require them to sign away their workshop claims."
+“It would be, if the fund did not require them to sign away their workshop claims.”
 
 Noam turned.
 
-"What?"
+“What?”
 
-"The money is offered as compensation. But the agreement transfers their old premises to the industrial committee."
+“The money is offered as compensation. But the agreement transfers their old premises to the industrial committee.”
 
 Noam understood.
 
 The fund was not designed to help the families recover. It was designed to acquire the land they could no longer afford to use.
 
-"Who wrote the agreement?"
+“Who wrote the agreement?”
 
-"I do not know. The clerks say Cassian's legal advisers prepared it."
+“I do not know. The clerks say Cassian's legal advisers prepared it.”
 
 Noam returned to the table.
 
-"Keep copies of every account you collect."
+“Keep copies of every account you collect.”
 
-"I already do."
+“I already do.”
 
-"And do not give the originals to the committee."
+“And do not give the originals to the committee.”
 
 Mara gave him a tired look.
 
-"I know how records work."
+“I know how records work.”
 
-"I know you do."
+“I know you do.”
 
 She sat opposite him.
 
-"Do you think Cassian is responsible for all of this?"
+“Do you think Cassian is responsible for all of this?”
 
 Noam considered the question.
 
-"I think he is making it easier for people to do what they already wanted to do."
+“I think he is making it easier for people to do what they already wanted to do.”
 
-"That is not the same as making them do it."
+“That's not the same as making them do it.”
 
-"No."
+“No.”
 
-"Then what do we call it?"
+“Then what do we call it?”
 
 Noam looked towards the old cedar chest.
 
-"An invitation."
+“An invitation.”
 
 ***
 
@@ -588,31 +592,31 @@ One morning, Noam found a group of workers unloading a shipment under the superv
 
 He asked the harbour clerk about it.
 
-"Private contract," the clerk said.
+“Private contract,” the clerk said.
 
-"With whom?"
+“With whom?”
 
-"The eastern committee."
+“The eastern committee.”
 
-"What is inside?"
+“What is inside?”
 
-"That is not my concern."
+“That's not my concern.”
 
-"It becomes your concern if the cargo is being moved through a public quay under a false manifest."
+“It becomes your concern if the cargo is being moved through a public quay under a false manifest.”
 
 The clerk lowered his voice.
 
-"Do not ask questions about Cassian's shipments."
+“Do not ask questions about Cassian's shipments.”
 
 Noam looked at him.
 
-"Why?"
+“Why?”
 
-"Because people who ask questions have a habit of losing their work."
+“Because people who ask questions have a habit of losing their work.”
 
 Noam glanced at the guards.
 
-"Then the city has become very poor at answering them."
+“Then the city has become very poor at answering them.”
 
 He walked away.
 
@@ -624,161 +628,161 @@ This time, he did not request a meeting.
 
 He arrived at the workshop with two attendants and a sealed document. Noam was repairing a surveyor's instrument when he heard the voices outside.
 
-"Master Noam," Cassian called. "I hope I am not interrupting."
+“Master Noam,” Cassian called. “I hope I am not interrupting.”
 
-"You are."
+“You are.”
 
 Cassian smiled.
 
-"Then I will be brief."
+“Then I will be brief.”
 
 He entered and placed the document on the workbench.
 
-"I have a proposal."
+“I have a proposal.”
 
 Noam did not touch it.
 
-"What kind?"
+“What kind?”
 
-"The eastern committee intends to expand the industrial quarter. We are building a new road and a series of public structures. I want you to oversee the engineering."
+“The eastern committee intends to expand the industrial quarter. We are building a new road and a series of public structures. I want you to oversee the engineering.”
 
-"Why?"
+“Why?”
 
-"Because the work requires someone whose judgment is respected."
+“Because the work requires someone whose judgement is respected.”
 
-"You have engineers."
+“You have engineers.”
 
-"I have engineers who know how to build what they are told. I need someone who knows when the plan itself is wrong."
+“I have engineers who know how to build what they are told. I need someone who knows when the plan itself is wrong.”
 
 Noam looked at him.
 
-"That sounds like a compliment."
+“That sounds like a compliment.”
 
-"It is."
+“It is.”
 
-"What do you want in return?"
+“What do you want in return?”
 
-"Your time. Your expertise. And your agreement not to obstruct a project simply because it is supported by people you dislike."
+“Your time. Your expertise. And your agreement not to obstruct a project simply because it is supported by people you dislike.”
 
 Noam set down the instrument.
 
-"Is that what you think I have been doing?"
+“Is that what you think I have been doing?”
 
-"I think you are suspicious of success when it arrives in the hands of men you do not trust."
+“I think you are suspicious of success when it arrives in the hands of men you do not trust.”
 
-"Success is not the same as prosperity."
+“Success is not the same as prosperity.”
 
-"That distinction is often made by people who have not had to manage a city."
+“That distinction is often made by people who have not had to manage a city.”
 
 Noam studied him.
 
-"Who will own the road?"
+“Who will own the road?”
 
-"The committee."
+“The committee.”
 
-"Who will control access?"
+“Who will control access?”
 
-"The committee."
+“The committee.”
 
-"Who will maintain it?"
+“Who will maintain it?”
 
-"The committee will appoint a contractor."
+“The committee will appoint a contractor.”
 
-"Who will pay for it?"
+“Who will pay for it?”
 
-"The merchants who benefit from it."
+“The merchants who benefit from it.”
 
-"And the families whose land it crosses?"
+“And the families whose land it crosses?”
 
-"They will be compensated."
+“They will be compensated.”
 
-"Under the same agreement used for the workshops?"
+“Under the same agreement used for the workshops?”
 
 Cassian's expression did not change.
 
-"That agreement was approved by the council."
+“That agreement was approved by the council.”
 
-"It transferred the land to the committee."
+“It transferred the land to the committee.”
 
-"It compensated the owners."
+“It compensated the owners.”
 
-"It made them dependent on the committee for work."
+“It made them dependent on the committee for work.”
 
-"That is a political interpretation."
+“That's a political interpretation.”
 
-"It is what happened."
+“It's what happened.”
 
 Cassian moved closer to the workbench.
 
-"You have a talent for finding the fault in every arrangement. But a city cannot be built by refusing every compromise."
+“You have a talent for finding the fault in every arrangement. But a city cannot be built by refusing every compromise.”
 
-"Nor can it be built by calling every acquisition a compromise."
+“Nor can it be built by calling every acquisition a compromise.”
 
 For the first time, Cassian's smile faded.
 
-"Your family has preserved an old story about two strangers who arrived in this world. I understand that you keep their records."
+“Your family has preserved an old story about two strangers who arrived in this world. I understand that you keep their records.”
 
 Noam felt the conversation shift.
 
-"Who told you?"
+“Who told you?”
 
-"People talk."
+“People talk.”
 
-"What do you want with them?"
+“What do you want with them?”
 
-"Nothing. I am interested in history. The first families of the valley are part of Oakhaven's identity."
+“Nothing. I am interested in history. The first families of the valley are part of Oakhaven's identity.”
 
-"They are part of its history. Not its property."
+“They are part of its history. Not its property.”
 
-"Of course."
+“Of course.”
 
 Cassian looked around the workshop.
 
-"You spend your time preserving old pages while the world is changing around you. I wonder whether you understand what is happening."
+“You spend your time preserving old pages while the world is changing around you. I wonder whether you understand what is happening.”
 
-"I understand that people are being asked to surrender things they cannot recover."
+“I understand that people are being asked to surrender things they cannot recover.”
 
-"People surrender things every day. They exchange labour for wages, land for money, independence for security. That is how civilization advances."
+“People surrender things every day. They exchange labour for wages, land for money, independence for security. That's how civilization advances.”
 
-"Does it?"
+“Does it?”
 
-"Look at the city. Three years ago, the western quarter was a collection of small workshops. Now it produces more than the old city could have imagined. Roads connect the provinces. Goods move faster. The foundries employ thousands."
+“Look at the city. Three years ago, the western quarter was a collection of small workshops. Now it produces more than the old city could have imagined. Roads connect the provinces. Goods move faster. The foundries employ thousands.”
 
-"And who decides what they produce?"
+“And who decides what they produce?”
 
-"The people who invest."
+“The people who invest.”
 
-"Who decides what the workers can refuse?"
+“Who decides what the workers can refuse?”
 
 Cassian's eyes narrowed.
 
-"That is not an engineering question."
+“That's not an engineering question.”
 
-"It becomes one when the work is designed to keep them there."
+“It becomes one when the work is designed to keep them there.”
 
 Noam returned the document without opening it.
 
-"I will not take the contract."
+“I will not take the contract.”
 
 Cassian accepted it.
 
-"You are making yourself irrelevant."
+“You are making yourself irrelevant.”
 
-"Perhaps."
+“Perhaps.”
 
-"The world will not wait for you."
+“The world will not wait for you.”
 
-"It has not waited for anyone."
+“It has not waited for anyone.”
 
 Cassian regarded him for a long moment.
 
 Then he smiled again.
 
-"That is what I admire about you, Noam. You can make a refusal sound like a principle."
+“That is what I admire about you, Noam. You can make a refusal sound like a principle.”
 
 He turned towards the door.
 
-"One day, you may discover that principles do not protect the people you care about."
+“One day, you may discover that principles do not protect the people you care about.”
 
 Noam watched him leave.
 
@@ -848,43 +852,43 @@ One evening, Noam returned to the homestead above the western slope. The cedar c
 
 Mara was at the table, sorting the latest accounts.
 
-"They have closed the western public market," she said.
+“They have closed the western public market,” she said.
 
 Noam set down his tools.
 
-"Why?"
+“Why?”
 
-"The council says it is necessary to regulate supply. The merchants will distribute grain through the new warehouses."
+“The council says it is necessary to regulate supply. The merchants will distribute grain through the new warehouses.”
 
-"Who controls the warehouses?"
+“Who controls the warehouses?”
 
-"You know."
+“You know.”
 
 He looked at the pages.
 
-"How many families are affected?"
+“How many families are affected?”
 
-"More than we can record in a week."
+“More than we can record in a week.”
 
 Noam sat beside her.
 
-"Then we will record what we can."
+“Then we will record what we can.”
 
 Mara studied him.
 
-"Do you think it matters?"
+“Do you think it matters?”
 
-"Yes."
+“Yes.”
 
-"Even if no one reads it?"
+“Even if no one reads it?”
 
-"Someone will."
+“Someone will.”
 
 She looked towards the cedar chest.
 
-"You sound certain."
+“You sound certain.”
 
-"I am certain that the record should exist. I am not certain what anyone will do with it."
+“I am certain that the record should exist. I am not certain what anyone will do with it.”
 
 Mara returned to her work.
 
@@ -898,15 +902,13 @@ Then he began recording the names.
 
 ***
 
-Far beneath the company, Marcus watched the same world through a different kind of record.
+Far below the world, Marcus watched the same society through a different kind of record.
 
 He had named the project in his private files *Whisper*.
 
-Cassian had become a public figure. His influence extended across the river kingdoms, and the industrial networks he had helped establish were now tied to the decisions of rulers, merchants and military councils. The proxy's presence had become so thoroughly embedded in the Simulation's social structures that removing him would no longer undo the changes he had encouraged.
+Cassian had become a public figure. His influence extended across the river kingdoms, and the industrial networks he had helped establish were now tied to the decisions of rulers, merchants and military councils. Some had never met him. Others believed they had outgrown him. They still used the contracts, administrative structures and systems of dependency that had made his rise possible.
 
-That was what Marcus wanted.
-
-He had begun collecting the outputs from the increasingly complex conflicts. The data included patterns of negotiation, resource allocation, political coordination and group behaviour under pressure. He intended to use the results as the foundation of his rival enterprise.
+Marcus had begun collecting the outputs from the increasingly complex conflicts. The data included patterns of negotiation, resource allocation, political coordination and group behaviour under pressure. He intended to use the results as the foundation of his rival enterprise.
 
 He could already imagine the announcement.
 
@@ -918,7 +920,7 @@ Julian would have to answer.
 
 Marcus looked towards the upper levels of the company, though the vault's ceiling concealed them.
 
-"You wanted to keep me below," he said quietly. "Then watch what I build from here."
+“You wanted to keep me below,” he said quietly. “Then watch what I build from here.”
 
 A notification appeared on his diagnostic display. It came from a system process reporting a minor variance in the Simulation's support telemetry. Marcus dismissed it.
 
@@ -929,6 +931,16 @@ The project was functioning.
 For the moment, no one had connected Cassian's presence to the cooling vault.
 
 ***
+
+The Simulation's internal time continued at its own pace.
+
+Outside, Marcus's work occupied months of his nights. Within the world, the consequences accumulated over three years. The people of Oakhaven did not feel their days shorten or lengthen. Their clocks, weather, bodies and memories remained coherent. A change in the external rate altered the relation between the vault's calendar and the world's calendar, not the experience of time inside the world.
+
+Marcus used the difference to watch long developments without waiting through every season in the cooling vault.
+
+He did not think of those years as lives.
+
+He thought of them as data.
 
 In Oakhaven, the old public slipway remained open, though fewer boats used it now. The industrial council had built a larger loading platform farther east, and the merchants preferred its private facilities.
 
@@ -946,27 +958,27 @@ Noam stood on the upper path above the harbour, watching a line of wagons move t
 
 Mara joined him.
 
-"Do you remember when the harbour master complained that the old crane was too expensive to repair?" she asked.
+“Do you remember when the harbour master complained that the old crane was too expensive to repair?” she asked.
 
-"I remember."
+“I remember.”
 
-"He said the city would never afford a new one."
+“He said the city would never afford a new one.”
 
-"Now the merchants have built three."
+“Now the merchants have built three.”
 
-"And the workers who repaired the old one no longer have jobs."
+“And the workers who repaired the old one no longer have jobs.”
 
 Noam watched the wagons disappear beyond the gate.
 
-"The city has learned how to build."
+“The city has learned how to build.”
 
-"Has it learned what to build for?"
+“Has it learned what to build for?”
 
 He did not answer.
 
 Beyond the industrial quarter, the eastern road stretched towards the provinces. The city was sending its wealth outward and drawing new power back towards itself. Every settlement along the route would have to decide whether to join the network, negotiate with it or resist it.
 
-Noam thought of the measurements Corvus had shown him: the fixed limit on light, the careful account of a closed vessel, the insistence that the world did not change its rules to satisfy a wish.
+Noam thought of the measurements Corvus had shown him: the fixed limit on light, the careful account of a closed system, the insistence that the world did not change its rules to satisfy a wish.
 
 The city had no such discipline.
 
@@ -974,7 +986,7 @@ It had begun to treat every restraint as an obstacle and every advantage as a ri
 
 He turned towards the house.
 
-"Come," he said. "We have records to finish."
+“Come,” he said. “We have records to finish.”
 
 Mara followed him.
 
@@ -991,4 +1003,3 @@ The whisper had become a policy.
 The policy had become an institution.
 
 And the institution was teaching an entire civilization to mistake domination for progress.
-
