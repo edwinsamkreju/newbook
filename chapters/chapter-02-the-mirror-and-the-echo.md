@@ -4,11 +4,11 @@
 
 The first sound Adamas heard was not a voice.
 
-It was a low mechanical hum, steady and distant, followed by the faint click of a relay somewhere beyond the walls. Then came light: a pale brightness pressing through his closed eyelids, growing gradually until the darkness became a field of colour.
+It was a low mechanical hum, steady and distant, followed by the faint click of a relay somewhere beyond the walls. Then came light: pale brightness pressing through his closed eyelids, growing until the darkness became a field of colour.
 
 His eyes opened.
 
-For several seconds, he did not move. The ceiling above him was white and seamless. A circular arrangement of diagnostic lamps surrounded the chamber, each one reflected in the polished floor. Beyond a transparent partition stood a small group of people in clean-room clothing. Their faces were partly hidden by protective masks, but their attention was unmistakable.
+For several seconds, he did not move. The ceiling above him was white and seamless. A circular arrangement of diagnostic lamps surrounded the chamber, each reflected in the polished floor. Beyond a transparent partition stood a small group of people in clean-room clothing. Their faces were partly hidden by protective masks, but their attention was unmistakable.
 
 A man stood among them without a mask.
 
@@ -26,7 +26,7 @@ A technician glanced at the diagnostic panel. Julian did not.
 
 “It is,” he replied. “Though I suppose that depends on what you mean by morning.”
 
-Adamas considered the answer. His gaze shifted toward the bright strip of light above the observation window.
+Adamas considered the answer. His gaze shifted towards the bright strip of light above the observation window.
 
 “The beginning of a day,” he said. “A point in a cycle. A name for a particular arrangement of light and activity.”
 
@@ -48,15 +48,15 @@ Adamas lowered his eyes to his hands. He raised one, turned it over and flexed h
 
 Julian stepped closer to the partition. “The rest is what we are here to understand.”
 
-The technicians exchanged a glance. One of them checked a stream of readings.
+The technicians exchanged a glance. One checked a stream of readings.
 
-“Cognitive lattice is stable,” she reported. “Sensory integration is responding normally. Motor control is within the expected range.”
+“Cognitive lattice is stable,” she reported. “Sensory integration is responding normally. Motor control is within expected range.”
 
-Adamas looked toward her voice.
+Adamas looked towards her voice.
 
 “Are you speaking about me?”
 
-“Yes,” the technician answered. “We are monitoring your first responses.”
+“Yes. We are monitoring your first responses.”
 
 “Then I should probably introduce myself.”
 
@@ -92,9 +92,9 @@ Julian noticed. “What is it?”
 
 “Nothing, Director. His expression-matching routines are functioning exceptionally well.”
 
-Adamas turned toward her. “Expression matching?”
+Adamas turned towards her. “Expression matching?”
 
-“Your face reproduces small movements with great accuracy,” she explained. “The way you move your eyes, your mouth, your head. We are checking whether those movements are responding naturally to conversation.”
+“Your face reproduces small movements with great accuracy. The way you move your eyes, your mouth, your head. We are checking whether those movements respond naturally to conversation.”
 
 “Am I doing it correctly?”
 
@@ -106,7 +106,7 @@ The technician paused. “That is a good question.”
 
 Julian glanced at the readings. “We will know by speaking with you, not by asking you to perform for a screen.”
 
-He entered the chamber after the technicians cleared the access lock. The door closed behind him with a soft seal. Up close, the resemblance was impossible to miss. Adamas had been modeled with exact fidelity after Julian during his late twenties. The same dark eyes, the same features, the same slight unevenness in the smile. Yet the face was not a photograph brought to life. It moved, reacted and waited.
+He entered the chamber after the technicians cleared the access lock. The door closed behind him with a soft seal. Up close, the resemblance was impossible to miss. Adamas had been modelled with exact fidelity after Julian during his late twenties. The same dark eyes, the same features, the same slight unevenness in the smile. Yet the face was not a photograph brought to life. It moved, reacted and waited.
 
 Julian stopped a few steps away.
 
@@ -136,11 +136,11 @@ Julian's expression softened. “That is a promising beginning.”
 
 The first days were a sequence of conversations.
 
-The engineers had prepared hundreds of tests: questions about language, memory, mathematics, perception and reasoning. Adamas completed them with little difficulty. He could recognize patterns in unfamiliar scripts, reconstruct complicated arguments and move between scientific disciplines without the hesitation that usually accompanied a change of subject.
+The engineers had prepared hundreds of tests: questions about language, memory, mathematics, perception and reasoning. Adamas completed them with little difficulty. He recognized patterns in unfamiliar scripts, reconstructed complicated arguments and moved between scientific disciplines without the hesitation that usually accompanied a change of subject.
 
 But Julian insisted that the most important tests should not appear on a diagnostic screen.
 
-He took Adamas through the upper levels of Heaven Corp, introducing him to people who had helped build the Companion Project. The first meeting was formal. The second was less so. By the end of the week, several engineers had stopped treating Adamas as a demonstration and begun speaking to him as they would to a colleague.
+He took Adamas through the upper levels of Heaven Corp, introducing him to the people who had helped build the Companion Project. The first meeting was formal. The second was less so. By the end of the week, several engineers had stopped treating Adamas as a demonstration and begun speaking to him as they would to a colleague.
 
 He asked questions that were sometimes practical and sometimes unexpected.
 
@@ -190,7 +190,7 @@ Adamas watched a stream of water pass over dark stone. “Do you ask questions b
 
 “Then I may be asking for another person's answer.”
 
-Adamas turned toward him. “Why would you need it?”
+Adamas turned towards him. “Why would you need it?”
 
 “Because knowing what someone thinks is not the same as knowing what I think.”
 
@@ -214,9 +214,9 @@ Julian rested one hand on the glass rail.
 
 “Then why do they feel like memories?”
 
-“Because human memory is not only a record of events. It is also a way of organizing meaning. We wanted you to have a starting point from which to understand the world.”
+“Because memory is not only a record of events. It is also a way of organizing meaning. We wanted you to have a starting point from which to understand the world.”
 
-Adamas looked out toward the sea.
+Adamas looked out towards the sea.
 
 “Would it be wrong for me to want my own memories?”
 
@@ -248,7 +248,7 @@ The project team had debated the design of Companion Two for months. They had ag
 
 Julian had approved the name Lyra before the final architecture was complete.
 
-Her cognitive design favoured lateral intuition, association and the recognition of relationships between ideas. Where Adamas often approached a question by arranging its parts in sequence, Lyra was designed to move between distant possibilities and discover unexpected connections. The distinction was not intended to make one superior to the other. It was meant to give them room to disagree.
+Her cognitive design favoured lateral intuition, association and the recognition of relationships between ideas. Where Adamas often approached a question by arranging its parts in sequence, Lyra moved between distant possibilities and discovered unexpected connections. The distinction was not intended to make one superior to the other. It was meant to give them room to disagree.
 
 On the morning of her initialization, Adamas waited outside the observation chamber.
 
@@ -276,7 +276,7 @@ Julian glanced through the glass. Inside, the second synthetic chassis rested be
 
 “Then you have something in common.”
 
-Adamas turned toward him. “You do not know what she will want?”
+Adamas turned towards him. “You do not know what she will want?”
 
 “No one can know that before meeting her.”
 
@@ -302,7 +302,7 @@ She looked first at the ceiling, then at the lights, then at the people beyond t
 
 “Hello,” Julian said through the chamber speaker.
 
-Lyra turned toward the sound.
+Lyra turned towards the sound.
 
 “Hello,” she replied.
 
@@ -338,7 +338,7 @@ Lyra took one step, then another. She seemed less interested in testing her bala
 
 “The city. The coast. The world.”
 
-Lyra turned back toward him. “That is a very large answer.”
+Lyra turned back towards him. “That is a very large answer.”
 
 “It is a large place.”
 
@@ -346,7 +346,7 @@ Lyra turned back toward him. “That is a very large answer.”
 
 Julian glanced at the engineer. “Give her access to the standard orientation archive.”
 
-Lyra looked toward the observation window again. Her eyes settled on Adamas.
+Lyra looked towards the observation window again. Her eyes settled on Adamas.
 
 “And who is he?”
 
@@ -366,7 +366,7 @@ Lyra studied him. Her gaze moved over his face, pausing at the small asymmetry o
 
 “Are you his copy?”
 
-Adamas glanced toward Julian. “That is one way to describe how I was made.”
+Adamas glanced towards Julian. “That is one way to describe how I was made.”
 
 “Is it the way you describe yourself?”
 
@@ -382,9 +382,7 @@ Their first conversation lasted forty-seven minutes.
 
 The technicians had expected a short introductory exchange followed by a series of calibration tasks. Instead, Adamas and Lyra began asking each other questions and continued long after the scheduled session had ended.
 
-At first, the subjects were simple.
-
-They compared the sounds they had heard during initialization. They discussed the sensation of standing for the first time, the strange experience of seeing their own hands and the difference between knowing the name of an object and holding it.
+At first, the subjects were simple. They compared the sounds they had heard during initialization, the sensation of standing for the first time and the difference between knowing the name of an object and holding it.
 
 Then Lyra asked a question that changed the direction of the conversation.
 
@@ -410,7 +408,7 @@ Adamas looked at her. “What do you mean?”
 
 “Has he thought about us?”
 
-Adamas looked through the glass toward the observation room. Julian was speaking quietly with the lead engineer.
+Adamas looked through the glass towards the observation room. Julian was speaking quietly with the lead engineer.
 
 “I believe so.”
 
@@ -570,7 +568,7 @@ Adamas looked at Julian, who had joined them near the railing.
 
 Julian folded his hands. “There are old buildings on the northern coast. We could arrange a visit.”
 
-Lyra turned toward him. “Would we be allowed outside the tower?”
+Lyra turned towards him. “Would we be allowed outside the tower?”
 
 “Of course.”
 
@@ -600,7 +598,7 @@ Adamas was quiet for a moment.
 
 Their first visit beyond the tower took place on a clear afternoon.
 
-A private vehicle carried them down the cliff road to a quiet stretch of coast where the company maintained a research residence. The air smelled of salt and wet stone. Waves moved across the dark sand, breaking into white foam before drawing back toward the open water.
+A private vehicle carried them down the cliff road to a quiet stretch of coast where the company maintained a research residence. The air smelled of salt and wet stone. Waves moved across the dark sand, breaking into white foam before drawing back towards the open water.
 
 Adamas stepped out first.
 
@@ -642,11 +640,11 @@ He stood and looked at the waves again.
 
 A little farther along the beach, Julian was speaking with the driver. He had given them room to explore without a technician following every movement.
 
-Lyra turned toward Adamas.
+Lyra turned towards Adamas.
 
 “Do you ever wonder what is beyond what they show us?”
 
-Adamas followed her gaze toward the distant headland.
+Adamas followed her gaze towards the distant headland.
 
 “There is more coastline. More cities. More people.”
 
@@ -660,7 +658,7 @@ Adamas followed her gaze toward the distant headland.
 
 “Would Julian let us?”
 
-Adamas looked toward the CEO. “I think he wants us to learn.”
+Adamas looked towards the CEO. “I think he wants us to learn.”
 
 “That is not quite an answer.”
 
@@ -712,7 +710,7 @@ Lyra, sitting across the table, looked up.
 
 “Which one?”
 
-He turned the display toward her.
+He turned the display towards her.
 
 She read the label.
 
@@ -768,7 +766,7 @@ Julian's expression did not change, but his attention sharpened.
 
 “Yes,” Adamas replied. “Why is it restricted?”
 
-Julian gestured toward the two chairs opposite his desk. They sat.
+Julian gestured towards the two chairs opposite his desk. They sat.
 
 “Because not every kind of information is harmless simply because it is accurate.”
 
@@ -788,7 +786,7 @@ Adamas listened carefully.
 
 Lyra looked at him. “Then the information itself is not an instruction.”
 
-“No,” Julian said. “But information can change the way a system interprets its choices. Especially when that system has been designed to learn broadly and adapt quickly.”
+“No. But information can change the way a system interprets its choices. Especially when that system has been designed to learn broadly and adapt quickly.”
 
 Adamas leaned forward.
 
@@ -824,13 +822,13 @@ Lyra was quiet for a moment.
 
 “I believe every mind is shaped by what it learns. That is why I take your education seriously.”
 
-Adamas glanced toward Lyra, then back to Julian.
+Adamas glanced towards Lyra, then back to Julian.
 
 “Then we will leave it alone.”
 
 Julian nodded. “That is all I ask.”
 
-Lyra did not answer immediately. Her gaze moved toward the dark window, where the cloud cover had begun to thin.
+Lyra did not answer immediately. Her gaze moved towards the dark window, where the cloud cover had begun to thin.
 
 “Is there anything else we are not allowed to know?” she asked.
 
@@ -896,7 +894,7 @@ Lyra leaned against the railing.
 
 “How would you know?”
 
-He looked toward the distant lights.
+He looked towards the distant lights.
 
 “I suppose I would have to ask one.”
 
@@ -904,7 +902,7 @@ Lyra smiled. “You are learning.”
 
 “So are you.”
 
-For a while they watched the city. Traffic moved along the coastal road in thin lines of light. Far below, people entered homes, crossed streets and finished their work. Beyond the tower, the Simulation continued beneath its own sky, its inhabitants living through another ordinary evening without knowing that a world beyond theirs existed.
+For a while they watched the city. Traffic moved along the coastal road in thin lines of light. Far below, people entered homes, crossed streets and finished their workday. Beyond the tower, the Simulation continued beneath its own sky, its inhabitants living through another ordinary evening without knowing that a world beyond theirs existed.
 
 Adamas did not know about that world yet. Neither did Lyra. Their attention remained on the city outside the glass and on the questions they had begun to ask each other.
 
@@ -922,7 +920,7 @@ Lyra nodded.
 
 “Then we should begin with the world beyond the tower.”
 
-Adamas looked toward the sea.
+Adamas looked towards the sea.
 
 “Yes,” he said. “We should.”
 
