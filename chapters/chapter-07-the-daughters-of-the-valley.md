@@ -314,7 +314,59 @@ It became one of the reasons he trusted her.
 
 They married after the next harvest.
 
-The ceremony took place in Oakhaven, not at the homestead. Neris's family brought a woven cloth marked with the old river symbols. Adamas and Lyra gave them a small cedar box containing a copy of the earliest family record. The keeper of the public hall prepared a meal, and the water guild presented the couple with a new measuring rod engraved with their names.
+The ceremony took place in Oakhaven, not at the homestead.
+
+They married after the next harvest.
+
+Their first years together were shaped less by ceremony than by work. Sethan continued copying the family records, while Neris travelled between the river settlements to compare flood measurements and inspect the channels that fed the lower fields. They often met at the observatory sheds or in the covered market, where one of them would bring a new set of records and the other would find an omission.
+
+Their work changed the water guild.
+
+Until then, its records had been organized around the holdings of established families. Neris proposed a shared ledger that included the observations of herders, small farmers and households that did not own land. The senior guild members objected. They argued that informal notes could not be trusted and that the official measurements should remain under the control of trained recorders.
+
+Neris did not dismiss their concern.
+
+“Then let us compare them,” she said. “If the herders are wrong, the measurements will show it. If they are right, we should know before the next flood.”
+
+The guild agreed to a trial.
+
+Sethan helped design a common set of symbols that could be copied by people who did not use the guild's formal notation. Neris travelled with the surveyors and taught families how to mark water levels on the old boundary stones. Some records were inaccurate. Others revealed changes that the official ledgers had missed.
+
+By the following spring, the guild had adopted the shared ledger.
+
+A senior recorder who had opposed the proposal came to Neris after the meeting.
+
+“You were right about the upper spring,” he said.
+
+“I was not right about everything.”
+
+“No. But you were right about that.”
+
+She returned to the worktable.
+
+“Then we should correct the record.”
+
+Sethan watched her write the amendment.
+
+“You could have accepted the praise.”
+
+“I did.”
+
+“You corrected it immediately.”
+
+“Accuracy is not an insult.”
+
+He smiled. “I am beginning to understand why my parents liked you.”
+
+“They liked that I corrected their scrolls.”
+
+“They did.”
+
+Neris glanced at him. “You are not going to tell me that you prefer my company because I am always right?”
+
+“No. I prefer it because you are willing to show me when I am not.”
+
+*** Neris's family brought a woven cloth marked with the old river symbols. Adamas and Lyra gave them a small cedar box containing a copy of the earliest family record. The keeper of the public hall prepared a meal, and the water guild presented the couple with a new measuring rod engraved with their names.
 
 After the ceremony, Sethan and Neris returned to the upper valley.
 
