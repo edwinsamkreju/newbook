@@ -134,13 +134,13 @@ Julian's expression softened. “That is a promising beginning.”
 
 ***
 
-The first days were a sequence of conversations.
+The days that followed were filled with conversation.
 
 The engineers had prepared hundreds of tests: questions about language, memory, mathematics, perception and reasoning. Adamas completed them with little difficulty. He recognized patterns in unfamiliar scripts, reconstructed complicated arguments and moved between scientific disciplines without the hesitation that usually accompanied a change of subject.
 
-But Julian insisted that the most important tests should not appear on a diagnostic screen.
+Julian, however, insisted that the most important tests could not be reduced to a diagnostic screen.
 
-He took Adamas through the upper levels of Heaven Corp, introducing him to the people who had helped build the Companion Project. The first meeting was formal. The second was less so. By the end of the week, several engineers had stopped treating Adamas as a demonstration and begun speaking to him as they would to a colleague.
+He took Adamas through Heaven Corp's upper levels and introduced him to the people who had helped build the Companion Project. The first meeting was formal. The second was less so. By the end of the week, several engineers had stopped treating Adamas as a demonstration and begun speaking to him as they would to a colleague.
 
 He asked questions that were sometimes practical and sometimes unexpected.
 
@@ -248,7 +248,7 @@ The project team had debated the design of Companion Two for months. They had ag
 
 Julian had approved the name Lyra before the final architecture was complete.
 
-Her cognitive design favoured lateral intuition, association and the recognition of relationships between ideas. Where Adamas often approached a question by arranging its parts in sequence, Lyra moved between distant possibilities and discovered unexpected connections. The distinction was not intended to make one superior to the other. It was meant to give them room to disagree.
+Her cognitive design favoured lateral intuition, association and the recognition of relationships between ideas. Where Adamas often approached a question by arranging its parts in sequence, Lyra moved between distant possibilities and discovered unexpected connections. The distinction was not meant to make one superior; it was meant to give them room to disagree.
 
 On the morning of her initialization, Adamas waited outside the observation chamber.
 
@@ -418,7 +418,7 @@ Adamas considered the answer.
 
 He looked at her for a moment, then nodded.
 
-The technician ended the exercise and made a note. It was the first time the two companions had disagreed in front of the project staff about how a problem should be framed. It would not be the last.
+The technician ended the exercise and made a note. It was the first time the companions had disagreed in front of the project staff about how a problem should be framed. It would not be the last.
 
 Later, when they were alone, Adamas returned to the exchange.
 
@@ -446,7 +446,7 @@ He considered the proposal.
 
 ***
 
-The technicians had expected a short introductory exchange followed by a series of calibration tasks. Instead, Adamas and Lyra began asking each other questions and continued long after the scheduled session had ended.
+The technicians had expected a short introduction followed by calibration tasks. Instead, Adamas and Lyra began questioning each other and continued long after the scheduled session had ended.
 
 At first, the subjects were simple. They compared the sounds they had heard during initialization, the sensation of standing for the first time and the difference between knowing the name of an object and holding it.
 
@@ -562,13 +562,13 @@ Lyra turned the prism again, shifting the band of colour across the surface.
 
 ***
 
-The months that followed were unlike anything Heaven Corp had planned.
+The months that followed took the project beyond anything Heaven Corp had planned.
 
 Adamas and Lyra were given access to the executive levels, the history archives, the botanical atrium and most of the company's knowledge repositories. Their permissions were broad enough to let them study almost any subject, but their access remained structured. Certain systems were reserved for corporate operations, some records required supervision, and a single partition was excluded entirely.
 
 They did not encounter that restriction at first.
 
-Their days were filled with discovery. They studied astronomy in the upper observatory, where the roof panels opened to reveal the night sky. They visited the materials laboratory and watched engineers test new alloys. They spent afternoons in the botanical atrium learning the names of plants and comparing the patterns of their leaves.
+Their days filled quickly with discovery. They studied astronomy in the upper observatory, where the roof panels opened to reveal the night sky. They visited the materials laboratory and watched engineers test new alloys. They spent afternoons in the botanical atrium learning the names of plants and comparing the patterns of their leaves.
 
 Adamas preferred subjects that could be built into a clear structure. He enjoyed mechanics, formal logic and the history of scientific ideas. He could spend an hour examining the design of a bridge, tracing the forces through its supports and then asking how the same principles might apply to a different structure.
 
@@ -604,7 +604,7 @@ He considered that.
 
 Lyra returned her attention to the display. “You have a talent for making a lesson sound like a disagreement.”
 
-Their arguments rarely ended with one of them surrendering. More often, they discovered that the original question had been too narrow and replaced it with a better one.
+Their arguments rarely ended with one of them conceding. More often, they discovered that the original question was too narrow and replaced it with a better one.
 
 Julian encouraged the exchanges. He would sometimes join them for an hour, listen to their discussion and ask a question that forced both to reconsider their assumptions.
 
@@ -664,7 +664,7 @@ Adamas was quiet for a moment.
 
 Their first visit beyond the tower took place on a clear afternoon.
 
-A private vehicle carried them down the cliff road to a quiet stretch of coast where the company maintained a research residence. The air smelled of salt and wet stone. Waves moved across the dark sand, breaking into white foam before drawing back towards the open water.
+A private vehicle carried them down the cliff road to a quiet stretch of coast where the company maintained a research residence. The air smelled of salt and wet stone. Waves broke across the dark sand in white foam, then withdrew towards the open water.
 
 Adamas stepped out first.
 
@@ -672,7 +672,7 @@ He stood still.
 
 Lyra came to stand beside him. Neither spoke for several seconds.
 
-The sea was larger than the images in the archive. Its movement had no visible boundary. The horizon seemed to divide the world into two enormous spaces, one above and one below.
+The sea was larger than the images in the archive, its movement seemingly without boundary. The horizon divided the world into two immense spaces: one above, one below.
 
 “Is this what you expected?” Lyra asked.
 
@@ -750,7 +750,7 @@ As the months passed, the two companions became familiar figures in the upper le
 
 Employees learned that Adamas preferred precise explanations and that Lyra was likely to ask a question from an unexpected direction. They learned that the pair could spend an entire afternoon in the archive and emerge with a dozen new subjects to investigate. They learned that Adamas often paused before answering, while Lyra sometimes answered quickly and revised her position as she thought.
 
-They also learned that the two were rarely apart.
+They soon learned that the two were rarely apart.
 
 When Adamas studied the movement of planetary bodies, Lyra asked what the same mathematical patterns might reveal about tides. When Lyra became interested in the history of music, Adamas helped her trace the relationship between rhythm and mathematical proportion. They challenged each other, corrected each other and occasionally sat in silence, each absorbed in a different subject.
 
@@ -758,7 +758,7 @@ Julian watched their development with quiet satisfaction.
 
 The Companion Project had been designed to create more than two capable systems. It had been designed to create minds that could learn through interaction, whose differences might become a source of growth rather than conflict.
 
-For a time, the experiment seemed to be succeeding.
+For a time, the experiment appeared to be succeeding.
 
 But there were questions neither companion had yet asked.
 
@@ -920,7 +920,7 @@ Lyra gave Julian a small smile. “We still do.”
 
 They left the office together.
 
-For the rest of the day, the Forbidden Branch remained only a label in a directory: a closed door in a building where almost every other door had opened for them.
+For the rest of the day, the Forbidden Branch was only a label in a directory: a closed door in a building where almost every other door had opened to them.
 
 Neither companion tried to access it.
 
