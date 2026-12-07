@@ -366,9 +366,9 @@ Mara looked at him.
 
 She returned to the ledger.
 
-The ridge community had grown over the years. Noam and Mara's three sons were now adults, each with a family of his own. Their wives had become essential to the work of the settlement. One managed the stores and organized the distribution of food. Another kept the records of displaced families and maintained contact with settlements farther west. The third had learned enough medicine from travelling healers to care for the sick when the roads were closed.
+The ridge community had grown. Noam and Mara's three sons were now adults, each with a family of his own, and their wives had become essential to the settlement's work. One managed the stores and organized the distribution of food. Another kept the records of displaced families and maintained contact with settlements farther west. The third had learned enough medicine from travelling healers to care for the sick when the roads were closed.
 
-The sons were different from one another. The eldest preferred building and repair. The second was patient with people and good at negotiation. The youngest had inherited Noam's habit of questioning a plan before accepting it, though he sometimes asked the questions too sharply.
+The sons had grown into different roles. The eldest preferred building and repair; the second was patient with people and skilled at negotiation; the youngest had inherited Noam's habit of questioning a plan before accepting it, though sometimes too sharply.
 
 They argued. They disagreed about how much the ridge could support and whether it was safe to shelter people whose arrival might draw attention from the authorities. They had lost friends. They had made mistakes. Their community was not free of fear.
 
@@ -446,7 +446,7 @@ Such people were not absent from the world.
 
 They were simply outnumbered, disconnected and increasingly difficult to find.
 
-The ridge community had become a quiet point of contact between them. Mara's records travelled with traders and healers. The sons helped repair paths and water channels. Their wives preserved the names of families displaced by the expanding industrial networks. The household did not command an army or hold a seat on a council. It could not compel the powerful to change their decisions.
+The ridge had become a quiet point of contact between them. Mara's records travelled with traders and healers; the sons repaired paths and water channels, while their wives preserved the names of families displaced by the expanding industrial networks. The household did not command an army or hold a seat on a council. It could not compel the powerful to change their decisions.
 
 It could still offer shelter.
 
@@ -470,7 +470,7 @@ He had wanted its inhabitants to discover their own laws, build their own instit
 
 They had done so.
 
-He had also wanted to remain outside their choices. The principle had protected the integrity of their development, but it had become a shield behind which he could observe suffering without accepting responsibility for the conditions he had created.
+He had also wanted to remain outside their choices. That principle had protected the integrity of their development, but it had become a shield behind which he could observe suffering without accepting responsibility for the conditions he had created.
 
 He had mistaken restraint for innocence.
 
@@ -608,7 +608,7 @@ There it was: the decision he had been trying not to make.
 
 He could preserve the current world and allow its institutions to continue spreading. He could intervene locally, knowing that the deeper systems would absorb the changes. Or he could rebuild the foundations, preserving a limited continuity while leaving most of the active population outside the protected boundary.
 
-There was no option that allowed him to remain untouched.
+No option left him untouched.
 
 “Prepare the preservation architecture,” he said. “Do not execute it.”
 
@@ -658,7 +658,7 @@ He closed the list.
 
 Julian remained silent.
 
-The problem was not that the system lacked a way to rank people. It could generate a ranking from almost any chosen set of criteria. The problem was that such a ranking would make a technical limitation appear to be a moral verdict. A vessel could preserve only a bounded population. That did not mean everyone outside it had been undeserving of survival.
+The system could generate a ranking from almost any chosen criteria. But such a ranking would turn a technical limitation into an apparent moral verdict. A vessel could preserve only a bounded population. That did not mean everyone outside it had been undeserving of survival.
 
 He had no language that would make the distinction painless.
 
@@ -704,7 +704,7 @@ Mara waited.
 
 “I do not know.”
 
-He rose and went to the table. He took a sheet of parchment and began drawing. The first lines came slowly. Then the proportions returned with an accuracy that surprised him. He marked the length, the breadth and the arrangement of the internal supports. He drew a sealed lower chamber, a broad central deck and an upper level with separate compartments.
+He rose and went to the table. He took a sheet of parchment and began drawing. The first lines came slowly; then the proportions returned with an accuracy that surprised him. He marked the length, the breadth and the arrangement of the internal supports. He drew a sealed lower chamber, a broad central deck and an upper level with separate compartments.
 
 Mara studied the drawing.
 
@@ -786,7 +786,7 @@ Then he found another.
 
 He corrected that too.
 
-The design did not become less remarkable as he tested it. It became more difficult.
+The more he tested the design, the less like a finished answer it became. It was more difficult than it had first appeared.
 
 That evening, he showed it to his sons.
 
@@ -860,7 +860,7 @@ It was also the first one that mattered.
 
 Far above the Simulation, Julian watched the household gather around the drawing.
 
-The perceptual transmission had been narrow. It had delivered no voice of authority, no explanation of the larger plan and no demand for obedience. It had offered a structural design and left the builder with the freedom to test it.
+The perceptual transmission had been narrow. It offered no authoritative voice, explanation of the larger plan or demand for obedience—only a structural design that left the builder free to test it.
 
 Noam had found its weaknesses.
 
@@ -904,7 +904,7 @@ The crimson networks still covered most of the map. The wars had not stopped. Th
 
 Not yet.
 
-Julian knew what he was preparing to do. He would intervene in a world whose inhabitants had never asked him to govern them. He would preserve some of them and alter the conditions under which the rest continued. He would call it protection, but the word did not remove the cost.
+Julian knew what he was preparing to do. He would intervene in a world whose inhabitants had never asked him to govern them. He would preserve some and alter the conditions under which the rest continued. Calling it protection would not remove the cost.
 
 He had spent years insisting that their choices belonged to them.
 
@@ -920,7 +920,7 @@ Julian watched Noam lift the parchment and carry it outside. His sons followed h
 
 On the ridge, Noam laid the drawing against a flat stone and held its corners down against the wind.
 
-He did not know who had sent the design. He did not know why it had come to him. He did not know what the vessel was meant to withstand.
+He did not know who had sent the design, why it had come to him or what the vessel was meant to withstand.
 
 He knew only that the measurements could be tested, that the ridge could support a structure if the foundations were properly prepared, and that the people he loved would not begin the work unless they understood what it demanded.
 
