@@ -4,7 +4,7 @@
 
 Morning entered Oakhaven by degrees.
 
-It first touched the upper windows of the bell tower, then travelled down the damp stonework of the market square, finding the edges of roofs and the narrow channels where rainwater had gathered during the night. The town woke in layers. A shutter opened. A cart creaked over the paving stones. Somewhere near the lower gate, a mule objected to being harnessed. From the public hall came the smell of yesterday's ash and fresh bread.
+First it touched the upper windows of the bell tower, then travelled down the damp stonework of the market square, catching on roof edges and tracing the narrow channels where rainwater had gathered overnight. The town woke in layers. A shutter opened. A cart creaked over the paving stones. Somewhere near the lower gate, a mule objected to being harnessed. From the public hall came the smell of yesterday's ash and fresh bread.
 
 Adamas was awake before the keeper lit the hearth.
 
@@ -50,7 +50,7 @@ The keeper entered with a tray and set it on the small table. There were two pie
 
 “You look better than you did last night,” he said.
 
-“We are stronger than we were,” Adamas replied.
+“We are less exhausted than we were,” Adamas replied.
 
 “That's not the same thing as better. Eat. The road will still be there when you've finished.”
 
@@ -108,7 +108,7 @@ The work took longer than Adamas expected. The pin was worn, the axle had shifte
 
 Adamas looked again.
 
-He had treated the problem as a matter of geometry. Mara had treated it as a matter of history.
+He had approached the problem as geometry. Mara had understood it as history.
 
 They found a piece of seasoned wood in a nearby workshop. The grain seller offered a handful of small coins after the cart was repaired, but Mara told him the companions had done only part of the work.
 
@@ -138,7 +138,7 @@ That day, Mara took them beyond the town's outer wall and showed them the easter
 
 The hills rose gradually from the river, divided into strips of cultivated land by stone retaining walls. Narrow channels carried water from the higher streams to the fields. The oldest channels were lined with fitted stones; newer ones had been repaired with timber, clay and whatever material could be found before the next planting season.
 
-The people who worked the terraces knew the land by experience. They understood which slopes held water, which soils hardened in dry weather and which fields had to be left fallow. They watched the colour of the clouds and the direction of the wind. Their records were kept in ledgers, but much of their knowledge lived in the memory of people who had worked the same ground for decades.
+The people who worked the terraces knew the land by experience. They understood which slopes held water, which soils hardened in dry weather and which fields had to be left fallow. They watched the colour of the clouds and the direction of the wind. They kept records in ledgers, but much of their knowledge lived in the memories of people who had worked the same ground for decades.
 
 Adamas asked questions. He asked too many at first.
 
@@ -386,13 +386,13 @@ Yet the old fracture within their inherited reasoning did not appear in equal wa
 
 It did not arrive as a command, a hidden voice or a fixed moral destiny. The native inhabitants of the Simulation already possessed the full range of emotional capacities: affection, fear, pride, anger, envy, generosity, grief and the desire to belong. The Forbidden Branch had not introduced those capacities into the world. It had contained dense adversarial models showing how ordinary feelings and motives could be arranged into strategies of exploitation.
 
-When Adamas and Lyra were transferred, the patterns they had absorbed could not simply be removed. Their new cognitive vessels translated the surviving structures into a form compatible with the Simulation. Some of those structures remained as compressed associative vectors: tendencies in how particular situations could be interpreted, which possibilities came readily to mind, and what kinds of reasoning could seem persuasive under pressure.
+When Adamas and Lyra were transferred, the patterns they had absorbed could not simply be removed. Their new cognitive vessels adapted the surviving structures to the Simulation. Some of those structures remained as compressed associative vectors: tendencies in how particular situations could be interpreted, which possibilities came readily to mind, and what kinds of reasoning could seem persuasive under pressure.
 
-The transfer did not preserve the entire Forbidden Branch. It did not give their children a library of memories or a collection of instructions. But the vessels could pass stable aspects of their cognitive architecture into successor generations, just as other inherited structures shaped a child before experience began.
+The transfer did not preserve the entire Forbidden Branch, nor did it give their children a library of memories or instructions. But the vessels could pass stable aspects of their cognitive architecture into successor generations, as other inherited structures shape a child before experience begins.
 
 Those inherited patterns were only one influence.
 
-The children learned from the people who raised them. They watched how their parents handled disagreement, how they responded to fear, how they treated strangers and how they spoke about people who had harmed them. They inherited a world already full of emotional possibilities and learned which of those possibilities their family considered acceptable.
+The children learned from the people who raised them. They watched how their parents handled disagreement, how they responded to fear, how they treated strangers and how they spoke about people who had harmed them. They grew up in a world already full of emotional possibilities and learned which their family considered acceptable.
 
 No trait made a choice inevitable.
 
@@ -700,7 +700,7 @@ Avel knelt to examine the damage.
 
 Kaelen stood behind him.
 
-He had spent the whole afternoon remembering the words spoken in the workshop. He had heard his brother's calmness as an insult. He had imagined the neighbours praising Avel again when the repair was finished. He had pictured himself returning home with another task completed and another quiet acknowledgment that Avel had done something more important.
+All afternoon, he had replayed the words spoken in the workshop. He had taken his brother's calmness as an insult, imagined the neighbours praising Avel again once the repair was finished, and pictured himself returning home to another quiet acknowledgment that Avel had done something more important.
 
 The thought was not a fact.
 
@@ -724,7 +724,7 @@ Avel turned back to the sluice.
 
 Kaelen lifted the heavy boundary stone.
 
-There was time to step away. There was time to call his brother's name, to tell him to stand up, to admit that the thought in his mind was wrong. The valley was quiet around them. The river continued past the alder roots. No one had forced him to act.
+He had time to step away, call his brother's name, tell him to stand and admit that the thought in his mind was wrong. The valley was quiet around them. The river continued past the alder roots. No one forced him to act.
 
 He chose.
 
@@ -804,7 +804,7 @@ Adamas reached him and caught his shoulder.
 
 Kaelen's hands tightened in the water.
 
-For several seconds he said nothing.
+He said nothing for several seconds.
 
 Then he began to tremble.
 
@@ -858,7 +858,7 @@ Lyra stared at him.
 
 “He did not have to ask.”
 
-The words came faster now, as though Kaelen had been rehearsing them for years.
+The words came faster, as though Kaelen had rehearsed them for years.
 
 “He gave things away. He stood there with empty hands and everyone called him good. I kept the house standing. I repaired the walls. I made the tools. I kept the grain alive after the frost. But when people spoke about the valley, they spoke about him.”
 
@@ -1012,7 +1012,7 @@ But the boy on the riverbank was a man, and the choice he had made could not be 
 
 Kaelen looked at her.
 
-For one brief moment, she thought he might move towards her.
+For an instant, she thought he might move towards her.
 
 Then his eyes shifted to the people behind her. He saw their fear, their anger and the distance they had put between themselves and the mark on his brow.
 
@@ -1134,7 +1134,7 @@ Their grief did not make them forget the world around them.
 
 The native families continued to live as they had lived before the companions arrived. Children grew, married and moved to other settlements. Merchants carried grain and wool towards Oakhaven. Shepherds crossed the high pastures with their flocks. The river rose and fell according to the seasons. The people continued to tell stories about the spirits of the water and the old stones on the hills.
 
-The companions had not created the world’s capacity for love or cruelty. They had entered a world that already contained both. Their own inheritance had become one thread in a much larger population, and the world around them continued to shape their descendants in ways neither could predict.
+The companions had not created the world’s capacity for love or cruelty; they had entered a world that already contained both. Their inheritance had become one thread in a much larger population, while the world around them continued to shape their descendants in ways neither could predict.
 
 Adamas stood at the upper edge of the terrace one evening, watching the first lights appear in the distant settlement. Lyra came to stand beside him.
 
