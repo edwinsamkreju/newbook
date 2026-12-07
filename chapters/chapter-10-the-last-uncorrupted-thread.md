@@ -664,8 +664,6 @@ He would have to keep it visible.
 
 ***
 
-***
-
 The first dream came to Noam three nights later.
 
 He was standing on the ridge above the house. The valley below was covered by a sheet of dark water, though the river had not risen and the sky was clear. The old road ran beneath the surface. The industrial quarter was silent. Beyond it, the horizon seemed farther away than it should have been.
