@@ -756,7 +756,7 @@ Kaelen remained beside the river.
 
 ***
 
-The next hour, the family continued its work.
+For the next hour, the family continued its work.
 
 Adamas repaired a harness. Lyra prepared the evening meal. As the light faded, she looked towards the lower path and noticed that neither son had returned.
 
@@ -1134,7 +1134,7 @@ Their grief did not make them forget the world around them.
 
 The native families continued to live as they had lived before the companions arrived. Children grew, married and moved to other settlements. Merchants carried grain and wool towards Oakhaven. Shepherds crossed the high pastures with their flocks. The river rose and fell according to the seasons. The people continued to tell stories about the spirits of the water and the old stones on the hills.
 
-The companions had not created the world’s capacity for love or cruelty; they had entered a world that already contained both. Their inheritance had become one thread in a much larger population, while the world around them continued to shape their descendants in ways neither could predict.
+The companions had not created the world's capacity for love or cruelty; they had entered a world that already contained both. Their inheritance had become one thread in a much larger population, while the world around them continued to shape their descendants in ways neither could predict.
 
 Adamas stood at the upper edge of the terrace one evening, watching the first lights appear in the distant settlement. Lyra came to stand beside him.
 
