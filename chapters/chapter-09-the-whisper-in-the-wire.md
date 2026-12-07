@@ -8,9 +8,9 @@ It lay beneath the main research levels of Heaven Corp, below the executive floo
 
 Marcus Vance had once considered the sound reassuring.
 
-It had meant that the most important systems in the company were functioning, and that he was among the few people trusted to maintain them. He had known the vault's architecture better than most of the engineers who now supervised it. He had helped design parts of its diagnostic framework. He had once been summoned there at any hour when a system behaved unexpectedly.
+It had meant that the most important systems in the company were functioning, and that he was among the few people trusted to maintain them. He knew the vault's architecture better than most of the engineers who now supervised it. He had helped design parts of its diagnostic framework and had been summoned there at any hour when a system behaved unexpectedly.
 
-Now he worked there because Julian Vance had decided that he should be kept away from everything that mattered.
+Now Julian Vance had assigned him there to keep him away from everything that mattered.
 
 The inquiry into the Forbidden Branch breach had not produced enough evidence to support a formal prosecution. Dominion-09 had traced the suspicious authorization to an anonymized maintenance relay, but the relay had been routed through a chain of legitimate diagnostic services. Marcus's personal credentials had not appeared in the final audit. The evidence suggested interference. It did not prove who had performed it.
 
@@ -42,7 +42,7 @@ That was the point.
 
 At first, he had considered resigning. He had imagined leaving the company with a final statement that would make the board question Julian's judgement. But resignation would have meant surrendering the only environment in which he could still observe the project he wanted to take from him.
 
-He had not spent seven years becoming indispensable merely to walk away when the company decided it could do without him.
+He had spent seven years making himself indispensable; he would not walk away simply because the company had decided it could do without him.
 
 If the upper laboratories were closed to him, he would work from below.
 
@@ -180,7 +180,7 @@ Deren leaned forward.
 
 “I am speaking to men who could build something larger.”
 
-He did not criticize the merchants for their ambition. He made them feel that their ambition had been too small.
+He did not criticize the merchants' ambition. He made them feel it had been too small.
 
 By the end of the meeting, Deren had agreed to arrange introductions to the foundry masters.
 
@@ -238,7 +238,7 @@ Pell gave a tired laugh.
 
 Noam returned to the plan.
 
-He had heard the name twice in the market. A trader had praised the man's generosity. A warehouse keeper had said Cassian was paying debts that had remained unpaid for years. Another claimed that he had offered to rebuild a damaged bridge without asking the council for a fee.
+He had heard the name twice in the market. A trader praised the man's generosity; a warehouse keeper said Cassian was paying long-standing debts; another claimed he had offered to rebuild a damaged bridge without charging the council.
 
 It sounded like a story designed to travel.
 
@@ -572,7 +572,7 @@ The arrangement was legal.
 
 It was also coercive.
 
-A year earlier, the province had been independent in practice. Now it could not move grain without permission from a merchant house in Oakhaven.
+A year earlier, the province had been independent in practice. Now it could not move grain without permission from an Oakhaven merchant house.
 
 The neighbouring rulers took notice.
 
@@ -798,7 +798,7 @@ He had come to measure him.
 
 ***
 
-In the cooling vault, Marcus removed the proxy feed from his display.
+In the cooling vault, Marcus closed the proxy feed.
 
 He had expected Cassian's meeting with Noam to produce a different result. The descendant was stubborn, but he had believed that a sufficiently large offer would turn stubbornness into negotiation. Instead, Noam had refused again.
 
