@@ -406,8 +406,6 @@ A younger daughter, Sella, was born several seasons later. She was fascinated by
 
 The children grew up among neighbours who did not share all their family's beliefs.
 
-The children grew up among neighbours who did not share all their family's beliefs.
-
 Eren's first responsibility in the water guild came earlier than she expected. A section of the old aqueduct had begun leaking, and the senior masons disagreed about whether to replace the arch or reinforce its outer wall. Eren had followed the repair crews for years. She knew the history of the structure and had copied the measurements from three previous inspections.
 
 She asked to see the original plans.
