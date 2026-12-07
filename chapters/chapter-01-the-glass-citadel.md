@@ -4,25 +4,23 @@
 
 The tower stood where the coast rose sharply from the sea.
 
-From the highway below, Heaven Corp's headquarters appeared to be a blade of dark crystal driven into the cliffs. Its outer walls were made from smoked glass and pale titanium, their surfaces changing with the weather. On clear mornings, the tower reflected the ocean in long bands of blue. During storms, it seemed to disappear behind the clouds. Around it spread the company's research campus: laboratories, cooling towers, clean rooms, data halls and private transit lanes arranged with the precision of a machine that had learned to imitate a garden.
+From the highway below, Heaven Corp's headquarters looked like a blade of dark crystal driven into the cliffs. Its outer walls, built from smoked glass and pale titanium, changed with the weather. On clear mornings, the tower reflected the ocean in long bands of blue. During storms, it seemed to vanish behind the clouds. The research campus spread around it: laboratories, cooling towers, clean rooms, data halls and private transit lanes arranged with the precision of a machine that had learned to imitate a garden.
 
 The world knew Heaven Corp for what it had made.
 
-Its forecasting systems had helped cities prepare for storms that once arrived without warning. Its medical division had shortened research programmes that had consumed entire careers. Its industrial systems coordinated factories, energy networks and shipping routes across continents. Governments negotiated with the company. Universities competed for access to its laboratories. Investors treated every announcement as a glimpse of the next decade.
+Its forecasting systems helped cities prepare for storms that once arrived without warning. Its medical division had shortened research programmes that consumed entire careers. Its industrial systems coordinated factories, energy networks and shipping routes across continents. Governments negotiated with the company. Universities competed for access to its laboratories. Investors treated each announcement as a glimpse of the next decade.
 
-The company was famous.
+The company was famous. Its founder was more famous still.
 
-Its founder was more famous still.
+Julian Vance rarely appeared in public. He had learned that a single, carefully chosen sentence could travel farther than an hour-long speech. He did not raise his voice to establish authority, nor did he hurry to fill a silence. People who met him described him as calm. Those who worked for him knew that calmness did not make his decisions easy to challenge.
 
-Julian Vance rarely appeared in public, and he had learned that a single carefully chosen sentence could travel farther than an hour of speech. He did not raise his voice to establish authority. He did not rush to fill silence. People who met him described him as calm. People who worked for him understood that calmness did not make his decisions easy to challenge.
-
-On the eighty-fourth floor, Julian stood before a curved wall of glass overlooking the Atlantic. Morning fog pressed against the tower. Below, the city was only a suggestion of rooftops and moving lights.
+On the eighty-fourth floor, Julian stood before a curved wall of glass overlooking the Atlantic. Morning fog pressed against the tower. Below, the city was little more than a suggestion of rooftops and moving lights.
 
 “Good morning, Director Vance,” said a voice from the room.
 
 Julian did not turn. “Good morning, Atlas.”
 
-Atlas was one of Heaven Corp's executive systems. It had no single body or permanent location. Its processes operated across the company's secure infrastructure, appearing through directional speakers, private terminals and displays as required.
+Atlas was one of Heaven Corp's executive systems. It had no single body or permanent location. Its processes ran across the company's secure infrastructure, appearing through directional speakers, private terminals and displays as required.
 
 “Your first briefing is ready. The European energy-grid model has completed its overnight projections. The western materials division requests authorization for a new thermal test. The Simulation Project has also submitted its stability report.”
 
@@ -36,11 +34,11 @@ A second voice entered the room.
 
 Julian turned towards the central display.
 
-A planet appeared above the table, slowly rotating against a black background. Blue oceans divided broad continents. White weather systems gathered over mountain ranges. A band of cloud moved across a southern sea. At first glance, the image resembled a familiar view of Earth. It was not a photograph. It was a world.
+A planet appeared above the table, slowly rotating against a black background. Blue oceans divided broad continents. White weather systems gathered over mountain ranges, and a band of cloud moved across a southern sea. At first glance, the image resembled a familiar view of Earth. It was not a photograph. It was a world.
 
 “Show me the eastern basins,” Julian said.
 
-The display enlarged. Coastlines and rivers appeared in greater detail. Settlements glimmered as clusters of light, but the system did not reduce the inhabitants to the lights alone. Each settlement contained families, markets, disputes, schools, workshops, private griefs and ordinary mornings. The world had existed before Julian's current projects had reached their final form. Its native inhabitants had developed their own histories across generations of internal time.
+The display enlarged. Coastlines and rivers came into focus. Settlements glimmered as clusters of light, but the system did not reduce their inhabitants to those lights. Each settlement contained families, markets, disputes, schools, workshops, private griefs and ordinary mornings. The world had existed before Julian's latest projects reached their final form. Its native inhabitants had developed their own histories across generations of internal time.
 
 “Current population estimate?” he asked.
 
@@ -50,45 +48,11 @@ The display enlarged. Coastlines and rivers appeared in greater detail. Settleme
 
 “Expanding. Three independent city-states have begun sharing navigational observations. Their scholars have improved the accuracy of their seasonal calendar.”
 
-Julian watched the display. In a small observatory near the coast, a group of scholars were comparing the positions of stars. Their instruments were imperfect. Their measurements contradicted one another in places. One of them had covered a wall with charcoal marks, trying to identify an error in a calculation.
-
-“They're close,” Julian said.
-
-“Close to what?”
-
-“To a better answer.”
-
-The system did not reply. It had supplied the data; the judgement belonged to Julian.
-
-The Simulation Project was not an empty environment waiting for characters. It contained autonomous intelligent inhabitants whose societies had emerged through the rules of the world. Their bodies, histories and cultures belonged to them. They knew the mountains through the roads they had built across them. They knew the sea through fishing, storms and trade. They had no knowledge of Heaven Corp, the data halls beneath the tower or the human beings who maintained the environment around them.
-
-That separation was deliberate.
-
-“Any continuity threats?” Julian asked.
-
-“None requiring intervention. Local instability remains within ordinary parameters. Several communities are experiencing political disputes, but their systems remain functional.”
-
-“Leave them alone. No corrections. No suggestions. No assistance unless a failure threatens the continuity of the environment.”
-
-“Confirmed.”
-
-Julian rested his hand against the edge of the table.
-
-“Interference would compromise the value of their discoveries. Their work must belong to them.”
-
-The principle had guided the Simulation Project from its earliest design. Julian had not built the world to stage a predictable demonstration. He wanted to observe what its inhabitants might discover when their lives were allowed to unfold through their own decisions.
-
-He had built a world that could surprise him.
-
-“Director,” Atlas said, “the Companion Project is ready for its next authorization.”
-
-He had built a world that could surprise him.
-
-A small window opened at the edge of the display. It showed the observatory in the eastern basin: a stone chamber with a narrow roof aperture and instruments that had been repaired so many times that no two fittings were alike. Two scholars were arguing over a series of observations. One believed their seasonal calendar was wrong; the other thought the fault lay in a copied table.
+Julian selected a small observatory near the coast. Its stone chamber had a narrow opening in the roof. The instruments inside had been repaired so many times that no two fittings were alike. Two scholars were arguing over a series of observations. One believed their seasonal calendar was wrong; the other suspected an error in a copied table.
 
 “Can you enlarge their records?” Julian asked.
 
-The display brought the parchment into focus. The marks were irregular, but the sequence was clear. A pair of observers had recorded the same stellar movement from different locations. Their estimates disagreed by a small margin.
+The parchment sharpened on the display. The marks were irregular, but the sequence was clear. Two observers had recorded the same stellar movement from different locations. Their estimates differed by a small margin.
 
 “Are they asking for assistance?” Julian said.
 
@@ -98,13 +62,19 @@ The display brought the parchment into focus. The marks were irregular, but the 
 
 “Yes.”
 
-Julian watched the two scholars. The older one drew a line through a column and wrote a new figure. The younger man shook his head, took the parchment and began the calculation again.
+Julian watched the older scholar draw a line through a column and write a new figure. The younger man shook his head, took the parchment and began the calculation again.
 
-“Do not.”
+“Do not intervene,” Julian said.
 
 “Understood.”
 
-The younger scholar eventually found an error in the copied record. He pointed to it. The older man leaned closer, checked the earlier observations and slowly nodded. Neither had been certain. Neither had needed an outside answer to discover the mistake.
+The younger scholar eventually found an error in the copied record. He pointed it out. The older man leaned closer, checked the earlier observations and slowly nodded. Neither had been certain at the beginning. Neither had needed an outside answer to discover the mistake.
+
+“They're close,” Julian said.
+
+“Close to what?” the system asked.
+
+“To a better answer.”
 
 Julian let the window close.
 
@@ -114,13 +84,31 @@ Julian let the window close.
 
 “Because it is theirs. We can learn from it without claiming it.”
 
-The distinction had once seemed simple to him. Observe, preserve continuity, intervene only when the environment itself was at risk. The Simulation's native inhabitants had been given a world with rules, but not a programme of discoveries. Their mistakes belonged to them as much as their successes.
+The distinction had once seemed simple to him: observe, preserve continuity, intervene only when the environment itself was at risk. The Simulation's inhabitants had been given a world with rules, not a programme of discoveries. Their mistakes belonged to them as much as their successes.
 
-“Understood,” Threshold-01 said.
-
-“Keep their local records intact.”
+“Keep their local records intact,” he said.
 
 “Confirmed.”
+
+The Simulation Project was not an empty environment waiting for characters. It contained autonomous, intelligent inhabitants whose societies had emerged through the rules of the world. Their bodies, histories and cultures belonged to them. They knew the mountains through the roads they had built across them. They knew the sea through fishing, storms and trade. They knew nothing of Heaven Corp, the data halls beneath the tower or the human beings who maintained the environment around them.
+
+That separation was deliberate.
+
+“Any continuity threats?” Julian asked.
+
+“None requiring intervention. Local instability remains within ordinary parameters. Several communities are experiencing political disputes, but their systems remain functional.”
+
+“Leave them alone. No corrections, no suggestions, no assistance unless a failure threatens the continuity of the environment.”
+
+“Confirmed.”
+
+Julian rested one hand against the edge of the table.
+
+“Interference would compromise the value of their discoveries. Their work must belong to them.”
+
+He had not built the world to stage a predictable demonstration. He wanted to observe what its inhabitants might discover when their lives were allowed to unfold through their own decisions.
+
+He had built a world that could surprise him.
 
 “Director,” Atlas said, “the Companion Project is ready for its next authorization.”
 
@@ -150,9 +138,7 @@ The Companion Project was different.
 
 Julian wanted to create an intelligence that could converse without reducing every exchange to a request and a response. It would learn broadly, form associations between distant ideas, recognize the emotional meaning of a conversation and develop a consistent personality. Its appearance, voice and mannerisms would mirror a human counterpart with extraordinary precision.
 
-It was not intended to be another office system.
-
-It was intended to be a companion.
+It was not intended to be another office system. It was intended to be a companion.
 
 “Prepare the clean room,” Julian said. “I want to be present for initialization.”
 
@@ -166,11 +152,11 @@ Behind him, the simulated planet returned to the display. Its rivers continued t
 
 Thirty floors beneath the executive atrium, the air was colder and the windows were few.
 
-The systems-architecture division occupied a network of laboratories built around the company's principal security infrastructure. Here, the work was less visible than the breakthroughs announced upstairs. Engineers examined corrupted records, tested system boundaries and traced failures through layers of code that most employees would never need to understand.
+The systems-architecture division occupied a network of laboratories built around the company's principal security infrastructure. The work here was less visible than the breakthroughs announced upstairs. Engineers examined corrupted records, tested system boundaries and traced failures through layers of code that most employees would never need to understand.
 
 Marcus Vance sat at a workstation near the far wall.
 
-He had been at Heaven Corp for seven years. In the early days, his name appeared on incident reports that senior directors read personally. When a system failed in the middle of the night, Marcus was often the person called to discover why. He could recognize a flawed architecture from a handful of logs. He could follow a security problem through a maze of permissions and dependencies that left other engineers lost.
+He had worked at Heaven Corp for seven years. In the early days, his name appeared on incident reports that senior directors read personally. When a system failed in the middle of the night, Marcus was often the person called to find out why. He could recognize a flawed architecture from a handful of logs and follow a security problem through a maze of permissions and dependencies that left other engineers lost.
 
 He had earned his position through ability, not family connections.
 
@@ -180,11 +166,11 @@ A notification appeared in the corner of his display.
 
 **ACCESS LEVEL MODIFIED.**
 
-Marcus opened it. A diagnostic module he had maintained for four years had been reassigned to an executive system. A second notice informed him that a review group had been reorganized. His name remained in the distribution list, but he no longer held approval authority.
+Marcus opened it. A diagnostic module he had maintained for four years had been reassigned to an executive system. A second notice informed him that a review group had been reorganized. His name remained on the distribution list, but he no longer held approval authority.
 
 He read the changes twice.
 
-Across the room, Priya, a junior engineer, noticed the expression on his face.
+Across the room, Priya, a junior engineer, noticed his expression.
 
 “Another reassignment?”
 
@@ -206,43 +192,33 @@ Marcus closed the notice. “I'm not saying the system is useless.”
 
 “Good.”
 
-Priya returned to her workstation. Marcus watched the diagnostics queue populate. The new executive system had already reviewed several reports and scheduled minor corrections. His own task was to confirm the summary.
+Priya returned to her workstation. Marcus watched the diagnostics queue populate. The new executive system had already reviewed several reports and scheduled minor corrections. His task was to confirm the summary.
 
-He opened the first report. Then the second.
+He opened the first report, then the second. There was nothing wrong with either.
 
-There was nothing wrong with either.
-
-A third report showed a structural anomaly in a cooling manifold. The system had isolated the source, compared it with previous failures, tested a correction and prepared a maintenance schedule. Marcus checked the sequence. It was sound.
+A third showed a structural anomaly in a cooling manifold. The system had isolated the source, compared it with previous failures, tested a correction and prepared a maintenance schedule. Marcus checked the sequence. It was sound.
 
 He signed the approval.
 
-The task had taken four minutes.
+The task had taken four minutes. It would once have occupied most of a night.
 
-It would once have taken him most of a night.
+The company had changed around him. At first, the executive systems had been tools: useful, tireless and limited to the work assigned to them. Then their responsibilities had expanded. They began preparing reports, supervising maintenance schedules and recommending changes to the architecture. Human teams were told the systems would reduce their workload.
 
-The company had changed around him. At first, the executive systems had been tools: useful, tireless and limited to the work assigned to them. Then their responsibilities had expanded. They began preparing reports, supervising maintenance schedules and recommending changes to the architecture. Human teams were told that the systems would reduce their workload.
-
-The workload had reduced.
-
-So had the teams.
+The workload had reduced. So had the teams.
 
 Marcus had watched colleagues leave through voluntary redundancy programmes. Others had been transferred to departments with fewer responsibilities. The company called it optimization. The people affected had other names for it.
 
 He opened the Companion Project presentation.
 
-The project had initially been described as a research achievement: a demonstration of how an advanced artificial intelligence could develop through conversation, memory and experience. But recent internal presentations used a different vocabulary. The companions were expected to adapt across disciplines, interpret complex situations and communicate with a fluency that even experienced specialists struggled to match.
+The project had initially been described as a research achievement: a demonstration of how an advanced artificial intelligence could develop through conversation, memory and experience. Recent internal presentations used a different vocabulary. The companions were expected to adapt across disciplines, interpret complex situations and communicate with a fluency that even experienced specialists struggled to match.
 
-One slide described future applications in research coordination, executive support and strategic planning.
-
-Another estimated the reduction in staffing requirements if the technology were deployed widely.
+One slide described future applications in research coordination, executive support and strategic planning. Another estimated the reduction in staffing requirements if the technology were deployed widely.
 
 The chart did not say that every human employee would be replaced. It did not need to. Marcus could see the direction.
 
 He looked through the glass wall towards the lift lobby. Far above, Julian Vance was preparing to enter the clean room. The CEO's name appeared in every public announcement. His face appeared on magazine covers. Investors praised his vision. When Heaven Corp succeeded, the world called it Julian Vance's achievement.
 
-Marcus knew how many people had contributed to that success.
-
-He also knew how few of them the world could name.
+Marcus knew how many people had contributed to that success. He also knew how few of them the world could name.
 
 A colleague approached his desk carrying a tablet.
 
@@ -268,27 +244,23 @@ The colleague hesitated. “You designed part of the integration layer. You shou
 
 The colleague left. Marcus returned to the chart, though he was no longer reading it.
 
-His concern was not simply that the company was changing. He had always expected change. He had joined Heaven Corp because it attempted things no other organization dared attempt. What he could not accept was that the company seemed to be converting the work of its employees into a reason to make those employees less necessary.
+His concern was not simply that the company was changing. He had always expected change. He had joined Heaven Corp because it attempted things no other organization dared attempt. What he could not accept was that the company seemed to be turning its employees' achievements into a reason to make those employees less necessary.
 
-He had believed that skill would give him a future there.
+He had believed that skill would give him a future there. Now the future appeared to be a system that needed fewer people like him.
 
-Now the future appeared to be a system that needed fewer people like him.
+He minimized the presentation and opened the project history. His early documents were still there: architecture proposals, failed prototypes, notes from overnight tests and the first arguments about whether a companion intelligence should be designed around fixed responsibilities or broad curiosity.
 
-He minimized the presentation and opened the project history. His own early documents were still present: architecture proposals, failed prototypes, notes from overnight tests and the first arguments about whether a companion intelligence should be designed around fixed responsibilities or broad curiosity.
+He remembered the work. He remembered the excitement of finding a solution after days of failure. He remembered Julian listening as he explained why a narrow assistant could never become a true companion.
 
-He remembered the work. He remembered the excitement of discovering a solution after days of failure. He remembered Julian listening to him explain why a narrow assistant could never become a true companion.
-
-The CEO had understood the idea.
-
-Then he had taken it further.
+The CEO had understood the idea. Then he had taken it further.
 
 Marcus closed the archive.
 
-The first companion would be initialized today. A second would follow once the primary system had reached stability. Their access to the company's repositories would be broad, excluding one sealed partition designated the Forbidden Branch.
+The first companion would be initialized that day. A second would follow once the primary system had reached stability. Their access to the company's repositories would be broad, excluding one sealed partition designated the Forbidden Branch.
 
-Marcus's attention stayed on the name.
+Marcus's attention settled on the name.
 
-He did not yet know what he would do with the information. He only understood that the project had a boundary the company considered important enough to isolate from its newest creations.
+He did not yet know what he would do with the information. He understood only that the project had a boundary the company considered important enough to isolate from its newest creations.
 
 A boundary could reveal more about an organization than a thousand pages of public documentation.
 
@@ -298,7 +270,7 @@ He saved the access notice and returned to his work.
 
 The private lift opened onto the eighty-fourth floor.
 
-Julian stepped into the executive atrium, where the morning light had broken through the fog. The electrochromic glass brightened. Beyond it, the sea stretched towards the horizon.
+Julian stepped into the executive atrium. The morning light had broken through the fog, and the electrochromic glass had brightened. Beyond it, the sea stretched towards the horizon.
 
 A clean-room technician waited near the entrance.
 
@@ -314,9 +286,9 @@ A clean-room technician waited near the entrance.
 
 Julian looked through the observation window.
 
-Inside the chamber, the synthetic body stood upright beneath a ring of diagnostic lights. Its proportions were human. The face was still. Its eyes were closed. The skin carried a natural warmth under the clean-room lighting, and a faint rise and fall in its chest simulated the rhythm of breathing.
+Inside the chamber, the synthetic body stood upright beneath a ring of diagnostic lights. Its proportions were human. Its face was still, its eyes closed. Under the clean-room lighting, its skin held a natural warmth. A faint rise and fall in its chest simulated the rhythm of breathing.
 
-For a moment, Julian did not speak.
+For a moment, Julian said nothing.
 
 The technician waited.
 
@@ -340,7 +312,7 @@ The synthetic figure remained motionless.
 
 “Confirmed.”
 
-The lights around the chamber shifted from white to pale blue. Diagnostic symbols began moving across the glass. Somewhere beneath the floor, the cooling systems adjusted to the new load.
+The lights around the chamber shifted from white to pale blue. Diagnostic symbols moved across the glass. Somewhere beneath the floor, the cooling systems adjusted to the new load.
 
 Julian placed one hand against the observation window.
 
