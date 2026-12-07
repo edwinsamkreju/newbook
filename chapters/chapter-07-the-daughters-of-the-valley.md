@@ -316,8 +316,6 @@ They married after the next harvest.
 
 The ceremony took place in Oakhaven, not at the homestead.
 
-They married after the next harvest.
-
 Their first years together were shaped less by ceremony than by work. Sethan continued copying the family records, while Neris travelled between the river settlements to compare flood measurements and inspect the channels that fed the lower fields. They often met at the observatory sheds or in the covered market, where one of them would bring a new set of records and the other would find an omission.
 
 Their work changed the water guild.
@@ -366,7 +364,9 @@ Neris glanced at him. “You are not going to tell me that you prefer my company
 
 “No. I prefer it because you are willing to show me when I am not.”
 
-***\n\nNeris's family brought a woven cloth marked with the old river symbols. Adamas and Lyra gave them a small cedar box containing a copy of the earliest family record. The keeper of the public hall prepared a meal, and the water guild presented the couple with a new measuring rod engraved with their names.
+***
+
+Neris's family brought a woven cloth marked with the old river symbols. Adamas and Lyra gave them a small cedar box containing a copy of the earliest family record. The keeper of the public hall prepared a meal, and the water guild presented the couple with a new measuring rod engraved with their names.
 
 After the ceremony, Sethan and Neris returned to the upper valley.
 
