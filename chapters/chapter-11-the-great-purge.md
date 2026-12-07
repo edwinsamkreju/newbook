@@ -14,11 +14,11 @@ The first survey took three weeks.
 
 The second took another month.
 
-Mara kept the household accounts while the work proceeded. She recorded the timber that could be spared, the tools that needed repair, the food required by the labourers and the names of families who had offered assistance. She also recorded the names of those who refused.
+Mara kept the household accounts, noting available timber, tools in need of repair, provisions for the labourers, and the families who offered assistance or refused.
 
 There were many.
 
-The valley had other concerns. The eastern rulers were assembling larger forces, and the merchant council had begun requisitioning timber for defensive works. The old public roads were being widened to carry supplies towards the border. Every settlement was expected to contribute.
+The valley had other concerns: eastern rulers were assembling larger forces, the merchant council was requisitioning timber for defensive works, and public roads were being widened to carry supplies towards the border. Every settlement was expected to contribute.
 
 When Noam requested cedar from the council's stores, the clerk laughed.
 
@@ -62,11 +62,11 @@ The vessel grew from their labour, not from a decree.
 
 The second year began with an argument over the lower frame.
 
-The design Noam had drawn in his dream included a central support that appeared to carry more weight than the outer structure. His eldest son believed the load should be distributed through a wider series of beams. The youngest insisted that the original arrangement had a purpose they had not yet understood.
+The design from Noam's dream placed more weight on a central support than on the outer structure. His eldest son wanted to distribute the load across a wider series of beams; the youngest insisted that the original arrangement served a purpose they had not yet understood.
 
 Noam listened to both.
 
-They built a reduced model with shorter timbers and tested it against a series of weights. The first arrangement twisted under pressure. The second shifted the load but created stress at the joints. Only after several trials did they find a pattern that could carry the expected weight without placing too much strain on any single part.
+They built a reduced model with shorter timbers and tested it against a series of weights. The first arrangement twisted under pressure. The second shifted the load but stressed the joints. Several trials passed before they found a pattern that could carry the expected weight without overloading any single part.
 
 The work taught them to distrust beautiful drawings.
 
@@ -134,7 +134,7 @@ They looked at each other.
 
 Noam wrote down the measurements.
 
-Over the next month, they repeated the survey at different points along the ridge. The signal appeared on some occasions and not on others. When it did appear, the sequence remained the same. It did not correspond to wind, temperature, rainfall or any movement they could detect.
+Over the next month, they repeated the survey at several points along the ridge. The signal appeared intermittently, but its sequence remained unchanged and corresponded to no detectable variation in wind, temperature, rainfall or ground movement.
 
 The youngest son proposed that it came from a distant machine.
 
@@ -598,7 +598,7 @@ At Heaven Corp, the preservation model was becoming stable.
 
 Throne-01 projected the vessel's internal layout. The lower decks contained animal habitats, provisions and environmental support. The middle deck held the people who had joined the ridge community. The upper deck contained the family quarters, the old records and the instruments used to preserve knowledge.
 
-The boundary would not be visible to the inhabitants as a field or barrier. It would be established as a continuity partition linked to the vessel's physical coordinates. When the wider Simulation underwent reconstruction, the vessel's protected state would remain isolated from the overwrite.
+The inhabitants would not see the boundary as a field or barrier. It would be a continuity partition anchored to the vessel's physical coordinates, isolating its protected state from the reconstruction of the wider Simulation.
 
 “Population continuity?” Julian asked.
 
@@ -754,7 +754,7 @@ Noam looked at the man's wife and the two children beside her.
 
 “We know.”
 
-Noam wanted to say more. He wanted to explain the measurements again, to show them the records, to ask them to trust the work. But he had promised that the vessel would not become an instrument of force.
+Noam wanted to explain the measurements again, show them the records and ask them to trust the work. But he had promised that the vessel would not become an instrument of force.
 
 He stepped aside.
 
@@ -794,7 +794,7 @@ Julian turned towards Dominion-09.
 
 Julian faced the wall again.
 
-The final execution model appeared. It showed the current environment, the preservation boundary and the revised architecture prepared for the Simulation's next phase.
+The final execution model appeared, showing the current environment, the preservation boundary and the revised architecture for the Simulation's next phase.
 
 The operation would reclaim the active substrate in a controlled sequence. The existing world would not be deleted as though it had never mattered. Its history, records and causal structures would be retained where they could support continuity and future learning. The communities and institutions that had become self-reinforcing would not remain active in their present form.
 
@@ -852,7 +852,7 @@ A confirmation field appeared.
 
 Julian rested his hands against the edge of the console.
 
-For years, he had believed that restraint meant refusing to interfere. He had watched the Simulation develop because he wanted its inhabitants to own their discoveries. But the world had not remained untouched by him. Its conditions had always been his responsibility, even when he chose not to alter them.
+For years, he had believed restraint meant refusing to interfere. He had watched the Simulation develop so its inhabitants could own their discoveries. But the world had never been untouched by him; its conditions were his responsibility even when he chose not to alter them.
 
 He had created the boundaries.
 
@@ -950,7 +950,7 @@ The world was not burning.
 
 It was being rewritten.
 
-Across the continents, the same transformation unfolded. The fortresses of the eastern rulers, the old cities of the river kingdoms and the industrial networks of Oakhaven disappeared into the expanding field of light. The roads, walls and institutions that had connected them were taken apart at the level of their underlying structure.
+The same transformation unfolded across the continents. Fortresses, river cities and Oakhaven's industrial networks disappeared into the expanding field of light. The roads, walls and institutions connecting them were dismantled at the level of their underlying structure.
 
 The flood was visible to those who lived inside the Simulation.
 
@@ -1272,7 +1272,7 @@ Noam looked at the repeated marks.
 
 He returned to the vessel and placed the new drawing beside the oldest scrolls.
 
-The family did not yet have a method for understanding what they had found. They did not know that the pattern was a remnant of the previous substrate, preserved as a trace of the world that had been reconstructed. They did not know how far it continued or what other evidence lay beneath the young valley.
+The family had no method yet for understanding the discovery. They did not know that the pattern was a remnant of the previous substrate, preserved as a trace of the reconstructed world. They did not know how far it continued or what other evidence lay beneath the young valley.
 
 They knew only that the land held a record they had not written.
 
