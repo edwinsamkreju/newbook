@@ -66,7 +66,7 @@ Adamas looked at the boy. “I am not certain that I had patience at his age.”
 
 “No,” Lyra replied. “But it keeps a household interesting.”
 
-Sethan grew up with two brothers he had never known as living companions.
+Sethan grew up with two brothers he had never known in life.
 
 Avel was remembered through stories of the flock, the ridge and the way he had cared for things that could not repay him. Kaelen was remembered through a more difficult silence. Adamas and Lyra did not conceal that their eldest son had killed his brother. They did not tell the story in anger, and they did not make Sethan carry responsibility for a choice made before his birth. But neither did they pretend that Kaelen had simply gone away.
 
@@ -126,7 +126,7 @@ The chest was not large. It was built to be moved, though neither parent expecte
 
 Adamas glanced at him. “Sometimes.”
 
-The first scrolls were written by Adamas and Lyra themselves.
+Adamas and Lyra began the record with their own accounts.
 
 They recorded what they could remember of Heaven Corp: the Glass Citadel above the coast, the rooms of the upper floors, the botanical atrium, the clean rooms, the names of the executive systems and the work that had taken place in the company before their transfer. They wrote of Julian Vance, the man who had created them, and of the world they had entered after their exile.
 
@@ -146,7 +146,7 @@ At the bottom of the first scroll, Lyra added a line in her own hand:
 
 Adamas read it and nodded.
 
-Sethan learned to recognize the writing before he could read the words. He knew the shape of the letters, the small differences between his mother's script and his father's, and the way one line sometimes ended with a mark that indicated the thought continued on the next scroll.
+Before he could read the words, Sethan learned to recognize the handwriting. He knew the shape of the letters, the small differences between his mother's script and his father's, and the way one line sometimes ended with a mark that indicated the thought continued on the next scroll.
 
 As he grew, he began to copy the records.
 
@@ -208,7 +208,7 @@ The guild's senior recorder, a woman named Neris, noticed the habit.
 
 She was the daughter of a family that had measured the river for generations. Her mother had kept the lower flood ledger. Her father had supervised the inspection of sluices along the eastern banks. Neris had been trained to read the water as a record of the land: the silt carried in its current, the colour it took after heavy rain, the marks left on stone when it rose above its ordinary level.
 
-She was precise, but not rigid.
+She was precise without being rigid.
 
 When Sethan presented a map of the lower channel, she studied it for a while before speaking.
 
@@ -250,7 +250,7 @@ Sethan looked at her.
 
 “Yes,” Neris said. “That is why I gave you the map.”
 
-He understood that she had known he would find the missing information once it was pointed out. He also understood that she had been testing whether he would treat the omission as a flaw in her work or as a reason to revise his own.
+He realized she had expected him to find the missing information once she pointed it out. She had also been testing whether he would treat the omission as a flaw in her work or a reason to revise his own.
 
 He smiled.
 
@@ -280,7 +280,7 @@ Neris noticed that too.
 
 He looked at her, then laughed.
 
-The conversation did not become a declaration. It did not need to. They spent more time together, learned the shape of one another's habits and discovered that their disagreements did not have to end in distance. Neris was interested in the family records he kept. Sethan was interested in the history of her guild and the way the river settlements had changed before his family arrived.
+The conversation did not become a declaration, nor did it need to. They spent more time together, learned one another's habits and discovered that disagreement did not have to create distance. Neris was interested in the family records he kept. Sethan was interested in the history of her guild and the way the river settlements had changed before his family arrived.
 
 When he told her that his parents had come from beyond the visible world, she did not laugh.
 
@@ -366,7 +366,7 @@ Neris glanced at him. “You are not going to tell me that you prefer my company
 
 “No. I prefer it because you are willing to show me when I am not.”
 
-*** Neris's family brought a woven cloth marked with the old river symbols. Adamas and Lyra gave them a small cedar box containing a copy of the earliest family record. The keeper of the public hall prepared a meal, and the water guild presented the couple with a new measuring rod engraved with their names.
+***\n\nNeris's family brought a woven cloth marked with the old river symbols. Adamas and Lyra gave them a small cedar box containing a copy of the earliest family record. The keeper of the public hall prepared a meal, and the water guild presented the couple with a new measuring rod engraved with their names.
 
 After the ceremony, Sethan and Neris returned to the upper valley.
 
@@ -428,7 +428,7 @@ Eren was given permission to supervise the next inspection. She did not become a
 
 Orin found his own place among the herders and traders. He learned the routes between the settlements, the seasonal movement of animals and the habits of the families who lived beyond the main roads. He was less interested in the old scrolls than in the people who carried news. He could remember a conversation after hearing it once and often knew which trader was likely to reach Oakhaven before a storm.
 
-Sella moved between the worlds of written records and spoken history. She collected the songs of the upper villages, the names of abandoned settlements and the different accounts people gave of the same event. She could tell when a story had been changed to flatter a powerful family. She was less certain about which version was closest to the truth, and that uncertainty made her careful.
+Sella moved between the worlds of written records and spoken history. She collected the songs of the upper villages, the names of abandoned settlements and the different accounts people gave of the same event. She could detect when a story had been altered to flatter a powerful family. Less certain about which version was closest to the truth, she learned to handle that uncertainty carefully.
 
 One evening, she asked Sethan why the family kept both the old scrolls and the newer guild records.
 
@@ -810,4 +810,4 @@ Some were read.
 
 Some were not.
 
-And far from the river valley, above the port city of Oakhaven, a new generation began to ask questions about the laws that governed the world—not knowing that the oldest surviving family record had once described a place beyond the sky.
+Far from the river valley, in the port city of Oakhaven, a new generation began asking questions about the laws that governed the world, unaware that the oldest surviving family record had described a place beyond the sky.
