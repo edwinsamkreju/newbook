@@ -380,8 +380,6 @@ Lyra smiled. “Then perhaps we have something to discuss.”
 
 Their first conversation lasted forty-seven minutes.
 
-Their first conversation lasted forty-seven minutes.
-
 The technicians had prepared a short sequence of orientation exercises for Lyra. The first involved identifying objects by touch while the lights were dimmed. The second asked her to reconstruct a simple pattern after a brief delay. The third presented an ordinary disagreement between two people and asked her to identify the assumptions each person had made.
 
 Lyra completed the first two quickly.
