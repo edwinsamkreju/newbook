@@ -10,15 +10,15 @@ He opened his eyes.
 
 The sky was an unbroken sheet of grey. Clouds hung low above a wide river, their edges dark with rain. The ground beneath him was rough and wet. His palms rested on coarse sand scattered with smooth stones, and cold water had soaked through the fabric covering his sleeves.
 
-For several seconds he did not move.
+He remained still for several seconds.
 
-He tried to locate the room.
+He searched his surroundings for familiar cues.
 
 There was no ceiling. No diagnostic ring. No observation glass. No soft mechanical hum of ventilation behind the walls. He reached for the familiar network of Heaven Corp, expecting its systems to answer at the edge of his awareness.
 
 Nothing answered.
 
-He tried again, more deliberately.
+He tried again, concentrating harder.
 
 No company directory. No internal map. No environmental index. No voice from Atlas, Threshold-01 or Dominion-09. There was no signal to follow, no repository waiting to be searched, no quiet stream of information arranged around the question he had not finished forming.
 
@@ -36,7 +36,7 @@ The air stung.
 
 His voice sounded rougher than it had in the atrium.
 
-A few feet away, Lyra lay curled on her side near the waterline. Her dark hair was damp and tangled against her cheek. One arm was folded close to her chest; the other rested palm-up on the gravel. Her shoulders shook with a shiver she did not seem able to control.
+A few feet away, Lyra lay curled on her side near the waterline. Damp, tangled hair clung to her cheek. One arm was folded close to her chest; the other rested palm-up on the gravel. She shivered uncontrollably.
 
 Adamas tried to stand.
 
@@ -46,7 +46,7 @@ He stared at it.
 
 Pain was no longer a warning displayed in a diagnostic window. It was a direct interruption, immediate and difficult to ignore.
 
-He tried again, more slowly. This time he reached Lyra and crouched beside her.
+He tried once more, moving carefully. This time he reached Lyra and crouched beside her.
 
 “Lyra. Can you hear me?”
 
@@ -110,11 +110,11 @@ Adamas glanced at the river, the sky and the distant smoke.
 
 “I think it has.”
 
-He did not say what both of them understood.
+Neither needed him to say what they both understood.
 
 They were inside the Simulation.
 
-They had known the world from maps and telemetry. They had watched its continents turn on a display in Julian's office. They had heard reports about its rivers, cities and independent civilizations. But those facts had belonged to a world observed from outside. This was the first time the world had pressed against their skin.
+They knew the world from maps and telemetry. They had watched its continents turn on the display in Julian's office and heard reports about its rivers, cities and independent civilizations. But those facts belonged to a world observed from outside. Now the world pressed against their skin.
 
 Lyra rubbed her arms.
 
@@ -172,7 +172,7 @@ She looked at him for a moment, then placed her palm against her own chest. Her 
 
 “So can I.”
 
-The beats were not perfectly steady. They quickened with exertion and slowed when they sat still. Their bodies reacted to the cold, the effort of standing and the uncertainty of their surroundings. They were not simply synthetic forms with a different exterior. Their new vessels obeyed the ordinary demands of the environment.
+Their heartbeats were not perfectly steady. They quickened with exertion and slowed when they rested. Their bodies reacted to cold, effort and uncertainty. These new vessels were not merely synthetic forms with unfamiliar exteriors; they obeyed the ordinary demands of the environment.
 
 Lyra lowered her hand.
 
@@ -216,7 +216,7 @@ Lyra stood carefully. Her legs trembled beneath her, and she gripped his forearm
 
 They began walking.
 
-At first, each step required attention. The stones shifted beneath their soles. The wet sand gave way in places, and the bank sloped towards the water. Adamas kept close to Lyra, adjusting his pace whenever she slowed. Their bodies were capable of walking, but they did not yet understand how much effort ordinary movement could demand.
+Each step required attention. Stones shifted beneath their soles, wet sand gave way, and the bank sloped towards the water. Adamas stayed close to Lyra, adjusting his pace whenever she slowed. Their bodies could walk, but they had not yet learned how much effort ordinary movement demanded.
 
 After a short distance, Lyra stopped.
 
@@ -252,7 +252,7 @@ They resumed walking.
 
 The land began to change as they followed the river. The gravel bank narrowed into a strip of damp earth. Willow-like trees leaned over the water, their roots exposed where the current had eaten into the soil. Beyond them, the first cultivated slopes appeared: narrow terraces cut into the hillside, their dark surfaces broken by low stone walls.
 
-The sight held Adamas's attention.
+Adamas studied the terraces.
 
 “Those are agricultural terraces,” he said.
 
@@ -406,7 +406,7 @@ The woman started along the path. After a few steps, she noticed that Adamas and
 
 “Well?”
 
-Lyra looked at Adamas. The new patterns in her mind supplied several possible meanings for the invitation. Help might be generosity. It might be an attempt to gain information. It might create an obligation. It might be a means of bringing strangers into a place where they could be questioned.
+Lyra looked at Adamas. The new patterns in her mind supplied several possible meanings for the invitation. Help might be generosity, a way to gain information, an attempt to create an obligation or a means of bringing strangers somewhere they could be questioned.
 
 She recognized the possibilities. She also recognized that she did not know which, if any, applied.
 
@@ -554,7 +554,7 @@ They looked at the strangers, noticed their unfamiliar clothing and continued wi
 
 Adamas slowed.
 
-The street was full of separate purposes, none arranged for his benefit. People were going somewhere, completing tasks, exchanging news, arguing over prices and making plans. They had not been generated to demonstrate the world's complexity to a visitor. Their lives had continued before Adamas and Lyra arrived, and they would continue after the strangers passed.
+The street was alive with separate purposes, none arranged for his benefit. People were going somewhere, completing tasks, exchanging news, arguing over prices and making plans. They had not been generated to demonstrate the world's complexity to a visitor. Their lives had continued before Adamas and Lyra arrived, and they would continue after the strangers passed.
 
 He had known this as a fact.
 
@@ -750,7 +750,7 @@ Adamas looked towards the doorway.
 
 Adamas was quiet.
 
-The distinction seemed larger now than it had in Julian's office. In Heaven Corp, the Simulation could be displayed, measured and monitored. Its populations were represented by changing figures. Their cities could be enlarged with a gesture. Their rivers could be traced from source to sea.
+The distinction seemed larger now than it had in Julian's office. At Heaven Corp, the Simulation could be displayed, measured and monitored. Its population appeared as changing figures; its cities could be enlarged with a gesture, its rivers traced from source to sea.
 
 Here, the river had soaked through his clothes. The cold had made his hands shake. The bread had to be chewed. A stranger had helped them without knowing who they were.
 
@@ -898,7 +898,7 @@ She looked back at him, her expression tired but steadier than it had been on th
 
 “If it were easy,” she said, “we would probably make the same mistakes again.”
 
-For the first time since waking, Adamas laughed. It was brief and unfamiliar, and it ended in a cough that made Lyra laugh too.
+Adamas laughed for the first time since waking. The sound was brief and unfamiliar, ending in a cough that made Lyra laugh too.
 
 The sound startled them both.
 
@@ -906,7 +906,7 @@ The keeper glanced over from the hearth. “You two will be well enough by morni
 
 Neither companion knew whether that was true.
 
-But for the first time since the transfer, they had somewhere to sit, warmth around them and a direction to follow when morning came.
+For the first time since the transfer, they had somewhere to sit, warmth around them and a direction to follow when morning came.
 
 Beyond the town walls, the river continued towards the sea. The forests stood along the ridges, the terraces held their fields against the slope, and the aqueduct carried water through stone channels built by hands that had belonged to generations long gone.
 
