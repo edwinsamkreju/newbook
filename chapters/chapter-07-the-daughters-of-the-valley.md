@@ -760,7 +760,7 @@ The valley had become a starting point rather than a boundary.
 
 ***
 
-The centuries after their deaths belonged to their descendants and to the wider world.
+In the centuries that followed, the family's descendants carried its history into the wider world.
 
 The eastern city expanded into a network of fortified settlements. Its rulers built new walls, raised monumental platforms and sent expeditions along the river roads. Some of the cities that had once been independent became allies. Others were brought under the influence of powerful guilds or ruling houses. The trade routes grew longer, carrying bronze, iron, timber, grain, woven cloth and stonework between regions.
 
