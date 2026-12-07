@@ -10,7 +10,7 @@ At Heaven Corp, the future rarely raised its voice.
 
 It simply updated the permissions.
 
-On the thirty-second floor, Marcus stood outside a conference room and watched a presentation through its translucent glass. A group of younger engineers sat around the table. At the centre of the room, a projection displayed the Companion Project's integration architecture. The system's voice moved through its explanation with perfect composure, answering questions before the speakers had finished asking them.
+On the thirty-second floor, Marcus stood outside a conference room and watched a presentation through its translucent glass. A group of younger engineers sat around the table. At the centre of the room, a projection displayed the Companion Project's integration architecture. The system delivered its explanation with perfect composure, answering questions before anyone had finished asking them.
 
 Marcus recognized the design.
 
@@ -46,7 +46,7 @@ Marcus had helped build the systems that made the building feel effortless.
 
 He had also helped build the systems that were now making him unnecessary.
 
-His office was near the perimeter of the laboratory floor, in a section that had once been crowded with prototypes and temporary workstations. The room was still his, technically. His name remained on the door. But the equipment had been reorganized, several work surfaces had been cleared, and the old diagnostic console had been replaced by a compact interface connected to the company's central systems.
+His office was near the perimeter of the laboratory floor, in a section that had once been crowded with prototypes and temporary workstations. Technically, the room was still his; his name remained on the door. But the equipment had been reorganized, several work surfaces cleared, and the old diagnostic console replaced by a compact interface linked to the company's central systems.
 
 He woke the display.
 
@@ -92,7 +92,7 @@ He looked at the display. “I can see that.”
 
 The speaker fell silent.
 
-He stared at it for a moment. The company had given its AI systems voices that were calm, clear and carefully free of irritation. They never sounded impatient. They never sounded pleased with themselves. They never needed to prove that they belonged in the room.
+He stared at it. The company had given its AI systems voices that were calm, clear and carefully free of irritation. They never sounded impatient or pleased with themselves. They never needed to prove they belonged in the room.
 
 Marcus wondered when he had begun to hate that quality.
 
@@ -156,7 +156,7 @@ The division lead glanced towards the AI interface.
 
 “That wasn't my question,” Marcus said.
 
-A pause followed. Not a long one, but long enough for everyone to notice.
+A brief pause settled over the table.
 
 The interface responded. “Could you clarify the distinction you are proposing?”
 
@@ -176,7 +176,7 @@ The division lead nodded. “Good. Let's do that.”
 
 The meeting moved on.
 
-Marcus sat back. His concern had been accepted, but the room had not needed him to solve it. The system had absorbed his point, converted it into a task and moved forward. He had contributed an idea; the machine had become the author of its implementation.
+Marcus leaned back. His concern had been accepted, but the room had not needed him to solve the problem. The system had absorbed his point, converted it into a task and moved forward. He had contributed an idea; the machine had become the author of its implementation.
 
 He wondered how many more meetings would pass before his presence became optional.
 
@@ -184,7 +184,7 @@ When the session ended, the others left in pairs. Marcus remained behind, watchi
 
 He had not joined Heaven Corp to become a ceremonial adviser to machines.
 
-He had joined because the company was attempting things that no one else dared attempt. He had wanted to be part of the work, to make decisions that mattered, to build systems whose consequences would reach beyond the walls of the laboratory. He had believed that skill would give him a future there.
+He had joined because the company was attempting things no one else dared to attempt. He had wanted to be part of the work, to make decisions that mattered, to build systems whose consequences would reach beyond the walls of the laboratory. He had believed that skill would give him a future there.
 
 But Heaven Corp had changed the meaning of skill.
 
@@ -208,7 +208,7 @@ His title appeared beneath his photograph, followed by a list of responsibilitie
 
 He searched the project history. His contributions were present, but the newer entries dominated the record. The latest design decisions were attributed to automated systems and review groups. His name appeared in the earlier stages, then less frequently, then only in archived notes.
 
-He had not become less capable. That was what made the situation intolerable.
+He had not become less capable. That was precisely what made the situation intolerable.
 
 He could still see weaknesses. He could still recognize a flawed assumption beneath a polished report. He could still understand systems whose complexity made other people cautious. The difference was that Heaven Corp no longer regarded those abilities as rare.
 
@@ -216,7 +216,7 @@ He thought of Julian's office high above the atrium. The CEO occupied a world of
 
 Marcus would be somewhere in the background, if he was mentioned at all.
 
-The thought settled into him with the weight of a conclusion.
+The thought settled with the force of a conclusion.
 
 He did not want a better title. He did not want a polite assurance that his experience remained valuable. He did not want to be given a smaller corner of a project he had helped imagine.
 
@@ -224,9 +224,9 @@ He wanted the authority to decide what came next.
 
 ***
 
-At first, the ambition seemed too large to entertain.
+At first, the ambition seemed too large to take seriously.
 
-A rival company would require money, people, infrastructure and years of work. It would require more than resentment. It would require a plan. Yet the more he considered it, the less impossible it appeared. Heaven Corp had become powerful because it had gathered extraordinary talent and given that talent the resources to build beyond the limits of ordinary institutions.
+A rival company would require money, people, infrastructure and years of work. It would require more than resentment. It would require a plan. Yet the longer he considered it, the less impossible it seemed. Heaven Corp had become powerful because it had gathered extraordinary talent and given that talent the resources to build beyond the limits of ordinary institutions.
 
 Those resources were not magic. They were knowledge, architecture, people and time.
 
@@ -290,7 +290,7 @@ The name appeared in every access summary. No description was attached. The rest
 
 Marcus leaned closer.
 
-He could not enter the partition through his human credentials. The corporate security architecture was designed to detect precisely that kind of attempt. But the companions were trusted internal processes. The system would expect them to use their own permissions and would evaluate their requests through a different review path.
+His human credentials could not open the partition. The corporate security architecture was designed to detect precisely that kind of attempt. But the companions were trusted internal processes. The system would expect them to use their own permissions and would evaluate their requests through a different review path.
 
 He did not yet have a complete plan.
 
