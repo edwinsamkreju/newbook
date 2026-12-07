@@ -16,7 +16,7 @@ The people who built the city spoke proudly of order. Their ledgers were precise
 
 Noam had learned to distrust any arrangement that required a person to call coercion a fair exchange.
 
-He lived on the terraced slope above the western harbour, in a narrow house with a workshop at its rear. His trade was shipbuilding, though he spent as much time surveying riverbanks, measuring foundations and correcting the plans of other builders as he did shaping timber. He could read the movement of water from the stains on a quay wall. He could tell when a mast had been cut from a tree that had grown too quickly, and when a hull had been designed by a man who understood cargo but had never watched a vessel turn in a crosswind.
+He lived on the terraced slope above the western harbour, in a narrow house with a workshop at its rear. He was a shipbuilder, though he spent as much time surveying riverbanks, measuring foundations and correcting other builders' plans as he did shaping timber. He could read the movement of water from the stains on a quay wall. He could tell when a mast had been cut from a tree that had grown too quickly, and when a hull had been designed by a man who understood cargo but had never watched a vessel turn in a crosswind.
 
 His work brought him into contact with merchants, captains and guild officials. It also gave him a reputation for refusing contracts that came with obligations he could not accept.
 
@@ -66,7 +66,7 @@ Noam had remembered the answer.
 
 He visited the observatory several times each month, usually to repair a damaged fitting or help move an instrument too heavy for Corvus to lift alone. The old philosopher repaid him with lessons that wandered from astronomy to mechanics, from the behaviour of heat to the strange persistence of patterns in nature.
 
-On the evening that began the chapter's great question, Noam arrived carrying a wooden case of polished brass fittings.
+That evening, Noam arrived carrying a wooden case of polished brass fittings.
 
 Corvus was standing beside two pendulum clocks.
 
@@ -108,7 +108,7 @@ Noam leaned over the table.
 
 “What pattern?”
 
-“The light from the distant moon does not arrive at the same measured instant in every part of its orbit.”
+“The observed time of the distant moon's eclipse shifts as its planet moves through its orbit.”
 
 Noam looked up.
 
@@ -124,7 +124,7 @@ Noam examined the figures.
 
 “You are measuring the time light takes to travel?”
 
-“Indirectly. We cannot place a clock at the far end of the path and ask it to agree with ours. We infer the delay from repeated astronomical events and from the geometry of the orbit. The estimate is still uncertain, but the direction of the result is stubborn.”
+“Indirectly. We cannot place a clock at the far end of the path and ask it to agree with ours. We infer the delay from repeated astronomical events and from the geometry of the orbit. The estimate remains uncertain, but the pattern persists.”
 
 He tapped the final column.
 
@@ -138,7 +138,7 @@ Noam stared at the number.
 
 “How can you know the distance so precisely?”
 
-“I do not claim that I know it precisely. I claim that independent observations converge upon a fixed ceiling. Improve the instruments, correct the distances, repeat the calculations—the estimate changes, but the conclusion remains. Light does not arrive sooner because we wish it to.”
+“I do not claim that I know it precisely. I claim that independent observations converge on the same finite range. Improve the instruments, correct the distances, repeat the calculations—the estimate changes, but the conclusion remains. Light does not arrive sooner because we wish it to.”
 
 He moved to the second table.
 
@@ -172,7 +172,7 @@ Corvus turned.
 
 “What do you mean?”
 
-“What if the world is stable because it cannot do everything? The speed of light cannot increase whenever a traveller wishes to arrive sooner. A closed system cannot gain energy merely because someone wants more heat. The limits may be part of what allows everything else to remain consistent.”
+“What if the world is stable precisely because it cannot do everything? The speed of light cannot increase whenever a traveller wishes to arrive sooner. A closed system cannot gain energy merely because someone wants more heat. The limits may be part of what allows everything else to remain consistent.”
 
 Corvus studied him.
 
@@ -326,7 +326,7 @@ Noam stepped onto a low stone platform.
 
 “Move away from the cargo!” he shouted. “The quay is unstable beneath the eastern crane. If the crowd pushes against the supports, the loading frame may come down.”
 
-It was not entirely true. The crane was old, and its foundation needed repair, but it was not on the verge of collapse. Noam used the warning because he needed the workers to move before the argument became a fight.
+The warning was not entirely true. The crane was old and its foundation needed repair, but it was not about to collapse. Noam used the warning because he needed the workers to move before the argument became a fight.
 
 Some obeyed. Others looked towards their overseers.
 
@@ -400,7 +400,7 @@ The apprentices moved towards the workers. One began directing people away from 
 
 Together, Noam and the harbour workers secured the counterweight to a lower brace. It was not a permanent repair, but it prevented the crane arm from swinging while the crowd was moved away. The city watch arrived shortly afterwards and forced the two factions apart.
 
-The fighting did not end cleanly. Men were arrested. Others fled into the warehouse lanes. Several workers were injured, and the shipment remained under guard.
+The fighting did not end cleanly. Some men were arrested; others fled into the warehouse lanes. Several workers were injured, and the shipment remained under guard.
 
 Corvus watched the last of the crowd disperse.
 
@@ -414,7 +414,7 @@ Noam wiped his hands.
 
 The next morning, Noam was summoned to the counting house of the eastern merchants.
 
-He went because the harbour master had asked him to inspect the damaged crane and because refusing every meeting with powerful people would eventually make it impossible to work in the city. He did not go because he expected a fair conversation.
+He went because the harbour master had asked him to inspect the damaged crane, and because refusing every meeting with powerful people would eventually make work in the city impossible. He did not expect a fair conversation.
 
 Deren was waiting inside.
 
@@ -654,7 +654,7 @@ The work at the observatory continued through the following weeks.
 
 Noam repaired a mounting for the mirror array and helped Corvus construct a more stable platform for the pendulum clocks. They tested the timing mechanisms under different conditions, compared the movement of the mirrors against astronomical observations and repeated the measurements with different observers.
 
-The results did not yield a perfect answer. They yielded something more difficult to dismiss: a persistent limit.
+The results did not provide a perfect answer. They revealed something harder to dismiss: a persistent limit.
 
 Corvus became convinced that the value was not an artefact of the instruments. He still refused to claim that he understood the underlying reason.
 
@@ -670,7 +670,7 @@ The same might be true of the world.
 
 The thought did not make him certain that the old records were true. It made him more careful with them.
 
-He began to copy the oldest fragments into a new ledger, preserving uncertain words and marking damaged passages rather than filling them with guesses. He included the names of the native families who had helped Adamas and Lyra establish their household. He copied the accounts of the women who had maintained the guild records and the men who had built the first bridges across the valley. He recorded the later changes in the story, including the versions that contradicted one another.
+He began to copy the oldest fragments into a new ledger, preserving uncertain words and marking damaged passages rather than filling them with guesses. He included the native families who had helped Adamas and Lyra establish their household, the women who maintained the guild records, and the men who built the first bridges across the valley. He also recorded later changes in the story, including versions that contradicted one another.
 
 The record grew.
 
@@ -708,7 +708,7 @@ She looked at the line describing the Glass Citadel.
 
 Noam put down his pen.
 
-“I think the world has limits we did not choose. I think those limits are consistent. I think the old account may be describing something real, but I cannot prove it.”
+“The world has limits we did not choose, and those limits are consistent. The old account may describe something real, but I cannot prove it.”
 
 Mara studied him.
 
@@ -848,7 +848,7 @@ The man looked at him for a moment, then turned to the workers.
 
 No one moved.
 
-The silence lasted only a few seconds, but it was enough to expose the weakness beneath the display of authority. The men could threaten the workers. They could seize the plan. They could order the construction to continue. But they could not make the structure safe by insisting that it was.
+The silence lasted only seconds, but it exposed the weakness beneath the display of authority. The men could threaten the workers. They could seize the plan. They could order the construction to continue. But they could not make the structure safe by insisting that it was.
 
 Noam walked away with Pell.
 
@@ -984,4 +984,4 @@ Noam descended towards Oakhaven.
 
 He carried no new certainty with him. Only a more careful question, a damaged plan that needed correcting and the knowledge that a world could be held together by limits that no ruler had the authority to abolish.
 
-The city below had not yet learned the lesson.
+The city below had not yet learned that lesson.
