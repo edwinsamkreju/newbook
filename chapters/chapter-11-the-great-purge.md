@@ -770,7 +770,7 @@ Inside Heaven Corp, Julian watched the final preparations.
 
 The vessel was sealed. The community was present. The records, provisions and animals were inside. The continuity boundary was stable.
 
-“One household remains outside,” Throne-01 reported.
+“Two families remain outside,” Throne-01 reported.
 
 Julian looked at the map.
 
