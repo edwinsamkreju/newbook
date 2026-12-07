@@ -624,8 +624,6 @@ He remained before the telemetry wall, looking at the small network above Oakhav
 
 It would preserve a community's continuity, its accumulated knowledge and the relationships that might allow it to begin again.
 
-It would preserve a community's continuity, its accumulated knowledge and the relationships that might allow it to begin again.
-
 The model showed several other candidate networks.
 
 One was a group of physicians and apprentices in the southern provinces. They treated patients from rival territories, but their buildings stood inside a district now controlled by an expanding military administration. Another was a collection of engineers who had maintained an independent water system for generations. Their knowledge was extensive, but the local council had divided the group after a dispute over water rights. A third was a school whose teachers had continued to educate children after the official funding had been withdrawn. It had no reliable food supply and depended on a route that was already closed.
